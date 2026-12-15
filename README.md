@@ -6,17 +6,33 @@ A 48 × 32 inch poster tracing how board and card game designs evolved from the 
 
 ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps its editorial decisions, evidence and drawing instructions in readable files so a human or a different AI can review and reproduce it.
 
-## Build the poster
+## Mac quick start
 
-Use Python 3.10 or newer and GNU Make. The exact layout uses Arial, Arial Bold, Arial Narrow Bold and Georgia. The generator defaults to the macOS supplemental font folder. On other systems, point `POSTER_FONT_DIR` to a folder from a licensed font installation containing `Arial.ttf`, `Arial Bold.ttf`, `Arial Narrow Bold.ttf` and `Georgia.ttf`. If the fonts are unavailable, use the checked-in PDF for printing.
+1. If Git and Make are missing, run `xcode-select --install` in Terminal to install Apple's Command Line Tools.
+2. Clone the public repo. A GitHub account is needed only if you plan to contribute. To use Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, select Codex and open the cloned folder.
+3. Run `make` in that folder, or ask Codex: **“Run make and give me the print-ready PDF.”**
 
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-make poster PYTHON=.venv/bin/python
+git clone https://github.com/rgoerwit/boardgames-through-time.git
+cd boardgames-through-time
+make
 ```
 
-The command writes the PDF, SVG, preview and TSV exports to `build/` and checks the drawing against the relationship data. Without Make, run `.venv/bin/python src/poster.py` followed by `.venv/bin/python scripts/export_tables.py`. Use `make release PYTHON=.venv/bin/python` to refresh the checked-in outputs after review. Print the PDF at actual size on 48 × 32 inch stock.
+Open `build/board-games-through-time.pdf` and print it at actual size on 48 × 32 inch stock. The build also generates an SVG, PNG preview and reference TSVs.
+
+## Build details
+
+The first run creates `.venv/` and installs the dependencies from `requirements.txt`. Later runs reuse the environment and reinstall dependencies when that file changes. Run `make release` to refresh the artwork and tables checked into the repo.
+
+The build needs Python 3.9 or newer with `venv` and internet access for the first dependency install. Use `make BOOTSTRAP_PYTHON=/path/to/python3` on a fresh checkout to select a newer interpreter. Use `make PYTHON=/path/to/venv/bin/python` to use an existing environment with the repo's dependencies installed.
+
+The exact layout uses Arial, Arial Bold, Arial Narrow Bold and Georgia. The generator defaults to the macOS supplemental font folder. For a different installation, set `POSTER_FONT_DIR` to a folder containing `Arial.ttf`, `Arial Bold.ttf`, `Arial Narrow Bold.ttf` and `Georgia.ttf` from a licensed installation. The checked-in PDF is available for printing on a machine without those fonts.
+
+## Set up Codex for this checkout
+
+Codex is optional for the build. If you want to edit or review the chart with Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, and choose Codex. Open the cloned folder as a local project and reuse that sidebar project for future chats. Codex can discover `AGENTS.md` and the repo-local `build-poster` skill from the checkout. To invoke the skill directly, ask Codex to use `$build-poster`. [OpenAI's guide to projects and chats](https://learn.chatgpt.com/docs/projects)
+
+If the Codex CLI is on your PATH, `make codex` opens the current checkout on macOS by passing its canonical folder path to `codex app`. The target can be rerun and does not provision any named project. If the app asks you to add the folder, do that once, then select the existing project for that folder. From the CLI, running `codex` in the checkout already uses it as the working project. [Codex CLI command reference](https://learn.chatgpt.com/docs/developer-commands?surface=cli#codex-app)
 
 ## Repository map
 
@@ -33,6 +49,7 @@ The command writes the PDF, SVG, preview and TSV exports to `build/` and checks 
 | [poster/](poster/) | Published one-page PDF, SVG and PNG preview. |
 | [Makefile](Makefile), [requirements.txt](requirements.txt) | Build targets and Python dependencies. |
 | [AGENTS.md](AGENTS.md), [CONTRIBUTING.md](CONTRIBUTING.md) | Working instructions for AI assistants and contributors. |
+| [.agents/skills/build-poster/](.agents/skills/build-poster/) | Codex skill for building, checking and refreshing the poster. |
 | [.gitignore](.gitignore), [scratch/](scratch/) | Exclusions and a local area for proofs and notes. Git tracks only the placeholder in `scratch/`. |
 
 ## Start a new AI conversation

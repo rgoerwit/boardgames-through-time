@@ -4,6 +4,8 @@ Game corrections, source improvements and readable routes are welcome. A useful 
 
 ## Work on a feature branch
 
+GitHub requires a pull request into `main`, including for maintainers. Use squash or rebase when merging. Resolve any open review conversations first.
+
 ```sh
 git switch main
 git pull --ff-only
