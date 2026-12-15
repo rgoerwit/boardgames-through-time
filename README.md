@@ -76,7 +76,7 @@ git pull --ff-only
 git switch -c feature/short-description
 ```
 
-Read [AGENTS.md](AGENTS.md) and [the architecture guide](docs/architecture.md). If using Codex, ask it to use `$update-poster`. Edit the source data or generator. Run `make release` to refresh the checked-in poster and reference tables, then run `make check` and inspect the changed area of the PDF at actual size. Commit the relevant source and regenerated files and open a pull request. [Contribution guide](CONTRIBUTING.md)
+Read [AGENTS.md](AGENTS.md) and [the architecture guide](docs/architecture.md). If using Codex, ask it to use `$update-poster`. Edit the source data or generator. Run `make release` to refresh the checked-in poster and reference tables, then run `make check` and inspect the changed area of the PDF at actual size. For a private copy, open `build/board-games-through-time.pdf` and keep your work on your local feature branch. To propose the change for the shared poster, commit the relevant source and generated files, push your feature branch, and open a pull request. [Contribution guide](CONTRIBUTING.md)
 
 GitHub requires a pull request for everyone, passing poster-file and Git-history secret checks, an up-to-date branch, and resolution of open review conversations before a squash or rebase merge. A separate approving review is optional. GitHub can ask a maintainer to approve the first Actions run from a fork contributor.
 

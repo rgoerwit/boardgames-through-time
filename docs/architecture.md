@@ -26,6 +26,10 @@ When a request would pack substantially more boxes or links onto the main grid, 
 
 Keep chronology as the main reading axis. Date bands help readers who know a few games find familiar landmarks and see which ideas came earlier and how they changed. Play lanes and rules parallels add affinities without asking readers to already know the taxonomy. An affinity-only view may suit experienced gamers exploring similarities. Offer it as a separate index or prototype if that serves the request. Explain the audience and navigation trade-offs and get agreement before replacing the canonical timeline or substantially increasing its density.
 
+## Help contributors through the workflow
+
+Treat a local feature branch and working PDF as useful deliverables for a person trying an edit. Reserve the pull request workflow for someone who wants to share their changes with the project. For new contributors, explain where the files and commits live at each step, how to open the generated PDF, and which action moves the work from a local checkout to GitHub. A build permission prompt, a maintainer's approval to run fork checks, and permission to merge a PR involve different actions and people. Use [the contributor guide](../CONTRIBUTING.md) for the current process and check live GitHub status before saying which person needs to act.
+
 ## Source-to-output map
 
 ```text

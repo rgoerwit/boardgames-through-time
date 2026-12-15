@@ -2,9 +2,11 @@
 
 Game corrections, source improvements and readable routes are welcome. A useful proposal identifies the editions involved, names the specific game decision or subsystem at issue and provides a link to the strongest available evidence.
 
-## Work on a feature branch
+## Edit and view the poster locally
 
-GitHub requires a pull request into `main`, including for maintainers. Use squash or rebase when merging. Resolve any open review conversations first.
+A feature branch is a line of work in your checkout. You can build the PDF and save commits there for your own use. A push copies your commits to GitHub. A pull request (PR) asks a maintainer to incorporate those commits into the shared `main` branch.
+
+Keep using your feature branch if it is for this edit. Starting a new edit from a clean checkout of the project's repository? Create a feature branch from the current `main`:
 
 ```sh
 git switch main
@@ -12,7 +14,28 @@ git pull --ff-only
 git switch -c feature/short-description
 ```
 
-Update the relevant editable TSVs or generator, rebuild with `make release`, and review the resulting diff. Run `make check` and commit the changed inputs and corresponding reference tables and print artwork together. GitHub checks the committed data, PDF and SVG structure and scans Git history for secrets. Use a local Mac build and print proof to verify visual changes. Push the feature branch and open a pull request against `main`. For a proposed link, explain its relationship type, what players will recognize and where it belongs on the map or in a close-up.
+If you cloned a fork, start from the original repository's current `main` and publish through your fork. Check which repository each Git remote points to before pushing. Preserve work in progress when switching branches or updating from `main`. [GitHub guide to working with forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks)
+
+Edit the relevant source TSVs or generator, run `make`, and open the generated PDF from the checkout. On a Mac:
+
+```sh
+open build/board-games-through-time.pdf
+```
+
+You can also open the `build` folder in Finder and double-click the PDF. Use actual size when printing. If you want to save the refreshed poster and reference tables in Git, run `make release` and `make check`. Review and commit the affected source and generated files together. A build for personal use is complete once you verify the local PDF.
+
+## Share a change on GitHub
+
+When you're ready to share, push your feature branch to a repository you can write to. Contributors without write access to this repository push to their own GitHub fork. Open the PR using the feature branch as the source and this repository's `main` as the target. The PR page shows the changed files, checks, and review conversations. For a proposed link, describe its relationship type, the connection players will recognize, and where it belongs on the poster. [GitHub guide to pull requests](https://docs.github.com/en/pull-requests/reference/pull-requests)
+
+GitHub requires a PR even for maintainers. The branch must be up to date with `main`, the poster validation and secret scan must pass, and open review conversations must be resolved. A separate approving review is optional. A maintainer can squash or rebase the PR once it is ready to merge. GitHub automatically deletes merged head branches in this repository. Your local branch stays in your checkout.
+
+| Where work can pause | Who can move it forward |
+| --- | --- |
+| The first build needs packages and the Codex sandbox blocks internet access. | The user can approve network access for the install or use the Terminal build or offline cache described in the README. |
+| Git asks for an author identity or GitHub asks for sign-in. | The user supplies their preferred Git identity or completes sign-in. An account with permission to write to the destination is needed to push. |
+| A first-time fork contributor's checks show **Awaiting approval**. | A maintainer with write access inspects the changes and selects **Approve workflows to run** on the PR. This starts CI. [GitHub guide to fork approvals](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks) |
+| A check fails, the branch falls behind, or a review conversation is open. | The contributor or Codex can diagnose failures and update the feature branch. The contributor and reviewer address and resolve review comments. The maintainer merges when the PR is ready. |
 
 ## Editorial and print review
 
