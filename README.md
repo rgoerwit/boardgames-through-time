@@ -1,6 +1,6 @@
 # Board Games Through Time
 
-A curated 48 × 32 inch map of board and card game design through November 2026. It starts from games current players recognize and traces the earlier designs that explain them. Follow a favorite game backward to see which ideas it borrowed, which designs it reworked, and which games make useful comparisons in play.
+A curated 48 × 32 inch map of tabletop board-game design through November 2026. Standalone card games and video games appear where they help explain a significant board-game lineage. It starts from games current players recognize and traces the earlier designs that explain them. Follow a favorite game backward to see which ideas it borrowed, which designs it reworked, and which games make useful comparisons in play.
 
 [Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r5) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
 
