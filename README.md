@@ -2,13 +2,13 @@
 
 A curated 48 × 32 inch map of board and card game design through November 2026. It starts from games current players recognize and traces the earlier designs that explain them. Follow a favorite game backward to see which ideas it borrowed, which designs it reworked, and which games make useful comparisons in play.
 
-[Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r3) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
+[Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r4) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
 
 ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps its editorial decisions, evidence and drawing instructions in readable files so a human or a different AI can review and reproduce it.
 
 ## Print an existing edition
 
-Print the latest edition at actual size on 48 × 32 inch stock. It includes Moon Colony Bloodbath in the Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-15-r3/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
+Print the latest edition at actual size on 48 × 32 inch stock. It includes Moon Colony Bloodbath in the Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-15-r4/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
@@ -52,7 +52,7 @@ PIP_NO_INDEX=1 PIP_FIND_LINKS=/path/to/wheelhouse make
 Use a separate clone at the release tag, run the source build, and compare with the PDF committed at the tag. `cmp` exits successfully and prints nothing when the files match.
 
 ```sh
-git clone --branch print-2026-12-15-r3 --single-branch \
+git clone --branch print-2026-12-15-r4 --single-branch \
   https://github.com/rgoerwit/boardgames-through-time.git boardgames-through-time-print
 cd boardgames-through-time-print
 make
@@ -95,6 +95,7 @@ GitHub requires a pull request for everyone, passing poster-file and Git-history
 | [scripts/](scripts/) | Exports and verifies the reference tables and print files. |
 | [poster/](poster/) | Published one-page PDF, SVG and PNG preview. |
 | [Makefile](Makefile), [requirements.txt](requirements.txt) | Build targets and Python dependencies. |
+| [CHANGELOG.md](CHANGELOG.md) | Brief notes for each tagged print release. |
 | [AGENTS.md](AGENTS.md), [CONTRIBUTING.md](CONTRIBUTING.md) | Working instructions for AI assistants and contributors. |
 | [.agents/skills/](.agents/skills/) | Separate Codex skills for rebuilding the current poster and for updating its content. |
 | [.github/](.github/) | Issue and pull request templates and automated checks. |

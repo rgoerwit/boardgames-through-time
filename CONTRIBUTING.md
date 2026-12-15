@@ -48,6 +48,8 @@ See the [reconstruction guide](docs/reconstruction.md) and [data dictionary](doc
 
 ## Print releases
 
-Tag the reviewed commit on `main` as `print-YYYY-MM-DD` when publishing a print edition. Build from that commit with the specified fonts, verify the one-page 48 × 32 inch PDF and attach the exact verified PDF to the GitHub release. Use the notes to identify the chart's evidence coverage, summarize changes since the last edition and give reuse credit under the [license scope](LICENSES/README.md).
+In the release PR, add one section to [CHANGELOG.md](CHANGELOG.md) with the exact tag and a link to its GitHub release. Use one to three short bullets for changes readers can see or act on. Combine small related changes and use Git history for routine cleanup, checks and dependency maintenance.
+
+After merging, tag the reviewed commit on `main` as `print-YYYY-MM-DD`. For another edition on the same date, use the next revision suffix, such as `-r2`. Build from that commit with the specified fonts and verify the one-page 48 × 32 inch PDF. Publish the GitHub release under the same tag with the exact verified print files. Reuse the changelog bullets in the release notes and include [reuse credit](LICENSES/README.md) there.
 
 Contribute material you have the right to share under the license for the files you change. Keep publisher artwork and other externally licensed material out of the submission unless its terms permit inclusion.
