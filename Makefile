@@ -3,7 +3,7 @@
 BOOTSTRAP_PYTHON ?= python3
 CODEX ?= codex
 
-.PHONY: help poster release codex
+.PHONY: help poster check release codex
 
 # Use a project-local environment unless the caller provides an interpreter.
 ifndef PYTHON
@@ -21,12 +21,16 @@ endif
 
 help:
 	@printf '%s\n' 'make           Build and verify the poster in build/' \
+	               'make check     Verify committed tables and print files without fonts' \
 	               'make release   Refresh the checked-in poster and reference TSVs' \
 	               'make codex     Open this checkout in the macOS Codex app'
 
 poster: $(POSTER_DEPS)
 	"$(PYTHON)" src/poster.py
 	"$(PYTHON)" scripts/export_tables.py
+
+check: $(POSTER_DEPS)
+	"$(PYTHON)" scripts/check_poster.py
 
 release: poster
 	cp build/board-games-through-time.pdf build/board-games-through-time.svg poster/

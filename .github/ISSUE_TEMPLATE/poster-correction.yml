@@ -1,0 +1,23 @@
+name: Poster addition or correction
+description: Suggest a game, removal, relationship, category or wording change.
+title: "Poster: "
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Name the game and edition, and say where it appears or where you would put it.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why it belongs
+      description: Describe what happens in play and why a reader tracing today's games would care. For a wording or layout issue, say what was hard to read.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Evidence
+      description: Link relevant rules, designer commentary, publisher credits or dated popularity evidence, if available.
