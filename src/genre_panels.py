@@ -26,6 +26,8 @@ GENRE_PANELS = [
          'Birmingham adds beer and industries. Pittsburgh moves to steel and oil. Fulfillment is expected in 2027.'),
         ('ROUTES & DELIVERY', ['1830', 'gwt'],
          'Pfister names 1830 as broad economic inspiration. Compare moving cattle along a trail with moving freight.'),
+        ('TRADE & POLLUTION', ['catan:Catan (1995)', 'catanenergy:Catan: New Energies (2024)'],
+         'Familiar trading and building meet a shared pollution cost for cheap power.'),
         ('GATEWAY ROUTES', ['ttr', 'ttrlegacy:Ticket to Ride Legacy'],
          'Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original Funkenschlag.'),
     ]),

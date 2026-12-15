@@ -261,7 +261,7 @@ TRACE_EDGES = {('agricola','everdell'), ('epicduels','unmatched'), ('root','arcs
 KEY_GAMES = set('leviathan unmatched everdell terramystica gaia scythe agentavenue tagteam monopoly catan rrt brumb ttr brass hanabi taketime patchwork heat flip sky ark wingspan panlegacy blood toy arcs bomb cozy rebirth ttrlegacy'.split())
 STORY = {
     **dict.fromkeys('blood mafia werewolf resistance avalon onenight onenightjp secrethitler coup'.split(),1),
-    **dict.fromkeys('monopoly landlord folkmonopoly aos 1829 1830 lr rrt brass brumb powergrid ttr ttrlegacy gwt'.split(),2),
+    **dict.fromkeys('monopoly landlord folkmonopoly catan aos 1829 1830 lr rrt brass brumb powergrid ttr ttrlegacy gwt'.split(),2),
     **dict.fromkeys('magic android dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak'.split(),3),
     **dict.fromkeys('pandemic knizialotr panlegacy hanabi themind taketime fate gloom frost spirit sky crew fellowtrick colossus leviathan marvelchamp'.split(),4),
     **dict.fromkeys('carcassonne azul cascadia qwixx carto cartoheroes railink railinkc'.split(),5),
