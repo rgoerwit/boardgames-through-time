@@ -6,9 +6,13 @@ A curated 48 × 32 inch map of board and card game design through November 2026.
 
 ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps its editorial decisions, evidence and drawing instructions in readable files so a human or a different AI can review and reproduce it.
 
+## Print an existing edition
+
+Download the PDF from [Print releases](https://github.com/rgoerwit/boardgames-through-time/releases) and print at actual size on 48 × 32 inch stock. The download requires no local build.
+
 ## Mac quick start
 
-1. If Git and Make are missing, run `xcode-select --install` in Terminal to install Apple's Command Line Tools.
+1. If Git, Make or Python are missing, run `xcode-select --install` in Terminal to install Apple's Command Line Tools. Wait for installation to finish.
 2. Clone the public repo. A GitHub account is needed only if you plan to contribute. To use Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, select Codex and open the cloned folder.
 3. Run `make` in that folder, or ask Codex: **“Run make and give me the print-ready PDF.”**
 
@@ -24,15 +28,57 @@ Open `build/board-games-through-time.pdf` and print it at actual size on 48 × 3
 
 The first run creates `.venv/` and installs the dependencies from `requirements.txt`. Later runs reuse the environment and reinstall dependencies when that file changes. Run `make release` to refresh the artwork and tables checked into the repo. Run `make check` to verify structure and links in the checked-in TSVs, PDF and SVG without the print fonts.
 
-The build needs Python 3.9 or newer with `venv` and internet access for the first dependency install. Use `make BOOTSTRAP_PYTHON=/path/to/python3` on a fresh checkout to select a newer interpreter. Use `make PYTHON=/path/to/venv/bin/python` to use an existing environment with the repo's dependencies installed.
+The build needs Python 3.9 or newer with `venv`. The first dependency install needs access to the Python package index or a local package cache. If Codex's sandbox blocks that install, grant network access for the build when prompted or run `make` in Terminal from the same checkout. Subsequent builds use the dependencies already in `.venv/`. Use `make BOOTSTRAP_PYTHON=/path/to/python3` on a fresh checkout to select a newer interpreter. Use `make PYTHON=/path/to/venv/bin/python` to use an existing environment with the repo's dependencies installed.
 
 The exact layout uses Arial, Arial Bold, Arial Narrow Bold and Georgia. The generator defaults to the macOS supplemental font folder. For a different installation, set `POSTER_FONT_DIR` to a folder containing `Arial.ttf`, `Arial Bold.ttf`, `Arial Narrow Bold.ttf` and `Georgia.ttf` from a licensed installation. The checked-in PDF is available for printing on a machine without those fonts.
+
+### Build with an offline dependency cache
+
+On a connected machine with the same OS, CPU architecture and Python minor version, download the packages for this checkout:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip download -r requirements.txt -d /path/to/wheelhouse
+```
+
+Copy that directory to the build machine and run from the checkout:
+
+```sh
+PIP_NO_INDEX=1 PIP_FIND_LINKS=/path/to/wheelhouse make
+```
+
+### Rebuild an exact print release
+
+Use a separate clone at the release tag, run the source build, and compare with the PDF committed at the tag. `cmp` exits successfully and prints nothing when the files match.
+
+```sh
+git clone --branch print-2026-12-15 --single-branch \
+  https://github.com/rgoerwit/boardgames-through-time.git boardgames-through-time-print
+cd boardgames-through-time-print
+make
+make check
+cmp build/board-games-through-time.pdf poster/board-games-through-time.pdf
+```
 
 ## Set up Codex for this checkout
 
 Codex is optional for the build. If you want to edit or review the chart with Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, and choose Codex. Open the cloned folder as a local project and reuse that sidebar project for future chats. Codex can discover `AGENTS.md` and the repo-local `build-poster` and `update-poster` skills from the checkout. To invoke the skill directly, ask Codex to use `$build-poster`. [OpenAI's guide to projects and chats](https://learn.chatgpt.com/docs/projects)
 
 If the Codex CLI is on your PATH, `make codex` opens the current checkout on macOS by passing its canonical folder path to `codex app`. The target can be rerun and does not provision any named project. If the app asks you to add the folder, do that once, then select the existing project for that folder. From the CLI, running `codex` in the checkout already uses it as the working project. [Codex CLI command reference](https://learn.chatgpt.com/docs/developer-commands?surface=cli#codex-app)
+
+## Update or extend the poster
+
+Use a working clone of the latest `main`. If you have repository write access, branch from `main` in your clone. If you are contributing from outside the project, fork the repo, start from the fork's current `main`, and open your pull request against this repository's `main`. Set a Git author name and email before committing if you haven't done so. GitHub's account settings provide a no-reply address if you prefer to keep your email private. [GitHub guide to forking](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) · [Setting your commit email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address)
+
+```sh
+git switch main
+git pull --ff-only
+git switch -c feature/short-description
+```
+
+Read [AGENTS.md](AGENTS.md) and [the architecture guide](docs/architecture.md). If using Codex, ask it to use `$update-poster`. Edit the source data or generator. Run `make release` to refresh the checked-in poster and reference tables, then run `make check` and inspect the changed area of the PDF at actual size. Commit the relevant source and regenerated files and open a pull request. [Contribution guide](CONTRIBUTING.md)
+
+GitHub requires a pull request for everyone, passing poster-file and Git-history secret checks, an up-to-date branch, and resolution of open review conversations before a squash or rebase merge. A separate approving review is optional. GitHub can ask a maintainer to approve the first Actions run from a fork contributor.
 
 ## Repository map
 
