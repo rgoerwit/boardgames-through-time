@@ -1249,6 +1249,8 @@
 <rect x="912" y="1076" width="184" height="40" rx="6" fill="#E8EFF4" stroke="#325D83" stroke-width="1.3"/>
 <rect x="913" y="1083" width="3" height="26" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="921" y="1087" fill="#325D83" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">1995</text>
+<rect x="1063" y="1078" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
+<a xlink:href="#p2"><text x="1077.5" y="1088" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P2</text></a>
 <text x="921" y="1102" fill="#192B2B" font-family="Arial, sans-serif" font-size="17.7" font-weight="bold" text-anchor="start">Catan</text>
 </g>
 <g id="game-aos">
@@ -2156,124 +2158,134 @@
 <text x="1236" y="1595" fill="#192B2B" font-family="Georgia, sans-serif" font-size="24" font-weight="normal" text-anchor="start">Trade &amp; networks</text>
 <text x="2257" y="1593" fill="#4B605D" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end">What players trade, own, build and deliver</text>
 <path d="M 1191.00 1607.00 L 2255.00 1607.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1621.642857142857" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">OWN PROPERTY</text>
-<rect x="1332" y="1611.142857142857" width="155.1376953125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-landlord"><text x="1337" y="1622.902857142857" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">The Landlord’s Game</text></a>
-<rect x="1512.1376953125" y="1611.142857142857" width="102.2548828125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-folkmonopoly"><text x="1517.1376953125" y="1622.902857142857" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Folk versions</text></a>
-<rect x="1639.392578125" y="1611.142857142857" width="78.0966796875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-monopoly"><text x="1644.392578125" y="1622.902857142857" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Monopoly</text></a>
+<text x="1191" y="1620.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">OWN PROPERTY</text>
+<rect x="1332" y="1609.75" width="155.1376953125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-landlord"><text x="1337" y="1621.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">The Landlord’s Game</text></a>
+<rect x="1512.1376953125" y="1609.75" width="102.2548828125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-folkmonopoly"><text x="1517.1376953125" y="1621.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Folk versions</text></a>
+<rect x="1639.392578125" y="1609.75" width="78.0966796875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-monopoly"><text x="1644.392578125" y="1621.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Monopoly</text></a>
 <g id="panel-edge/p2/landlord/folkmonopoly">
-<path d="M 1488.14 1618.14 L 1510.14 1618.14" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1504.64 1620.78 L 1510.14 1618.14 L 1504.64 1615.50 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly"><rect x="1488.1376953125" y="1615.142857142857" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1488.14 1616.75 L 1510.14 1616.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1504.64 1619.39 L 1510.14 1616.75 L 1504.64 1614.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly"><rect x="1488.1376953125" y="1613.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p2/folkmonopoly/monopoly">
-<path d="M 1615.39 1618.14 L 1637.39 1618.14" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1631.89 1620.78 L 1637.39 1618.14 L 1631.89 1615.50 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly"><rect x="1615.392578125" y="1615.142857142857" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1615.39 1616.75 L 1637.39 1616.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1631.89 1619.39 L 1637.39 1616.75 L 1631.89 1614.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly"><rect x="1615.392578125" y="1613.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1616.2173714285716" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Magie’s patented design passed through player-made variants before commercial</text>
-<text x="1819" y="1626.566857142857" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Monopoly.</text>
-<path d="M 1191.00 1629.29 L 2255.00 1629.29" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1643.9285714285713" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">SHARES TO PC</text>
-<rect x="1332" y="1633.4285714285713" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-1829"><text x="1337" y="1645.1885714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1829</text></a>
-<rect x="1400.14453125" y="1633.4285714285713" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-1830"><text x="1405.14453125" y="1645.1885714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1830</text></a>
-<rect x="1468.2890625" y="1633.4285714285713" width="154.3447265625" height="14" rx="3" fill="#E5E9EF" stroke="#245475" stroke-width="0.75" stroke-dasharray="3 2"/>
-<a xlink:href="https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177"><text x="1473.2890625" y="1645.1885714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Railroad Tycoon (PC)</text></a>
+<text x="1819" y="1619.5931" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Magie’s patented design passed through player-made variants before commercial Monopoly.</text>
+<path d="M 1191.00 1626.50 L 2255.00 1626.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1639.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">SHARES TO PC</text>
+<rect x="1332" y="1629.25" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-1829"><text x="1337" y="1641.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1829</text></a>
+<rect x="1400.14453125" y="1629.25" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-1830"><text x="1405.14453125" y="1641.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1830</text></a>
+<rect x="1468.2890625" y="1629.25" width="154.3447265625" height="14" rx="3" fill="#E5E9EF" stroke="#245475" stroke-width="0.75" stroke-dasharray="3 2"/>
+<a xlink:href="https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177"><text x="1473.2890625" y="1641.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Railroad Tycoon (PC)</text></a>
 <g id="panel-edge/p2/1829/1830">
-<path d="M 1376.14 1640.43 L 1398.14 1640.43" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1392.64 1643.07 L 1398.14 1640.43 L 1392.64 1637.79 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.lookout-spiele.de/upload/de_1844_1854.html_Rules_1854_EN.pdf#page=16"><rect x="1376.14453125" y="1637.4285714285713" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1376.14 1636.25 L 1398.14 1636.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1392.64 1638.89 L 1398.14 1636.25 L 1392.64 1633.61 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.lookout-spiele.de/upload/de_1844_1854.html_Rules_1854_EN.pdf#page=16"><rect x="1376.14453125" y="1633.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p2/1830/pcrail">
-<path d="M 1444.29 1640.43 L 1466.29 1640.43" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 1460.79 1643.07 L 1466.29 1640.43 L 1460.79 1637.79" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177"><rect x="1444.2890625" y="1637.4285714285713" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1444.29 1636.25 L 1466.29 1636.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 1460.79 1638.89 L 1466.29 1636.25 L 1460.79 1633.61" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177"><rect x="1444.2890625" y="1633.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1638.5030857142858" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Tresham designed 1830. Bruce Shelley developed it at Avalon Hill. The Railroad</text>
-<text x="1819" y="1648.8525714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Tycoon team cites 1830.</text>
-<path d="M 1191.00 1651.57 L 2255.00 1651.57" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1666.2142857142858" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">BACK TO THE TABLE</text>
-<rect x="1332" y="1652.0714285714287" width="154.3447265625" height="10.142857142857142" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-aos"><text x="1337" y="1660.2514285714287" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.142857142857142" font-weight="bold" text-anchor="start">Age of Steam</text></a>
-<rect x="1332" y="1663.2142857142858" width="154.3447265625" height="10.142857142857142" rx="3" fill="#E5E9EF" stroke="#245475" stroke-width="0.75" stroke-dasharray="3 2"/>
-<a xlink:href="https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177"><text x="1337" y="1671.3942857142858" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.142857142857142" font-weight="bold" text-anchor="start">Railroad Tycoon (PC)</text></a>
-<rect x="1511.3447265625" y="1655.7142857142858" width="173.7861328125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-rrt"><text x="1516.3447265625" y="1667.4742857142858" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Railroad Tycoon (board)</text></a>
+<text x="1819" y="1634.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Tresham designed 1830. Bruce Shelley developed it at Avalon Hill. The Railroad Tycoon</text>
+<text x="1819" y="1643.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">team cites 1830.</text>
+<path d="M 1191.00 1646.00 L 2255.00 1646.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1659.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">BACK TO THE TABLE</text>
+<rect x="1332" y="1646.5" width="154.3447265625" height="8.75" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-aos"><text x="1337" y="1653.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.75" font-weight="bold" text-anchor="start">Age of Steam</text></a>
+<rect x="1332" y="1656.25" width="154.3447265625" height="8.75" rx="3" fill="#E5E9EF" stroke="#245475" stroke-width="0.75" stroke-dasharray="3 2"/>
+<a xlink:href="https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177"><text x="1337" y="1663.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.75" font-weight="bold" text-anchor="start">Railroad Tycoon (PC)</text></a>
+<rect x="1511.3447265625" y="1648.75" width="173.7861328125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-rrt"><text x="1516.3447265625" y="1660.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Railroad Tycoon (board)</text></a>
 <g id="panel-edge/p2/aos/rrt">
-<path d="M 1487.34 1657.14 L 1509.34 1659.21" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1503.62 1661.33 L 1509.34 1659.21 L 1504.12 1656.07 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas"><rect x="1487.3447265625" y="1654.1428571428573" width="22.0" height="8.071428571428442" fill="transparent"/></a>
+<path d="M 1487.34 1650.88 L 1509.34 1652.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1503.69 1654.54 L 1509.34 1652.25 L 1504.02 1649.27 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas"><rect x="1487.3447265625" y="1647.875" width="22.0" height="7.375" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p2/pcrail/rrt">
-<path d="M 1487.34 1668.29 L 1509.34 1666.21" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
-<path d="M 1504.12 1669.36 L 1509.34 1666.21 L 1503.62 1664.10 L 1498.39 1667.25 Z" fill="#FFFCF6" stroke="#245A55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.wargamer.pl/downloads/boa_RRT_Manual_r.pdf#page=2"><rect x="1487.3447265625" y="1663.2142857142858" width="22.0" height="8.071428571428669" fill="transparent"/></a>
+<path d="M 1487.34 1660.62 L 1509.34 1659.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+<path d="M 1504.02 1662.23 L 1509.34 1659.25 L 1503.69 1656.96 L 1498.37 1659.94 Z" fill="#FFFCF6" stroke="#245A55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.wargamer.pl/downloads/boa_RRT_Manual_r.pdf#page=2"><rect x="1487.3447265625" y="1656.25" width="22.0" height="7.375" fill="transparent"/></a>
 </g>
-<text x="1819" y="1660.7888000000003" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Age of Steam supplies track and freight. The PC series supplies the name and</text>
-<text x="1819" y="1671.1382857142858" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">license.</text>
-<path d="M 1191.00 1673.86 L 2255.00 1673.86" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1688.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">REVISED ORIGINAL</text>
-<rect x="1332" y="1678.0" width="95.275390625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-brass"><text x="1337" y="1689.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass (2007)</text></a>
-<rect x="1452.275390625" y="1678.0" width="133.392578125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-brlanc"><text x="1457.275390625" y="1689.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Lancashire</text></a>
+<text x="1819" y="1658.5931" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Age of Steam supplies track and freight. The PC series supplies the name and license.</text>
+<path d="M 1191.00 1665.50 L 2255.00 1665.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1678.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">REVISED ORIGINAL</text>
+<rect x="1332" y="1668.25" width="95.275390625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-brass"><text x="1337" y="1680.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass (2007)</text></a>
+<rect x="1452.275390625" y="1668.25" width="133.392578125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-brlanc"><text x="1457.275390625" y="1680.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Lancashire</text></a>
 <g id="panel-edge/p2/brass/brlanc">
-<path d="M 1428.28 1685.00 L 1450.28 1685.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1444.78 1687.64 L 1450.28 1685.00 L 1444.78 1682.36 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://roxley.com/collections/all/products/brass-lancashire?currency=GBP"><rect x="1428.275390625" y="1682.0" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1428.28 1675.25 L 1450.28 1675.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1444.78 1677.89 L 1450.28 1675.25 L 1444.78 1672.61 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://roxley.com/collections/all/products/brass-lancashire?currency=GBP"><rect x="1428.275390625" y="1672.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1683.0745142857145" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Roxley revised and renamed the original Brass. Both versions share its route and</text>
-<text x="1819" y="1693.424" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">industry economy.</text>
-<path d="M 1191.00 1696.14 L 2255.00 1696.14" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1710.7857142857142" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">STANDALONE SEQUELS</text>
-<rect x="1332" y="1700.2857142857142" width="95.275390625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-brass"><text x="1337" y="1712.0457142857142" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass (2007)</text></a>
-<rect x="1452.275390625" y="1700.2857142857142" width="141.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-brumb"><text x="1457.275390625" y="1712.0457142857142" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Birmingham</text></a>
-<rect x="1618.419921875" y="1700.2857142857142" width="129.4619140625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-brpitt"><text x="1623.419921875" y="1712.0457142857142" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Pittsburgh</text></a>
+<text x="1819" y="1673.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Roxley revised and renamed the original Brass. Both versions share its route and industry</text>
+<text x="1819" y="1682.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">economy.</text>
+<path d="M 1191.00 1685.00 L 2255.00 1685.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1698.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">STANDALONE SEQUELS</text>
+<rect x="1332" y="1687.75" width="95.275390625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-brass"><text x="1337" y="1699.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass (2007)</text></a>
+<rect x="1452.275390625" y="1687.75" width="141.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-brumb"><text x="1457.275390625" y="1699.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Birmingham</text></a>
+<rect x="1618.419921875" y="1687.75" width="129.4619140625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-brpitt"><text x="1623.419921875" y="1699.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Pittsburgh</text></a>
 <g id="panel-edge/p2/brass/brumb">
-<path d="M 1428.28 1707.29 L 1450.28 1707.29" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1444.78 1709.93 L 1450.28 1707.29 L 1444.78 1704.65 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://roxley.com/products/brass-birmingham"><rect x="1428.275390625" y="1704.2857142857142" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1428.28 1694.75 L 1450.28 1694.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1444.78 1697.39 L 1450.28 1694.75 L 1444.78 1692.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://roxley.com/products/brass-birmingham"><rect x="1428.275390625" y="1691.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p2/brumb/brpitt">
-<path d="M 1594.42 1707.29 L 1616.42 1707.29" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1610.92 1709.93 L 1616.42 1707.29 L 1610.92 1704.65 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://roxley.com/products/brass-pittsburgh"><rect x="1594.419921875" y="1704.2857142857142" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1594.42 1694.75 L 1616.42 1694.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1610.92 1697.39 L 1616.42 1694.75 L 1610.92 1692.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://roxley.com/products/brass-pittsburgh"><rect x="1594.419921875" y="1691.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1705.3602285714287" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Birmingham adds beer and industries. Pittsburgh moves to steel and oil.</text>
-<text x="1819" y="1715.7097142857142" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Fulfillment is expected in 2027.</text>
-<path d="M 1191.00 1718.43 L 2255.00 1718.43" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1733.0714285714284" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ROUTES &amp; DELIVERY</text>
-<rect x="1332" y="1722.5714285714284" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-1830"><text x="1337" y="1734.3314285714284" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1830</text></a>
-<rect x="1400.14453125" y="1722.5714285714284" width="141.1513671875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-gwt"><text x="1405.14453125" y="1734.3314285714284" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Great Western Trail</text></a>
+<text x="1819" y="1693.0652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Birmingham adds beer and industries. Pittsburgh moves to steel and oil. Fulfillment is</text>
+<text x="1819" y="1702.121" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">expected in 2027.</text>
+<path d="M 1191.00 1704.50 L 2255.00 1704.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1717.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ROUTES &amp; DELIVERY</text>
+<rect x="1332" y="1707.25" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-1830"><text x="1337" y="1719.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1830</text></a>
+<rect x="1400.14453125" y="1707.25" width="141.1513671875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-gwt"><text x="1405.14453125" y="1719.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Great Western Trail</text></a>
 <g id="panel-edge/p2/1830/gwt">
-<path d="M 1376.14 1729.57 L 1398.14 1729.57" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 1392.64 1732.21 L 1398.14 1729.57 L 1392.64 1726.93" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://yellowparable.com/great-western-trail-interview-with-alexander-pfister/"><rect x="1376.14453125" y="1726.5714285714284" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1376.14 1714.25 L 1398.14 1714.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 1392.64 1716.89 L 1398.14 1714.25 L 1392.64 1711.61" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://yellowparable.com/great-western-trail-interview-with-alexander-pfister/"><rect x="1376.14453125" y="1711.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1727.645942857143" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Pfister names 1830 as broad economic inspiration. Compare moving cattle along</text>
-<text x="1819" y="1737.9954285714284" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">a trail with moving freight.</text>
-<path d="M 1191.00 1740.71 L 2255.00 1740.71" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1755.357142857143" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">GATEWAY ROUTES</text>
-<rect x="1332" y="1744.857142857143" width="103.79296875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-ttr"><text x="1337" y="1756.6171428571429" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ticket to Ride</text></a>
-<rect x="1460.79296875" y="1744.857142857143" width="155.9306640625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-ttrlegacy"><text x="1465.79296875" y="1756.6171428571429" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ticket to Ride Legacy</text></a>
+<text x="1819" y="1712.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Pfister names 1830 as broad economic inspiration. Compare moving cattle along a trail with</text>
+<text x="1819" y="1721.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">moving freight.</text>
+<path d="M 1191.00 1724.00 L 2255.00 1724.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1737.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TRADE &amp; POLLUTION</text>
+<rect x="1332" y="1726.75" width="95.2548828125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-catan"><text x="1337" y="1738.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Catan (1995)</text></a>
+<rect x="1452.2548828125" y="1726.75" width="195.6201171875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.catan.com/new-energies"><text x="1457.2548828125" y="1738.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Catan: New Energies (2024)</text></a>
+<g id="panel-edge/p2/catan/catanenergy">
+<path d="M 1428.25 1733.75 L 1450.25 1733.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1444.75 1736.39 L 1450.25 1733.75 L 1444.75 1731.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.catan.com/new-energies"><rect x="1428.2548828125" y="1730.75" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<text x="1819" y="1736.5931" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Familiar trading and building meet a shared pollution cost for cheap power.</text>
+<path d="M 1191.00 1743.50 L 2255.00 1743.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1756.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">GATEWAY ROUTES</text>
+<rect x="1332" y="1746.25" width="103.79296875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-ttr"><text x="1337" y="1758.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ticket to Ride</text></a>
+<rect x="1460.79296875" y="1746.25" width="155.9306640625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-ttrlegacy"><text x="1465.79296875" y="1758.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ticket to Ride Legacy</text></a>
 <g id="panel-edge/p2/ttr/ttrlegacy">
-<path d="M 1436.79 1751.86 L 1458.79 1751.86" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1453.29 1754.50 L 1458.79 1751.86 L 1453.29 1749.22 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.daysofwonder.com/games-news-2/ticket-to-ride-legacy-an-unforgettable-gaming-experience/"><rect x="1436.79296875" y="1748.857142857143" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1436.79 1753.25 L 1458.79 1753.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1453.29 1755.89 L 1458.79 1753.25 L 1453.29 1750.61 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.daysofwonder.com/games-news-2/ticket-to-ride-legacy-an-unforgettable-gaming-experience/"><rect x="1436.79296875" y="1750.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1749.9316571428574" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the</text>
-<text x="1819" y="1760.2811428571429" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">original Funkenschlag.</text>
+<text x="1819" y="1751.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original</text>
+<text x="1819" y="1760.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Funkenschlag.</text>
 </g>
 <g id="p3">
 <rect x="2294" y="1563" width="1106" height="204" rx="9" fill="#FFFCF6" stroke="#D5D9CB" stroke-width="1.1"/>
