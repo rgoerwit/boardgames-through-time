@@ -1,0 +1,187 @@
+id	game	printed_text	lane	band	x	y	width	height	panel	also_fits	box_style
+yahtzee	Yahtzee	1956 / P9 / Yahtzee	Racing, dice & risk	1900–59	408	308	184	40	9		Standard
+kingtokyo	King of Tokyo	2011 / P9 / King of Tokyo	Racing, dice & risk	2010–14	1496	308	184	40	9		Standard
+quacks	The Quacks of Quedlinburg	2018 / P9 / Quacks / ≈ Can’t Stop	Racing, dice & risk	2015–19	2000	308	184	40	9		Standard
+captainflip	Captain Flip	2024 / Captain Flip / ≈ Quacks	Racing, dice & risk	2023–24	2864	308	184	40			Standard
+life	The Game of Life	1960 / P9 / The Game of Life	Racing, dice & risk	1960–89	632	356	184	40	9		Standard
+flamme	Flamme Rouge	2016 / P9 / Flamme Rouge	Racing, dice & risk	2015–19	1920	356	184	40	9		Standard
+heat	Heat: Pedal to the Metal	2022 / P9 / Heat: Pedal to the / Metal	Racing, dice & risk	2020–22	2416	356	184	40	9		Tinted · selected starting point
+hotstreak	Hot Streak	2025 / P9 / Hot Streak / ≈ Camel Up · P9	Racing, dice & risk	2025–26	3080	356	184	40	9		Standard
+cantstop	Can’t Stop	1980 / P9 / Can’t Stop	Racing, dice & risk	1960–89	656	396	184	40	9		Standard
+kittens	Exploding Kittens	2015 / Exploding Kittens	Racing, dice & risk	2015–19	1800	396	184	40			Standard
+flip	Flip 7	2024 / P9 / Flip 7 / From stud poker · P9	Racing, dice & risk	2023–24	2864	396	184	40	9		Tinted · selected starting point
+mahjong	Mahjong	1920s US / Mahjong / Draw, discard, make sets	Clues, words & cards	1900–59	360	444	184	40			Standard
+battleship	Battleship	1967 / Battleship / From paper grids	Clues, words & cards	1960–89	632	444	96	40			Standard
+ungame	The Ungame	1970s / The / Ungame	Clues, words & cards	1960–89	752	444	96	40			Standard
+sticheln	Sticheln	1993 / P7 / Sticheln / A to Arcs	Clues, words & cards	1990s	888	444	104	40	7		Standard
+apples	Apples to Apples	1999 / P8 / Apples to / Apples	Clues, words & cards	1990s	1016	444	104	40	8		Standard
+dixit	Dixit	2008 / Dixit / H to Mysterium	Clues, words & cards	2000s	1240	444	184	40			Standard
+cah	Cards Against Humanity	2011 / P8 / Cards Against Humanity / ≈ Apples to Apples	Clues, words & cards	2010–14	1496	444	184	40	8		Standard
+codenames	Codenames	2015 / P8 / Codenames	Clues, words & cards	2015–19	1800	444	216	40	8		Standard
+cn_duet	Codenames: Duet	2017 / P8 / Codenames Duet	Clues, words & cards	2015–19	2040	444	216	40	8		Standard
+hues	Hues and Cues	2020 / Hues and Cues / ≈ Wavelength	Clues, words & cards	2020–22	2288	444	168	40			Standard
+hitster	Hitster	2022 Jumbo / P8 / Hitster / ≈ Timeline · P8	Clues, words & cards	2020–22	2488	444	168	40	8		Standard
+agentavenue	Agent Avenue	2024 / Agent Avenue	Clues, words & cards	2023–24	2864	444	184	40			Tinted · selected starting point
+scrabble	Scrabble	1948 / P8 / Scrabble	Clues, words & cards	1900–59	400	492	184	40	8		Standard
+trivial	Trivial Pursuit	1981 / Trivial / Pursuit	Clues, words & cards	1960–89	632	492	96	40			Standard
+scotland	Scotland Yard	1983 / Scotland / Yard	Clues, words & cards	1960–89	752	492	96	40			Standard
+sixnimmt	6 nimmt! / Take 5	1994 / 6 nimmt! / BGA: most players [a]	Clues, words & cards	1990s	904	492	184	40			Standard
+justone	Just One	2018 / P8 / Just One	Clues, words & cards	2015–19	1800	492	216	40	8		Standard
+scout	SCOUT	2019 / SCOUT / ≈ Tichu · P8	Clues, words & cards	2015–19	2040	492	216	40			Standard
+micro	MicroMacro: Crime City	2020 / MicroMacro / ≈ Sherlock Holmes	Clues, words & cards	2020–22	2288	492	168	40			Standard
+seasalt	Sea Salt & Paper	2022 / Sea Salt & Paper / ≈ Sushi Go!	Clues, words & cards	2020–22	2488	492	168	40			Standard
+clue	Clue / Cluedo	1949 / P8 / Clue / Cluedo	Clues, words & cards	1900–59	400	532	184	40	8		Standard
+pictionary	Pictionary	1985 / P8 / Pictionary	Clues, words & cards	1960–89	656	532	184	40	8		Standard
+cranium	Cranium	1998 / P8 / Cranium	Clues, words & cards	1990s	928	532	184	40	8		Standard
+telestrations	Telestrations	2009 / Telestrations	Clues, words & cards	2000s	1248	532	184	40			Standard
+loveletter	Love Letter	2012 / Love Letter / ≈ Coup	Clues, words & cards	2010–14	1520	532	184	40			Standard
+mysterium	Mysterium	2015 / P8 / Mysterium / H from Dixit	Clues, words & cards	2015–19	1800	532	136	40	8		Standard
+cryptid	Cryptid	2018 / Cryptid	Clues, words & cards	2015–19	1960	532	136	40			Standard
+wavelength	Wavelength	2019 / Wavelength	Clues, words & cards	2015–19	2120	532	136	40			Standard
+trio	Trio / nana	2021 / Trio / nana	Clues, words & cards	2020–22	2296	532	168	40			Standard
+turing	Turing Machine	2022 / P8 / Turing Machine / ≈ Cryptid	Clues, words & cards	2020–22	2488	532	168	40	8		Standard
+jinxo	JinxO / Dito!	2024 / JinxO / Dito! / ≈ Just One	Clues, words & cards	2023–24	2864	532	184	40			Standard
+onenightjp	One Night Werewolf	2012 / P1 / One Night / Werewolf	Hidden roles	2010–14	1472	580	136	40	1		Standard
+onenight	One Night Ultimate Werewolf	2014 / P1 / One Night Ultimate / Werewolf	Hidden roles	2010–14	1632	580	136	40	1		Standard
+secrethitler	Secret Hitler	2016 / P1 / Secret Hitler / E from Werewolf tradition	Hidden roles	2015–19	1872	580	184	40	1		Standard
+mafia	Mafia	Late 1980s / P1 / Mafia	Hidden roles	1960–89	664	628	184	40	1		Standard
+werewolf	Werewolf tradition	Late 1990s / P1 / Werewolf tradition / E to Secret Hitler	Hidden roles	1990s	920	628	184	40	1		Standard
+blood	Blood on the Clocktower	2022 / P1 / Blood on the / Clocktower	Hidden roles	2020–22	2472	628	184	40	1		Tinted · selected starting point
+resistance	The Resistance	2009/10 editions / P1 / The Resistance	Hidden roles	2000s	1248	668	184	40	1		Standard
+avalon	The Resistance: Avalon	2012 / P1 / The Resistance: / Avalon	Hidden roles	2010–14	1472	668	136	40	1		Standard
+coup	Coup	2012 / P1 / Coup	Hidden roles	2010–14	1632	668	136	40	1		Standard
+castles	The Castles of Burgundy	2011 / Castles of Burgundy	Spatial & write-in games	2010–14	1496	716	184	40			Standard
+kingdomino	Kingdomino	2016 / Kingdomino / ≈ Cascadia	Spatial & write-in games	2015–19	1800	716	216	40			Standard
+azul	Azul	2017 / P5 / Azul	Spatial & write-in games	2015–19	2040	716	216	40	5		Standard
+cascadia	Cascadia	2021 / P5 / Cascadia	Spatial & write-in games	2020–22	2384	716	184	40	5		Standard
+harmonies	Harmonies	2024 / Harmonies	Spatial & write-in games	2023–24	2864	716	184	40			Standard
+othello	Othello	1973 / Othello	Spatial & write-in games	1960–89	648	764	184	40			Standard
+carcassonne	Carcassonne	2000 / P5 / Carcassonne	Spatial & write-in games	2000s	1152	764	184	40	5		Standard
+qwixx	Qwixx	2012 / P5 / Qwixx / ≈ Railroad Ink	Spatial & write-in games	2010–14	1520	764	184	40	5		Standard
+sagrada	Sagrada	2017 / Sagrada / ≈ Azul	Spatial & write-in games	2015–19	1800	764	216	40			Standard
+railink	Railroad Ink	2018 / P5 / Railroad Ink	Spatial & write-in games	2015–19	2040	764	216	40	5		Standard
+railinkc	Railroad Ink Challenge	2021 / P5 / Railroad Ink / Challenge	Spatial & write-in games	2020–22	2384	764	184	40	5		Standard
+patchwork	Patchwork	2014 / Patchwork / 2 players only	Spatial & write-in games	2010–14	1584	804	184	40			Tinted · selected starting point
+carto	Cartographers	2019 / P5 / Cartographers / 1–100 players	Spatial & write-in games	2015–19	2072	804	184	40	5		Standard
+cartoheroes	Cartographers Heroes	2021 / P5 / Cartographers / Heroes	Spatial & write-in games	2020–22	2384	804	184	40	5		Standard
+rebirth	Rebirth	2024 / Rebirth / ≈ Carcassonne	Spatial & write-in games	2023–24	2864	804	184	40			Tinted · selected starting point
+diplomacy	Diplomacy	1959 / P7 / Diplomacy	Conflict & tactics	1900–59	416	852	184	40	7		Standard
+people	We the People	1994 / P7 / We the People	Conflict & tactics	1990s	888	852	184	40	7		Standard
+epicduels	Star Wars: Epic Duels	2002 / P7 / Star Wars: Epic / Duels	Conflict & tactics	2000s	1176	852	184	40	7		Standard
+vast	Vast: The Crystal Caverns	2016 / P7 / Vast: The Crystal / Caverns	Conflict & tactics	2015–19	1800	852	216	40	7		Standard
+root	Root	2018 / P7 / Root	Conflict & tactics	2015–19	2040	852	216	40	7		Standard
+tagteam	Tag Team	2025 / Tag Team	Conflict & tactics	2025–26	3080	852	184	40			Tinted · selected starting point
+cosmic	Cosmic Encounter	1977 / Cosmic Encounter	Conflict & tactics	1960–89	648	900	184	40			Standard
+elgrande	El Grande	1995 / El Grande	Conflict & tactics	1990s	912	900	184	40			Standard
+twilight	Twilight Struggle	2005 / P7 / Twilight Struggle	Conflict & tactics	2000s	1208	900	184	40	7		Standard
+coin	Cuba Libre	2013 · COIN / P7 / Cuba Libre	Conflict & tactics	2010–14	1520	900	184	40	7		Standard
+unmatched	Unmatched	2019 / P7 / Unmatched / Epic Duels · zones in P7	Conflict & tactics	2015–19	2072	900	184	40	7		Tinted · selected starting point
+oath	Oath: Chronicles of Empire and Exile	2021 / P7 / Oath	Conflict & tactics	2020–22	2320	900	184	40	7		Standard
+arcs	Arcs	2024 / P7 / Arcs / A from Sticheln	Conflict & tactics	2023–24	2808	900	184	40	7		Tinted · selected starting point
+risk	Risk	1959 edition / P7 / Risk / C to Risk Legacy	Conflict & tactics	1900–59	416	940	184	40	7		Standard
+hannibal	Hannibal: Rome vs. Carthage	1996 / P7 / Hannibal: Rome vs. / Carthage	Conflict & tactics	1990s	888	940	184	40	7		Standard
+war2004	War of the Ring	2004 · rev. 2011 / P7 / War of the Ring / Z to War for Arrakis	Conflict & tactics	2000s	1192	940	184	40	7		Standard
+risklegacy	Risk Legacy	2011 / Risk Legacy / C from Risk / O to Pandemic Legacy	Conflict & tactics	2010–14	1496	940	184	40			Standard
+rebellion	Star Wars: Rebellion	2016 / P7 / Star Wars: Rebellion / ≈ War of the Ring	Conflict & tactics	2015–19	1800	940	216	40	7		Standard
+ti4	Twilight Imperium: Fourth Edition	2017 / P7 / Twilight Imperium IV / From 1997 edition	Conflict & tactics	2015–19	2040	940	216	40	7		Standard
+arrakis	Dune: War for Arrakis	2024 / P7 / Dune: War for Arrakis / Z from War of the Ring	Conflict & tactics	2023–24	2816	940	184	40	7		Standard
+toy	Toy Battle	2025 / Toy Battle / ≈ Blitzkrieg! · P7	Conflict & tactics	2025–26	3080	940	184	40			Tinted · selected starting point
+pit	Pit	1903 / Pit	Trade & networks	1900–59	328	988	184	40			Standard
+acquire	Acquire	1964 edition / Acquire	Trade & networks	1960–89	632	988	96	40			Standard
+masterpiece	Masterpiece: The Art Auction Game	1970 / Masterpiece	Trade & networks	1960–89	752	988	96	40			Standard
+lr	Lancashire Railways / Volldampf	1998 / P2 / Lancashire Railways / Also published as Volldampf	Trade & networks	1990s	928	988	184	40	2		Standard
+aos	Age of Steam	2002 / P2 / Age of Steam	Trade & networks	2000s	1152	988	128	40	2		Standard
+rrt	Railroad Tycoon: The Boardgame	2005 / P2 / Railroad Tycoon / The Boardgame	Trade & networks	2000s	1304	988	128	40	2		Tinted · selected starting point
+brlanc	Brass: Lancashire	2018 / P2 / Brass: Lancashire / Also: Actions & engines	Trade & networks	2015–19	2000	988	184	40	2	Actions & engines	Standard
+landlord	The Landlord’s Game	1904 patent / P2 / The Landlord’s / Game	Trade & networks	1900–59	328	1036	184	40	2		Standard
+1829	1829	1974 / P2 / 1829	Trade & networks	1960–89	648	1036	184	40	2		Standard
+brass	Brass	2007 / P2 / Brass / Also: Actions & engines	Trade & networks	2000s	1240	1036	184	40	2	Actions & engines	Tinted · selected starting point
+brumb	Brass: Birmingham	2018 / P2 / Brass: Birmingham / Also: Actions & engines	Trade & networks	2015–19	2000	1036	184	40	2	Actions & engines	Tinted · selected starting point
+folkmonopoly	Folk Monopoly variants	Early 20th c. / P2 / Folk / Monopoly	Trade & networks	1900–59	320	1076	128	40	2		Standard
+monopoly	Monopoly	1935 edition / P2 / Monopoly	Trade & networks	1900–59	472	1076	128	40	2		Tinted · selected starting point
+1830	1830: Railways & Robber Barons	1986 / P2 / 1830	Trade & networks	1960–89	664	1076	184	40	2		Standard
+catan	Catan / Die Siedler von Catan	1995 / Catan	Trade & networks	1990s	912	1076	184	40			Tinted · selected starting point
+powergrid	Power Grid	2004 / P2 / Power Grid / Also: Actions & engines	Trade & networks	2000s	1152	1076	128	40	2	Actions & engines	Standard
+ttr	Ticket to Ride	2004 / P2 / Ticket to / Ride	Trade & networks	2000s	1304	1076	128	40	2		Tinted · selected starting point
+ttrlegacy	Ticket to Ride Legacy: Legends of the West	2023 / P2 / Ticket to Ride / Legacy	Trade & networks	2023–24	2688	1076	184	40	2		Tinted · selected starting point
+brpitt	Brass: Pittsburgh	2026 campaign / P2 / Brass: Pittsburgh / Expected 2027 fulfillment	Trade & networks	2025–26	3200	1076	184	40	2		Standard
+puertorico	Puerto Rico	2002 / P6 / Puerto Rico	Actions & engines	2000s	1176	1124	184	40	6		Standard
+terramystica	Terra Mystica	2012 / P6 / Terra Mystica / N to Age of Innovation	Actions & engines	2010–14	1472	1124	136	40	6		Tinted · selected starting point
+concordia	Concordia	2013 / Concordia / ≈ Antike · P6	Actions & engines	2010–14	1632	1124	136	40			Standard
+gaia	Gaia Project	2017 / P6 / Gaia Project	Actions & engines	2015–19	1800	1124	216	40	6		Tinted · selected starting point
+terraform	Terraforming Mars	2016 / P6 / Terraforming Mars / F to Wingspan	Actions & engines	2015–19	2040	1124	216	40	6		Standard
+ark	Ark Nova	2021 / P6 / Ark Nova / 1–4 players · BGA most hours [a]	Actions & engines	2020–22	2384	1124	184	40	6		Tinted · selected starting point
+innovationage	Age of Innovation	2023 / P6 / Age of Innovation / N from Terra Mystica	Actions & engines	2023–24	2688	1124	168	40	6		Standard
+whitecastle	The White Castle	2023 / P6 / The White Castle / From a shared dice brief · P6	Actions & engines	2023–24	2880	1124	168	40	6		Standard
+sanctuary	Sanctuary: An Ark Nova Game	2025 / P6 / Sanctuary / Reworks Ark Nova	Actions & engines	2025–26	3080	1124	184	40	6		Standard
+caylus	Caylus	2005 / P6 / Caylus	Actions & engines	2000s	1208	1172	184	40	6		Standard
+waterdeep	Lords of Waterdeep	2012 / P6 / Lords of Waterdeep / Y from D&D	Actions & engines	2010–14	1472	1172	136	40	6		Standard
+viticulture	Viticulture	2013 / Viticulture / ≈ Agricola	Actions & engines	2010–14	1632	1172	136	40			Standard
+scythe	Scythe	2016 / P6 / Scythe	Actions & engines	2015–19	1800	1172	216	40	6		Tinted · selected starting point
+everdell	Everdell	2018 / P6 / Everdell / R from Race for the Galaxy	Actions & engines	2015–19	2040	1172	216	40	6		Tinted · selected starting point
+emerland	Everdell: Emerland	2026 / P6 / Everdell: Emerland	Actions & engines	2025–26	3200	1172	184	40	6		Standard
+agricola	Agricola	2007 / P6 / Agricola	Actions & engines	2000s	1224	1212	184	40	6		Standard
+caverna	Caverna: The Cave Farmers	2013 / P6 / Caverna	Actions & engines	2010–14	1552	1212	184	40	6		Standard
+feastodin	A Feast for Odin	2016 / A Feast for Odin / ≈ Patchwork	Actions & engines	2015–19	1800	1212	216	40			Standard
+gwt	Great Western Trail	2016 / P2 / Great Western Trail / Also: Trade & networks	Actions & engines	2015–19	2040	1212	216	40	2	Trade & networks	Standard
+endeavor_deep	Endeavor: Deep Sea	2024 / P6 / Endeavor: Deep Sea / Also: Trade & networks	Actions & engines	2023–24	2688	1212	168	40	6	Trade & networks	Standard
+seti	SETI: Search for Extraterrestrial Intelligence	2024 / SETI / ≈ Terraforming Mars	Actions & engines	2023–24	2880	1212	168	40			Standard
+racegalaxy	Race for the Galaxy	2007 / P6 / Race for the Galaxy / R to Everdell	Cards & combinations	2000s	1224	1260	184	40	6		Standard
+kingdom	7 Wonders	2010 / P3 / 7 Wonders / B from Magic	Cards & combinations	2010–14	1472	1260	136	40	3		Standard
+sushigo	Sushi Go!	2013 / P3 / Sushi Go!	Cards & combinations	2010–14	1632	1260	136	40	3		Standard
+duel	7 Wonders Duel	2015 / P3 / 7 Wonders Duel / L to Middle-earth	Cards & combinations	2015–19	1800	1260	216	40	3		Standard
+clank	Clank! A Deck-Building Adventure	2016 / P3 / Clank!	Cards & combinations	2015–19	2040	1260	216	40	3		Standard
+duneimp	Dune: Imperium	2020 / P3 / Dune: Imperium / Deckbuilding + worker placement	Cards & combinations	2020–22	2304	1260	184	40	3		Standard
+uprising	Dune: Imperium – Uprising	2023 / P3 / Dune: Imperium / Uprising	Cards & combinations	2023–24	2688	1260	168	40	3		Standard
+middleduel	The Lord of the Rings: Duel for Middle-earth	2024 / P3 / Duel for Middle-earth / L from 7 Wonders Duel	Cards & combinations	2023–24	2880	1260	168	40	3		Standard
+finspan	Finspan	2025 / Finspan / Inspired by Wingspan	Cards & combinations	2025–26	3080	1260	136	40			Standard
+wingspocket	Wingspan Pocket	2026 / Wingspan Pocket / K from Wingspan	Cards & combinations	2025–26	3240	1260	136	40			Standard
+magic	Magic: The Gathering	1993 / P3 / Magic: The Gathering / B to 7 Wonders	Cards & combinations	1990s	896	1308	184	40	3		Standard
+spiritwarriors2	Spirit Warriors II	Unpublished prototype / P3 / Spirit Warriors II	Cards & combinations	2000s	1208	1308	184	40	3		Standard
+rollgalaxy	Roll for the Galaxy	2014 / P6 / Roll for the / Galaxy	Cards & combinations	2010–14	1472	1308	136	40	6		Standard
+splendor	Splendor	2014 / P3 / Splendor / Also: Actions & engines	Cards & combinations	2010–14	1632	1308	136	40	3	Actions & engines	Standard
+wingspan	Wingspan	2019 / P6 / Wingspan / F from T. Mars / K to Pocket	Cards & combinations	2015–19	2000	1308	184	40	6		Tinted · selected starting point
+wyrmspan	Wyrmspan	2024 / Wyrmspan	Cards & combinations	2023–24	2688	1308	104	40			Standard
+faraway	Faraway	2023 / Faraway	Cards & combinations	2023–24	2816	1308	104	40			Standard
+castlecombo	Castle Combo	2024 / Castle / Combo	Cards & combinations	2023–24	2944	1308	104	40			Standard
+smoky	Forest Shuffle: Smoky Mountains	2026 / Forest Shuffle: / Smoky Mountains	Cards & combinations	2025–26	3200	1308	184	40			Standard
+dominion	Dominion	2008 / P3 / Dominion / Q to Arnak	Cards & combinations	2000s	1240	1348	184	40	3		Standard
+ascension	Ascension	2010 / P3 / Ascension	Cards & combinations	2010–14	1464	1348	88	40	3		Standard
+starrealms	Star Realms	2014 / Star / Realms	Cards & combinations	2010–14	1576	1348	72	40			Standard
+android	Android: Netrunner	2012 / P3 / Netrunner / From 1996 game	Cards & combinations	2010–14	1672	1348	96	40	3		Standard
+arnak	Lost Ruins of Arnak	2020 / P3 / Lost Ruins of Arnak / Q from Dominion	Cards & combinations	2020–22	2288	1348	168	40	3		Standard
+splduel	Splendor Duel	2022 / P3 / Splendor Duel / Also: Actions & engines	Cards & combinations	2020–22	2488	1348	168	40	3	Actions & engines	Standard
+forest	Forest Shuffle	2023 / Forest Shuffle	Cards & combinations	2023–24	2688	1348	184	40			Standard
+dartmoor	Forest Shuffle: Dartmoor	2025 / Forest Shuffle: / Dartmoor	Cards & combinations	2025–26	3080	1348	184	40			Standard
+dnd	Dungeons & Dragons	1974 · Gygax & Arneson / P4 / Dungeons & Dragons / X Gloomhaven / Y Waterdeep	Co-op & campaigns	1960–89	648	1396	184	40	4		Standard
+pathfinder	Pathfinder RPG	2009 / P4 / Pathfinder / From D&D 3.5	Co-op & campaigns	2000s	1152	1396	128	40	4		Standard
+pandemic	Pandemic	2008 / P4 / Pandemic / I to Fate (LOTR)	Co-op & campaigns	2000s	1304	1396	128	40	4		Standard
+panlegacy	Pandemic Legacy: Season 1	2015 / P4 / Pandemic Legacy Season 1 / O from Risk Legacy	Co-op & campaigns	2015–19	1800	1396	136	40	4		Tinted · selected starting point
+arkham	Arkham Horror: The Card Game	2016 / P4 / Arkham Horror / The Card Game	Co-op & campaigns	2015–19	1960	1396	136	40	4		Standard
+themind	The Mind	2018 / P4 / The Mind / M to Take Time	Co-op & campaigns	2015–19	2120	1396	136	40	4		Standard
+crewdeep	The Crew: Mission Deep Sea	2021 / The Crew: / Mission Deep Sea	Co-op & campaigns	2020–22	2384	1396	184	40			Standard
+sky	Sky Team	2023 / P4 / Sky Team / ≈ The Crew	Co-op & campaigns	2023–24	2688	1396	168	40	4		Tinted · selected starting point
+bomb	Bomb Busters	2024 / Bomb Busters / ≈ Hanabi	Co-op & campaigns	2023–24	2880	1396	168	40			Tinted · selected starting point
+fate	The Lord of the Rings: Fate of the Fellowship	2025 / P4 / Fate of the Fellowship / I from Pandemic	Co-op & campaigns	2025–26	3088	1396	136	40	4		Standard
+vantage	Vantage	2025 / P4 / Vantage / From The 7th Continent · P4	Co-op & campaigns	2025–26	3248	1396	136	40	4		Standard
+chainmail	Chainmail	1971 / P4 / Chainmail	Co-op & campaigns	1960–89	640	1444	184	40	4		Standard
+knizialotr	The Lord of the Rings	2000 · Knizia / P4 / Lord of the Rings / Shared goals, scarce resources	Co-op & campaigns	2000s	1152	1444	184	40	4		Standard
+exit	EXIT: The Game	2016 / EXIT: The / Game	Co-op & campaigns	2015–19	1800	1444	136	40			Standard
+gloom	Gloomhaven	2017 / P4 / Gloomhaven / J Frosthaven / X D&D	Co-op & campaigns	2015–19	1960	1444	136	40	4		Standard
+crew	The Crew: The Quest for Planet Nine	2019 / P4 / The Crew / From classic trick-taking	Co-op & campaigns	2015–19	2120	1444	136	40	4		Standard
+dorftable	Dorfromantik: The Board Game	2022 / Dorfromantik / From Dorfromantik (PC)	Co-op & campaigns	2020–22	2296	1444	168	40			Standard
+frost	Frosthaven	2022 / P4 / Frosthaven / J from Gloomhaven	Co-op & campaigns	2020–22	2488	1444	168	40	4		Standard
+daybreak	Daybreak / e-Mission	2023 / Daybreak / ≈ Pandemic	Co-op & campaigns	2023–24	2688	1444	104	40			Standard
+gang	The Gang	2024 / The Gang / From Hold’em	Co-op & campaigns	2023–24	2816	1444	104	40			Standard
+slay	Slay the Spire: The Board Game	2024 / Slay the Spire / From PC original	Co-op & campaigns	2023–24	2944	1444	104	40			Standard
+fellowtrick	The Fellowship of the Ring: Trick-Taking Game	2025 / P4 / Fellowship of the / Ring: Trick-Taking	Co-op & campaigns	2025–26	3088	1444	136	40	4		Standard
+twotowers	The Two Towers: Trick-Taking Game	2026 / The Two Towers / Trick-Taking	Co-op & campaigns	2025–26	3248	1444	136	40			Standard
+sherlock	Sherlock Holmes Consulting Detective	1981 / Sherlock Holmes / Consulting Detective	Co-op & campaigns	1960–89	656	1484	184	40			Standard
+colossus	Shadow of the Colossus	2005 · VIDEO GAME / P4 / Shadow of the Colossus / V to Leviathan Wilds	Co-op & campaigns	2000s	1208	1484	184	40	4		Video game · dashed outline
+hanabi	Hanabi	2010 / P4 / Hanabi / D to Take Time	Co-op & campaigns	2010–14	1464	1484	184	40	4		Tinted · selected starting point
+unlock	Unlock! Escape Adventures	2017 / Unlock! Escape / Adventures	Co-op & campaigns	2015–19	1800	1484	136	40			Standard
+spirit	Spirit Island	2017 / P4 / Spirit Island / ≈ Pandemic	Co-op & campaigns	2015–19	1960	1484	136	40	4		Standard
+marvelchamp	Marvel Champions: The Card Game	2019 / P4 / Marvel / Champions	Co-op & campaigns	2015–19	2120	1484	136	40	4		Standard
+leviathan	Leviathan Wilds	2024 release / P4 / Leviathan Wilds / V from Shadow of the Colossus	Co-op & campaigns	2023–24	2696	1484	232	40	4		Tinted · selected starting point
+taketime	Take Time	2025 / P4 / Take Time / D Hanabi / M The Mind	Co-op & campaigns	2025–26	3088	1484	136	40	4		Tinted · selected starting point
+cozy	Cozy Stickerville	2026 / Cozy Stickerville / ≈ Dorfromantik	Co-op & campaigns	2025–26	3248	1484	136	40			Tinted · selected starting point

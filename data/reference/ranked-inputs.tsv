@@ -1,0 +1,141 @@
+target_id	target_title	rank	source_id	source_title	type	contribution	verified_placement	sources
+mensch	Mensch ärgere Dich nicht	1	pachisi	Pachisi family	Adaptation	Pachisi tradition via European versions	Register only	https://www.deutsche-biographie.de/gnd139623558.html?language=de
+folkmonopoly	Folk Monopoly variants	1	landlord	The Landlord’s Game	Adaptation	Home-made local variants	Map arrow	https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly
+chinese	Chinese Checkers	1	stern	Stern-Halma	Adaptation	Star-board jump race marketed in the US	Register only	https://artsandculture.google.com/asset/game-board-chinese-checkers-j-f-friedel-co/3wE7WhVk6aoR5A?hl=en
+sorry	Sorry!	1	pachisi	Pachisi family	Adaptation	Commercial pawn race from the Pachisi family	Register only	https://www.museumofplay.org/blog/family-aggravation/
+monopoly	Monopoly	1	folkmonopoly	Folk Monopoly variants	Adaptation	Through Darrow to Parker Brothers	Map arrow	https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly
+chutes	Chutes and Ladders	1	snakes	Snakes and Ladders	Adaptation	US version via British editions	Register only	https://artsandculture.google.com/asset/board-game-chutes-ladders-milton-bradley-company/SgEQEuBnRwDkAw?hl=en
+risk	Risk	1	conquete	La Conquête du Monde	Adaptation	Parker Brothers’ US edition	P7 caption	https://www.museumofplay.org/toys/risk/
+diplomacy	Diplomacy	1	chess	Chess	Influence	Economy of moves and board scale	P7 drawing	https://diplom.org/~diparch/resources/calhamer/invention.htm
+diplomacy	Diplomacy	2	hearts	Hearts	Influence	Checking the leader	P7 drawing	https://diplom.org/~diparch/resources/calhamer/invention.htm
+life	The Game of Life	1	checkered	The Checkered Game of Life	Title or license	Centennial title heritage	P9 drawing	https://www.museumofplay.org/toys/the-game-of-life/
+battleship	Battleship	1	ships	Pencil-and-paper ship guessing	Adaptation	Paper grid to plastic boards	Map caption	https://www.museumofplay.org/blog/its-a-hit-battleship-cruises-into-the-national-toy-hall-of-fame/
+dnd	Dungeons & Dragons	1	chainmail	Chainmail	Influence	Miniatures combat and fantasy wargaming rules	Map arrow	https://www.dndbeyond.com/posts/281-happy-founders-day-gary-gygax-dave-arneson-and-the?page=2
+dune	Dune	1	cosmic	Cosmic Encounter	Influence	Asymmetric player powers	Register only	https://boardgamegeek.com/blogpost/3419/interview-peter-olotka-on-cosmic-encounter-and-dne
+1830	1830: Railways & Robber Barons	1	1829	1829	Adaptation	New 18xx design from the series	Map arrow	https://www.lookout-spiele.de/upload/de_1844_1854.html_Rules_1854_EN.pdf#page=16
+pcrail	Sid Meier’s Railroad Tycoon	1	1830	1830: Railways & Robber Barons	Influence	Original PC design team played 1830	P2 drawing	https://openretro.org/file/0b731eb2df7236fb5e83b1fe81f6416cc81e914a/Manual%20%28en%29.pdf#page=177
+magic	Magic: The Gathering	1	cosmic	Cosmic Encounter	Influence	Variable rules and interactions	Map arrow	https://magic.wizards.com/en/news/making-magic/creation-magic-gathering-2013-03-12
+catan	Catan / Die Siedler von Catan	1	catanproto	Teuber’s shared prototype	Adaptation	Settlement and building developed from prototype work	Map caption	https://www.catan.com/sites/default/files/2021-11/dl_Catan-News-2005-1.pdf#page=7
+entdecker	Entdecker	1	catanproto	Teuber’s shared prototype	Adaptation	Exploration developed along a sibling branch	Register only	https://www.catan.com/sites/default/files/2021-11/dl_Catan-News-2005-1.pdf#page=7
+cranium	Cranium	1	scrabble	Scrabble	Influence	Wordplay audience and design brief	Map arrow	https://www.theguardian.com/money/2000/nov/26/observercashsection.theobserver9
+cranium	Cranium	2	pictionary	Pictionary	Influence	Drawing-game inspiration	Map arrow	https://www.theguardian.com/money/2000/nov/26/observercashsection.theobserver9
+aos	Age of Steam	1	lr	Lancashire Railways / Volldampf	Influence	Refined the earlier railway system	Map arrow	https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas
+aos	Age of Steam	2	1829	1829	Influence	18xx family track placement	Register only	https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas
+rrt	Railroad Tycoon: The Boardgame	1	aos	Age of Steam	Adaptation	Reworked Age of Steam for Eagle	Map arrow	https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas
+rrt	Railroad Tycoon: The Boardgame	2	pcrail	Sid Meier’s Railroad Tycoon	Title or license	Railroad Tycoon series license	P2 drawing	https://www.wargamer.pl/downloads/boa_RRT_Manual_r.pdf#page=2
+pandemic	Pandemic	1	knizialotr	The Lord of the Rings	Influence	Cooperative scenario design	Map arrow	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
+dominion	Dominion	1	spiritwarriors2	Spirit Warriors II	Influence	Concept of adding cards to a deck during play	Map arrow	https://dominionstrategy.com/2013/06/24/the-secret-history-of-dominion/
+dominion	Dominion	2	magic	Magic: The Gathering	Influence	Interacting card text and personal decks	P3 drawing	https://dominionstrategy.com/2012/12/20/interview-with-donald-x-vaccarino-part-i-boardgame-design/
+rotw	Railways of the World	1	rrt	Railroad Tycoon: The Boardgame	Adaptation	Reimplemented as Railways of the World	Register only	https://www.eagle-gryphon.com/products/railways-of-the-world-10th-anniversary-edition
+risklegacy	Risk Legacy	1	risk	Risk	Adaptation	Competitive conquest became a persistent campaign	Map letter C	https://www.pcgamer.com/the-making-of-pandemic-legacy/
+panlegacy	Pandemic Legacy: Season 1	1	pandemic	Pandemic	Adaptation	Cooperative outbreak system and roles	Map arrow	https://www.zmangames.com/game/pandemic-legacy-season-1/
+panlegacy	Pandemic Legacy: Season 1	2	risklegacy	Risk Legacy	Influence	Persistent changes and campaign structure	Map letter O	https://www.pcgamer.com/the-making-of-pandemic-legacy/
+scythe	Scythe	1	terramystica	Terra Mystica	Influence	Uncover benefits as buildings leave player mat	Map arrow	https://outsideisoverrated.com/interview-jamey-stegmaier-from-stonemaier-games/
+gloom	Gloomhaven	1	dnd	Dungeons & Dragons	Influence	Named dungeon-campaign inspiration	Map letter X	https://cephalofair.com/blogs/chronicle/value-inspiration
+gloom	Gloomhaven	2	descent	Descent: Journeys in the Dark	Influence	Named dungeon-campaign inspiration	P4 drawing	https://cephalofair.com/blogs/chronicle/value-inspiration
+gloom	Gloomhaven	3	mice	Mice and Mystics	Influence	Named dungeon-campaign inspiration	P4 caption	https://cephalofair.com/blogs/chronicle/value-inspiration
+root	Root	1	coin	Cuba Libre	Influence	Tension among factions with different goals	Map arrow	https://goblins.net/articoli/root-intervista-cole-wehrle-per-il-goblin-magnifico
+root	Root	2	vast	Vast: The Crystal Caverns	Influence	Leder’s house style of deep asymmetry	Map arrow	https://mikkosgameblog.com/2017/11/cole-wehrle-interview/
+brumb	Brass: Birmingham	1	brass	Brass	Adaptation	Standalone sequel with new industries and beer	Map arrow	https://roxley.com/products/brass-birmingham
+wingspan	Wingspan	1	racegalaxy	Race for the Galaxy	Influence	Cards stay in play to make future actions stronger	Map arrow	https://www.thetoycoach.com/podcast/turn-your-hobby-into-a-best-selling-board-game-with-elizabeth-hargrave
+wingspan	Wingspan	2	terraform	Terraforming Mars	Influence	Player mat and sense of progression	Map letter F	https://outsideisoverrated.com/interview-jamey-stegmaier-from-stonemaier-games/
+duneimp	Dune: Imperium	1	clank	Clank! A Deck-Building Adventure	Influence	Design precedent for thematic deckbuilding	Map arrow	https://news.direwolfdigital.com/dune-imperium-designer-diary-1-beginnings/
+frost	Frosthaven	1	gloom	Gloomhaven	Adaptation	Standalone sequel	Map letter J	https://cephalofair.com/blogs/chronicle/frosthaven-is-now-available
+ttrlegacy	Ticket to Ride Legacy: Legends of the West	1	ttr	Ticket to Ride	Adaptation	Route claims become a persistent campaign	Map arrow	https://www.daysofwonder.com/games-news-2/ticket-to-ride-legacy-an-unforgettable-gaming-experience/
+flip	Flip 7	1	studvariant	Seven-card stud house variant	Influence	Risk of repeating a rank in a points-oriented poker variant	P9 drawing	https://peopleofplay.com/blog/catching-up-with-eric-olsen-the-inventor-of-flip-7-and-co-creator-of-messy-table-games
+wyrmspan	Wyrmspan	1	wingspan	Wingspan	Influence	Mechanics of the habitat tableau	Map arrow	https://store.stonemaiergames.com/products/wyrmspan
+wingspocket	Wingspan Pocket	1	wingspan	Wingspan	Adaptation	Bird tableau reworked as a lighter card game	Map letter K	https://europe.stonemaiergames.com/collections/world-of-wingspan/products/wingspan-pocket
+kingdom	7 Wonders	1	magic	Magic: The Gathering	Influence	Drafting and reusable resources	Map letter B	https://opinionatedgamers.com/2012/04/11/the-art-of-design-interviews-to-game-designers-17-antoine-bauza/
+duel	7 Wonders Duel	1	kingdom	7 Wonders	Adaptation	Pass drafting becomes a two-player card display	Map arrow	https://www.rprod.com/en/press/7-wonders-duel
+justone	Just One	1	weareword	We Are The Word	Adaptation	Cooperative word-clue game revised and republished	P8 drawing	https://www.rprod.com/en/press/just-one
+fallrome	Pandemic: Fall of Rome	1	pandemic	Pandemic	Adaptation	Pandemic System becomes cooperative defense of Rome	P4 drawing	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
+crew	The Crew: The Quest for Planet Nine	1	tricktaking	Traditional trick-taking	Influence	Following suit and winning tricks turned into shared missions	Map caption	https://iello.fr/thomas-sing-nous-parle-de-the-crew/
+arnak	Lost Ruins of Arnak	1	dominion	Dominion	Influence	Possibilities of building a deck during play	Map letter Q	https://lovethynerd.com/the-joy-of-board-gaming-an-interview-with-min-and-elwen-of-lost-ruins-of-arnak/
+crewdeep	The Crew: Mission Deep Sea	1	crew	The Crew: The Quest for Planet Nine	Adaptation	Mission system with new task combinations	Map arrow	https://thames-kosmos.myshopify.com/products/the-crew-mission-deep-sea
+heat	Heat: Pedal to the Metal	1	flamme	Flamme Rouge	Influence	Core race mechanics reworked for cars	Map arrow	https://talkingshelfspace.com/origin-stories-heat-pedal-to-the-metal-an-interview-with-co-designer-asger-harding-granerud-part-1/
+splduel	Splendor Duel	1	splendor	Splendor	Adaptation	Permanent gem discounts, with new drafting and victory routes	Map arrow	https://www.spacecowboys-games.com/game/splendor/
+dorftable	Dorfromantik: The Board Game	1	dorfpc	Dorfromantik	Adaptation	Digital tile puzzle becomes shared tabletop campaign	Map caption + footer	https://www.toukana.com/dorfromantik/boardgames
+uprising	Dune: Imperium – Uprising	1	duneimp	Dune: Imperium	Adaptation	Standalone revision adding spies and revised combat	Map arrow	https://news.direwolfdigital.com/dune-imperium-uprising-design-diary-1/
+arcs	Arcs	1	sticheln	Sticheln	Influence	Cards used in the earliest action-economy prototype	Map letter A	https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing
+arcs	Arcs	2	root	Root	Influence	Root’s map system was an action-economy testbed	Map arrow	https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing
+arcs	Arcs	3	oath	Oath: Chronicles of Empire and Exile	Influence	Lessons about campaign states and player-driven stories	Map arrow	https://ledergames.com/blogs/news/arcs-designer-diary-2-interventions-and-origins
+middleduel	The Lord of the Rings: Duel for Middle-earth	1	duel	7 Wonders Duel	Adaptation	Two-player draft with revised victories	Map letter L	https://www.asmodee.co.uk/blogs/news/experience-the-clash-of-good-and-evil-in-the-lord-of-the-rings-duel-for-middle-earth
+gang	The Gang	1	holdem	Texas Hold’em	Adaptation	Poker hand rankings become group inference	Map caption	https://thames-kosmos.myshopify.com/products/the-gang
+slay	Slay the Spire: The Board Game	1	slaypc	Slay the Spire	Adaptation	Digital run and deck system become shared tabletop combat	Map caption + footer	https://www.kickstarter.com/projects/contentiongames/slay-the-spire-the-board-game
+finspan	Finspan	1	wingspan	Wingspan	Influence	Habitat tableau reworked around fish and schooling	Map caption	https://store.stonemaiergames.com/collections/in-stock-products/products/finspan
+fate	The Lord of the Rings: Fate of the Fellowship	1	pandemic	Pandemic	Adaptation	Cooperative puzzle and spreading threat	Map letter I	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
+fate	The Lord of the Rings: Fate of the Fellowship	2	fallrome	Pandemic: Fall of Rome	Influence	Earlier war-themed Pandemic System design	P4 drawing	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
+fate	The Lord of the Rings: Fate of the Fellowship	3	war1977	War of the Ring	Influence	Character-game memories and earlier prototype	Register only	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
+magicath	Magical Athlete	1	magicathorig	Magical Athlete	Adaptation	Japanese racing design reissued and revised	Register only	https://www.cmyk.games/products/magical-athlete
+fellowtrick	The Fellowship of the Ring: Trick-Taking Game	1	familiar	Familiar’s Trouble	Influence	Cooperative trick-taking as design spark	P4 caption	https://troypress.com/interview-with-bryan-bornmueller-designer-of-the-lotr-trick-taking-games/
+fellowtrick	The Fellowship of the Ring: Trick-Taking Game	2	hameln	Hameln Cave	Influence	Cooperative trick-taking as design spark	P4 caption	https://troypress.com/interview-with-bryan-bornmueller-designer-of-the-lotr-trick-taking-games/
+twotowers	The Two Towers: Trick-Taking Game	1	fellowtrick	The Fellowship of the Ring: Trick-Taking Game	Adaptation	Follow-up chapters using the trick-taking system	Map arrow	https://www.officedoggames.com/announcements/announcing-the-lord-of-the-rings-the-two-towers-trick-taking-game/
+vantage	Vantage	1	seventh	The 7th Continent	Influence	Card-based open exploration	P4 drawing	https://www.xolopo.de/vantage/Vantage_Regel_DE_web.pdf#page=15
+android	Android: Netrunner	1	netrunner	Netrunner	Adaptation	Collectible game reworked in a fixed-distribution line	Map caption	https://www.fantasyflightgames.com/en/ffg_blog/23026/original_content
+nullsignal	Netrunner by Null Signal Games	1	android	Android: Netrunner	Adaptation	Community continuation of the game and organized play	Register only	https://nullsignal.games/about/what-is-null-signal/
+coin	Cuba Libre	1	andean	Andean Abyss	Adaptation	Cuba Libre adapts the first COIN design	P7 drawing	https://www.gmtgames.com/cuba/CL-PLAYBOOK-2015.pdf#page=30
+agricola	Agricola	1	caylus	Caylus	Influence	Worker placement followed by repeated play and modification	Map arrow	https://www.lookout-spiele.de/upload/de_ausguck017.html_Ausguck_17_WEB.pdf#page=3
+racegalaxy	Race for the Galaxy	1	puertorico	Puerto Rico	Influence	Role-selection card-game prototype	Map arrow	https://media.gdcvault.com/gdc2018/presentations/Lehmann_Tom_Designing_Race_Galaxy.pdf#page=33
+cn_duet	Codenames: Duet	1	codenames	Codenames	Adaptation	Team word-clue system redesigned as a cooperative pair	Map arrow	https://www.czechgames.com/for-press-games/codenames-duet-2017
+twilight	Twilight Struggle	1	people	We the People	Influence	Card-driven system couples operations and events	Map arrow	https://www.gmtgames.com/living_rules/TSRules2nd.pdf#page=2
+twilight	Twilight Struggle	2	hannibal	Hannibal: Rome vs. Carthage	Influence	Card-driven conflict system	Map arrow	https://www.gmtgames.com/living_rules/TSRules2nd.pdf#page=2
+gwt	Great Western Trail	1	1830	1830: Railways & Robber Barons	Influence	Economic lens for the setting	P2 drawing	https://yellowparable.com/great-western-trail-interview-with-alexander-pfister/
+bureau	Bureau of Investigation: Investigations in Arkham & Elsewhere	1	sherlock	Sherlock Holmes Consulting Detective	Adaptation	Case-book deduction system adapted to an Arkham setting	Register only	https://store.asmodee.com/products/bureau-of-investigation
+gwtnz	Great Western Trail: New Zealand	1	gwt	Great Western Trail	Adaptation	Delivery route and deckbuilding reworked as a standalone entry	Register only	https://store.asmodee.com/products/great-western-trail-new-zealand
+sanctuary	Sanctuary: An Ark Nova Game	1	ark	Ark Nova	Adaptation	Zoo development and action ideas refined for a shorter design	Map arrow	https://capstone-games.com/products/sanctuary?variant=50822859850030
+steampower	Steam Power	1	via	Via Nebula	Influence	Returns to an earlier Via Nebula concept	Map caption	https://talkingshelfspace.com/origin-stories-brass-an-interview-with-designer-martin-wallace/
+steampower	Steam Power	2	aos	Age of Steam	Influence	Track construction	Map caption	https://talkingshelfspace.com/origin-stories-brass-an-interview-with-designer-martin-wallace/
+steampower	Steam Power	3	brass	Brass	Influence	Factories and shared use of their goods	Map caption	https://talkingshelfspace.com/origin-stories-brass-an-interview-with-designer-martin-wallace/
+werewolf	Werewolf tradition	1	mafia	Mafia	Adaptation	Hidden-team voting game rethemed around villagers and werewolves	Map arrow	https://bloodontheclocktower.com/blogs/news/behind-the-curtain-4-werewolf-clocktower-how-they-are-different-how-they-are-the-same
+resistance	The Resistance	1	werewolf	Werewolf tradition	Influence	Hidden teams reworked around mission outcomes and voting	Map arrow	https://indieboardsandcards.com/our-games/the-resistance/
+avalon	The Resistance: Avalon	1	resistance	The Resistance	Adaptation	Mission-based bluffing with Arthurian roles	Map arrow	https://indieboardsandcards.com/our-games/the-resistance-avalon/
+endeavor_sail	Endeavor: Age of Sail	1	endeavor	Endeavor	Adaptation	Historical trading and route system revised for a new edition	Register only	https://www.burntislandgames.com/endeavor-age-of-sail
+atmosapp	Atmosfear: The Gatekeeper	1	nightmare	Nightmare / Atmosfear	Adaptation	Prerecorded VHS host becomes an interactive app host	Register only	https://www.nfsa.gov.au/collection/item/nightmare-video-board-game
+cartoheroes	Cartographers Heroes	1	carto	Cartographers	Adaptation	Terrain drawing game expanded as a standalone follow-up	Map arrow	https://thunderworksgames.com/products/cartographers-heroes-board-game
+blood	Blood on the Clocktower	1	werewolf	Werewolf tradition	Influence	Kept hidden teams and day–night voting, changed participation after death	Map arrow	https://bloodontheclocktower.com/blogs/news/behind-the-curtain-4-werewolf-clocktower-how-they-are-different-how-they-are-the-same
+endeavor_deep	Endeavor: Deep Sea	1	endeavor_sail	Endeavor: Age of Sail	Adaptation	Action and capability system reworked for ocean exploration and new modes	P6 drawing	https://www.burntislandgames.com/post/endeavor-deep-sea-explore-and-conserve
+taketime	Take Time	1	themind	The Mind	Influence	Early prototype used a similar silent ordering structure	Map letter M	https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/
+taketime	Take Time	2	hanabi	Hanabi	Influence	Player-developed communication conventions informed the planning phase	Map letter D	https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/
+onenightjp	One Night Werewolf	1	werewolf	Werewolf tradition	Influence	The Werewolf format condensed into one night and one vote	Map arrow	https://www.4gamer.net/games/999/G999905/20140331066/
+onenight	One Night Ultimate Werewolf	1	onenightjp	One Night Werewolf	Adaptation	Japanese one-night design adapted for the Ultimate edition	Map arrow	https://boardgamegeek.com/blog/1/blogpost/24181/bezier-games-prepares-one-night-ultimate-werewolf
+secrethitler	Secret Hitler	1	werewolf	Werewolf tradition	Influence	Hidden teams as a starting point; added policy evidence	Map letter E	https://medium.com/%40tommygents/hidden-information-in-secret-hitler-f71d0251ee82
+secrethitler	Secret Hitler	2	avalon	The Resistance: Avalon	Influence	Resistance/Avalon group decisions as a point of departure	Map arrow	https://medium.com/%40tommygents/hidden-information-in-secret-hitler-f71d0251ee82
+railinkc	Railroad Ink Challenge	1	railink	Railroad Ink	Adaptation	Shared route drawing with new goals and standalone editions	Map arrow	https://horribleguild.com/us/game/railroad-ink-challenge/
+sanjuan	San Juan	1	puertorico	Puerto Rico	Adaptation	Card-game adaptation of the production economy	P6 caption	https://www.gamesprecipice.com/tom-lehmann/
+rollgalaxy	Roll for the Galaxy	1	racegalaxy	Race for the Galaxy	Adaptation	Space empire phases reworked through dice	Map arrow	https://boardgamegeek.com/blogpost/35058/designer-diary-roll-galaxy
+powergrid	Power Grid	1	funkenschlag	Funkenschlag	Adaptation	Drawn electrical networks reworked on a printed map	P2 caption	https://2f-games.com/2f-spiele/power-grid-game-family/funkenschlag-2001/
+gaia	Gaia Project	1	terramystica	Terra Mystica	Adaptation	Asymmetric factions and spatial engines reworked in space	Map arrow	https://shop.asmodee.ca/en/capstone-games/csgzf001
+innovationage	Age of Innovation	1	terramystica	Terra Mystica	Adaptation	The Terra Mystica system with more configurable factions	Map letter N	https://capstone-games.com/products/age-of-innovation/
+caverna	Caverna: The Cave Farmers	1	agricola	Agricola	Adaptation	Farming worker placement reimagined	Map arrow	https://cdn.svc.asmodee.net/corporate/uploads/2018/02/pr-20180209-asmodee-lookout-games-en.pdf#page=1
+everdell	Everdell	1	agricola	Agricola	Influence	Occupation and improvement cards become the focus	Map arrow	https://gamingtrend.com/interviews/crazy-eights-james-wilson-on-everdell/
+everdell	Everdell	2	racegalaxy	Race for the Galaxy	Influence	Card tableau as the center of the design	Map letter R	https://gamingtrend.com/interviews/crazy-eights-james-wilson-on-everdell/
+emerland	Everdell: Emerland	1	everdell	Everdell	Adaptation	Woodland worker placement and tableau in a new standalone design	Map arrow	https://www.asmodee.co.uk/products/tabstg3303-everdell-emerland
+dartmoor	Forest Shuffle: Dartmoor	1	forest	Forest Shuffle	Adaptation	Habitat tableau reworked for Dartmoor	Map arrow	https://www.lookout-spiele.de/en/games/dartmoor.html
+smoky	Forest Shuffle: Smoky Mountains	1	forest	Forest Shuffle	Adaptation	Habitat tableau reworked with waterways	Map arrow	https://www.lookout-spiele.de/en/games/smoky.html
+ascension	Ascension	1	dominion	Dominion	Influence	First tested the rotating offer with Dominion cards	Map arrow	https://nevernormalshow.com/episodes/justin-gary/transcript/
+ascension	Ascension	2	magic	Magic: The Gathering	Influence	Changing card availability suggested a rotating market	P3 drawing	https://abuggedlife.com/2011/11/10/interview-with-justin-gary-creator-of-the-ascension-deck-building-game/
+starrealms	Star Realms	1	ascension	Ascension	Influence	Experience with deckbuilding and a deliberate move to direct duels	Map arrow	https://geeklyinc.com/an-interview-with-star-realms-co-creator-rob-dougherty/
+sushigo	Sushi Go!	1	fairytale	Fairy Tale	Influence	Pass drafting	P3 drawing	https://www.mojo-nation.com/sushi-go-creator-phil-walker-harding-accessibility-creativity-future-sushi-series/
+sushigo	Sushi Go!	2	kingdom	7 Wonders	Influence	Pass drafting	Map arrow	https://www.mojo-nation.com/sushi-go-creator-phil-walker-harding-accessibility-creativity-future-sushi-series/
+kingtokyo	King of Tokyo	1	yahtzee	Yahtzee	Influence	Dice rerolls redesigned for interaction	Map arrow	https://www.jeanbooknerd.com/2019/10/richard-garfield-interview.html
+mysterium	Mysterium	1	dixit	Dixit	Influence	Illustrated cards as association clues	Map letter H	https://teseraru.com/article/414981/
+leviathan	Leviathan Wilds	1	colossus	Shadow of the Colossus	Influence	Climbing giants and the emotional premise	Map letter V	https://leviathanwilds.com/blog/dev-diary-2-climb
+leviathan	Leviathan Wilds	2	gloom	Gloomhaven	Influence	Dual-use cards	Map arrow	https://www.reddit.com/r/boardgames/comments/vy51hp/we_are_moon_crab_games_exffgzman_designersartists/
+leviathan	Leviathan Wilds	3	marvelchamp	Marvel Champions: The Card Game	Influence	Cards can be spent as resources	Map arrow	https://www.reddit.com/r/boardgames/comments/vy51hp/we_are_moon_crab_games_exffgzman_designersartists/
+leviathan	Leviathan Wilds	4	pandemic	Pandemic	Influence	An escalating, variable threat deck	Register only	https://www.reddit.com/r/boardgames/comments/vy51hp/we_are_moon_crab_games_exffgzman_designersartists/
+unmatched	Unmatched	1	epicduels	Star Wars: Epic Duels	Adaptation	Card-driven character skirmish restored and revised	Map arrow	https://restorationgames.com/wp-content/uploads/2019/07/UM-Battle_of_Legends_vol1_Rules-two-page.pdf#page=9
+unmatched	Unmatched	2	tannhauser	Tannhäuser	Influence	Pathfinding inspired colored map zones	P7 drawing	https://restorationgames.com/wp-content/uploads/2025/01/UM-SO-Set-Rules.pdf#page=6
+marvelchamp	Marvel Champions: The Card Game	1	lotrlcg	The Lord of the Rings: The Card Game	Influence	Deliberate reference point for cooperative encounter design	P4 drawing	https://www.tabletopgaming.co.uk/features/marvel-champions-marvels-comic-book-superheroes-are-assembling-in-fantasy-flights-latest-living-card-game-but-its-not-just-about-wearing-the-suit/
+marvelchamp	Marvel Champions: The Card Game	2	arkham	Arkham Horror: The Card Game	Influence	Deliberate reference point for scenario difficulty and goals	P4 drawing	https://www.tabletopgaming.co.uk/features/marvel-champions-marvels-comic-book-superheroes-are-assembling-in-fantasy-flights-latest-living-card-game-but-its-not-just-about-wearing-the-suit/
+whitecastle	The White Castle	1	redcathedral	The Red Cathedral	Influence	Compact dice-driven design as a development precedent	P6 drawing	https://devirgames.com/designer-diary-the-white-castle
+waterdeep	Lords of Waterdeep	1	dnd	Dungeons & Dragons	Title or license	Forgotten Realms setting	Map letter Y	https://media.wizards.com/downloads/dnd/DnD_LOW_Rulebook_EN.pdf
+coup	Coup	1	resistance	The Resistance	Title or license	Shared fictional setting in the Indie Boards & Cards edition	P1 drawing	https://www.buffalolib.org/sites/default/files/gaming-unplugged/inst/Coup%20Instructions.pdf#page=8
+ti4	Twilight Imperium: Fourth Edition	1	ti1	Twilight Imperium	Adaptation	Original space empire game and fourth edition	P7 drawing	https://www.fantasyflightgames.com/en/news/2017/11/15/meet-the-creator/
+labyrinth	Labyrinth: The War on Terror	1	twilight	Twilight Struggle	Influence	Model for strategic-scale card-driven conflict	P7 drawing	https://www.gmtgames.com/living_rules/Labyrinth-PLAYBOOK-2010.pdf#page=15
+andean	Andean Abyss	1	labyrinth	Labyrinth: The War on Terror	Influence	Two-sided asymmetry extended to four competing factions	P7 drawing	https://www.gmtgames.com/andeanabyss/AAPLAYBOOK-3.pdf#page=27
+tokyoduel	King of Tokyo Duel	1	kingtokyo	King of Tokyo	Adaptation	Selective rerolls rebuilt for a two-player contest	P9 drawing	https://iellogames.com/richard-garfields-designer-diary-for-king-of-tokyo-duel-%E2%AD%90/
+returnking	The Return of the King: Trick-Taking Game	1	twotowers	The Two Towers: Trick-Taking Game	Adaptation	Third standalone trick-taking chapter	P4 drawing	https://www.officedoggames.com/announcements/announcing-the-lord-of-the-rings-the-return-of-the-king-trick-taking-game/
+brlanc	Brass: Lancashire	1	brass	Brass	Adaptation	Revised edition of the 2007 original	Map arrow	https://roxley.com/collections/all/products/brass-lancashire?currency=GBP
+brpitt	Brass: Pittsburgh	1	brumb	Brass: Birmingham	Adaptation	Standalone Brass follow-up	P2 drawing	https://roxley.com/products/brass-pittsburgh
+pathfinder	Pathfinder RPG	1	dnd	Dungeons & Dragons	Adaptation	D&D lineage through its 3.5 open rules	Map arrow	https://paizo.com/blog/paizo-publishing-reg-announces-the-em-pathfinder-rpg-em-trade
+arrakis	Dune: War for Arrakis	1	war2004	War of the Ring	Influence	The action-dice system carries over	Map letter Z	https://www.cmon.com/design-diary-2-let-the-dice-flow/

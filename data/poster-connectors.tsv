@@ -1,0 +1,80 @@
+source_id	target_id	style
+codenames	cn_duet	Arrow
+fellowtrick	twotowers	Arrow
+aos	rrt	Arrow
+risklegacy	panlegacy	Continuation O
+pandemic	panlegacy	Arrow
+kingdom	duel	Arrow
+clank	duneimp	Arrow
+duneimp	uprising	Arrow
+splendor	splduel	Arrow
+flamme	heat	Arrow
+root	arcs	Arrow
+cosmic	magic	Arrow
+wingspan	wingspocket	Continuation K
+pictionary	cranium	Arrow
+scrabble	cranium	Arrow
+mafia	werewolf	Arrow
+werewolf	blood	Arrow
+resistance	avalon	Arrow
+coin	root	Arrow
+railink	railinkc	Arrow
+carto	cartoheroes	Arrow
+duel	middleduel	Continuation L
+ark	sanctuary	Arrow
+wingspan	wyrmspan	Arrow
+crew	crewdeep	Arrow
+themind	taketime	Continuation M
+sticheln	arcs	Continuation A
+brass	brumb	Arrow
+risk	risklegacy	Continuation C
+hanabi	taketime	Continuation D
+terraform	wingspan	Continuation F
+everdell	emerland	Arrow
+ttr	ttrlegacy	Arrow
+pandemic	fate	Continuation I
+gloom	frost	Continuation J
+onenightjp	onenight	Arrow
+avalon	secrethitler	Arrow
+racegalaxy	rollgalaxy	Arrow
+agricola	caverna	Arrow
+terramystica	gaia	Arrow
+terramystica	scythe	Arrow
+epicduels	unmatched	Arrow
+dominion	ascension	Arrow
+kingdom	sushigo	Arrow
+forest	dartmoor	Arrow
+forest	smoky	Arrow
+terramystica	innovationage	Continuation N
+werewolf	secrethitler	Continuation E
+yahtzee	kingtokyo	Arrow
+dominion	arnak	Continuation Q
+werewolf	resistance	Arrow
+agricola	everdell	Arrow
+racegalaxy	everdell	Continuation R
+racegalaxy	wingspan	Arrow
+caylus	agricola	Arrow
+vast	root	Arrow
+colossus	leviathan	Continuation V
+gloom	leviathan	Arrow
+marvelchamp	leviathan	Arrow
+landlord	folkmonopoly	Arrow
+folkmonopoly	monopoly	Arrow
+1829	1830	Arrow
+lr	aos	Arrow
+knizialotr	pandemic	Arrow
+spiritwarriors2	dominion	Arrow
+magic	kingdom	Continuation B
+puertorico	racegalaxy	Arrow
+people	twilight	Arrow
+hannibal	twilight	Arrow
+oath	arcs	Arrow
+ascension	starrealms	Arrow
+dnd	gloom	Continuation X
+werewolf	onenightjp	Arrow
+brass	brlanc	Arrow
+chainmail	dnd	Arrow
+dnd	pathfinder	Arrow
+dnd	waterdeep	Continuation Y
+war2004	arrakis	Continuation Z
+dixit	mysterium	Continuation H

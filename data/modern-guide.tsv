@@ -1,0 +1,136 @@
+id	play_family	player_fit	complexity	playing_experience
+duel	Card duels & drafting	Designed for two	Medium	Tactical denial and multiple win routes
+middleduel	Card duels & drafting	Designed for two	Medium	Tactical denial, map contest and three victory races
+android	Card duels & drafting	Designed for two	Heavy	Asymmetric bluffing and pregame deck construction
+splduel	Card duels & drafting	Designed for two	Medium	Shared market, token denial and alternate victories
+kingdom	Card duels & drafting	Group-first	Medium	Pass drafting and neighboring-player interaction
+toy	Spatial tactics & pattern puzzles	Designed for two	Light	Direct tile combat and positional tactics
+azul	Spatial tactics & pattern puzzles	Two supported	Light	Open drafting with shared-supply blocking
+cascadia	Spatial tactics & pattern puzzles	Two supported	Light	Personal habitat puzzle with shared draft
+harmonies	Spatial tactics & pattern puzzles	Two supported	Light	Personal 3D tile puzzle with shared draft
+castles	Spatial tactics & pattern puzzles	Two supported	Medium	Dice assignment, hex placement and contested supply
+rebirth	Spatial tactics & pattern puzzles	Two supported	Light	Shared map, placement and regional majority
+splendor	Tableau & economic engines	Two supported	Light	Efficient permanent discounts with shared supply
+terraform	Tableau & economic engines	Two supported	Heavy	Economic engine, common milestones and map positioning
+wingspan	Tableau & economic engines	Two supported	Medium	Parallel habitat engines and shared draft
+wyrmspan	Tableau & economic engines	Two supported	Medium	Cave sequencing and dragon combos
+finspan	Tableau & economic engines	Two supported	Light	Parallel fish tableaus and schooling combos
+wingspocket	Tableau & economic engines	Two supported	Light	Compact card-only engine with row activation
+forest	Tableau & economic engines	Two supported	Medium	Shared card supply, multi-use cards and habitat combos
+ark	Tableau & economic engines	Two supported	Heavy	Action timing, zoo tableau and conservation races
+seti	Tableau & economic engines	Two supported	Heavy	Tight action economy, card flexibility and rotating map
+scythe	Tableau & economic engines	Two supported	Heavy	Asymmetric action engines and board pressure
+terramystica	Tableau & economic engines	Two supported	Heavy	Spatial competition and faction engines
+brumb	Trade, routes & shared infrastructure	Two supported	Heavy	Mutual infrastructure, tight economy and timing
+ttrlegacy	Trade, routes & shared infrastructure	Two supported	Medium	Route blocking and persistent changes across sessions
+duneimp	Worker placement & hybrid strategy	Two with special rules	Heavy	Place agents, improve deck and contest battles
+uprising	Worker placement & hybrid strategy	Two with special rules	Heavy	Place agents, improve deck and negotiate conflict risk
+arnak	Worker placement & hybrid strategy	Two supported	Medium	Place explorers, improve deck and climb research track
+clank	Deckbuilding & bag building	Two supported	Medium	Build a deck during a race to loot and escape
+quacks	Racing, betting & push-your-luck	Two supported	Light	Parallel bag-building and push-your-luck
+risklegacy	Asymmetric conflict & map control	Group-first	Medium	Conquest and persistent changes across sessions
+root	Asymmetric conflict & map control	Two supported	Heavy	Different faction rules and a contested map. Matchup matters.
+arcs	Asymmetric conflict & map control	Two supported	Heavy	Trick-inspired action control, clashes and ambition races
+tokyo	Asymmetric conflict & map control	Two supported	Light	Direct pressure, dice rerolls and knockout risk
+panlegacy	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Shared crisis management and persistent consequences
+spirit	Cooperative crisis, puzzles & campaigns	Two supported	Heavy	Asymmetric powers and group planning on a defended map
+gloom	Cooperative crisis, puzzles & campaigns	Two supported	Heavy	Tactical scenarios, hand depletion, progressing campaign
+frost	Cooperative crisis, puzzles & campaigns	Two supported	Heavy	Tactical scenarios and town progression
+sky	Cooperative crisis, puzzles & campaigns	Designed for two	Light	Silent dice allocation and tightly coupled decisions
+dorftable	Cooperative crisis, puzzles & campaigns	Two supported	Light	Shared placement puzzle and unlocks
+fate	Cooperative crisis, puzzles & campaigns	Two supported	Heavy	Shared threat management and asymmetric character duties
+arkham	Cooperative crisis, puzzles & campaigns	Two supported	Heavy	Construct decks before play and make consequential choices across scenarios
+slay	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Build decks over a run and coordinate combat
+vantage	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Separate exploration with occasional collaboration
+crew	Trick-taking & short card games	Two with special rules	Light	Follow suit but cooperatively win specific tricks
+crewdeep	Trick-taking & short card games	Two with special rules	Light	Cooperative tricks and variable missions
+fellowtrick	Trick-taking & short card games	Two with special rules	Light	Follow suit, win specific cards and progress through chapters
+twotowers	Trick-taking & short card games	Two with special rules	Light	Shared chapter goals with role-specific objectives
+gang	Trick-taking & short card games	Group-first	Light	Read poker probabilities and infer the group's combined hand order
+scout	Trick-taking & short card games	Two with special rules	Light	Climb over a previous play without rearranging the hand
+seasalt	Trick-taking & short card games	Two supported	Light	Collect sets and decide when to end the hand
+flip	Racing, betting & push-your-luck	Group-first	Light	Press your luck until a repeated number busts the round
+kittens	Trick-taking & short card games	Two supported	Light	Draw risk, card denial and elimination
+heat	Racing, betting & push-your-luck	Two supported	Medium	Deck-managed speed and tactical movement on a track
+flamme	Racing, betting & push-your-luck	Two supported	Light	Manage card pace and exploit slipstream
+hotstreak	Racing, betting & push-your-luck	Group-first	Light	Bet on an unpredictable shared race
+codenames	Party clues & social play	Group-first	Light	Two teams decode word associations. Duet is a separate two-player edition.
+justone	Party clues & social play	Group-first	Light	Group clues with a matching-clue penalty
+wavelength	Party clues & social play	Group-first	Light	Discuss where a clue sits along a spectrum
+hues	Party clues & social play	Group-first	Light	Associate language with shades and guess positions
+therapist	Party clues & social play	Group-first	Light	Prompt response and judge selection; adult humor
+hitster	Party clues & social play	Two supported	Light	App-assisted listening and chronological placement
+jinxo	Party clues & social play	Group-first	Light	Predict the answers other people will give
+bomb	Cooperative crisis, puzzles & campaigns	Two supported	Light	Deduce hidden wires under communication constraints
+cn_duet	Party clues & social play	Designed for two, supports teams	Light	Exchange clues as partners across a shared word grid
+gwt	Deckbuilding & bag building	Two supported	Heavy	Build a cattle deck and time a route through shared stops
+gwtnz	Deckbuilding & bag building	Two supported	Heavy	Develop a sheep deck and manage repeated runs and shipping routes
+micro	Deduction & logic	Two supported	Light	Investigate an illustrated city and trace a case through time
+bureau	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Pick leads, read case entries and make open-ended deductions together
+sanctuary	Tableau & economic engines	Two supported	Medium	Balance a changing action row with a compact zoo development puzzle
+hanabi	Cooperative crisis, puzzles & campaigns	Two supported	Light	Give clues about your partner’s hand and complete shared sequences
+avalon	Hidden roles & bluffing	Group-first	Light	Build trust and detect hidden saboteurs through mission votes
+qwixx	Roll-and-write & flip-and-write	Two supported	Light	Mark number rows and decide which scoring opportunities to forego
+patchwork	Spatial tactics & pattern puzzles	Designed for two	Light	Compete for a useful tile while budgeting time to complete a quilt
+exit	Cooperative crisis, puzzles & campaigns	Two supported	Light	Solve physical puzzles together in a one-session escape-room box
+themind	Cooperative crisis, puzzles & campaigns	Two supported	Light	Use silence and timing to put cards in order as a team
+carto	Roll-and-write & flip-and-write	Two supported	Light	Draw terrain with shared prompts and different scoring challenges
+cartoheroes	Roll-and-write & flip-and-write	Two supported	Light	Draw terrain and plan around ambushes and heroes
+blood	Hidden roles & bluffing	Group-first	Heavy	Argue, bluff and vote in a live group with a human storyteller
+daybreak	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Build climate solutions and coordinate responses to shared threats
+endeavor_deep	Tableau & economic engines	Two supported	Medium	Develop a crew to open more actions, then explore or compete by mode
+castlecombo	Tableau & economic engines	Two supported	Light	Draft a nine-card tableau and arrange adjacency bonuses
+taketime	Cooperative crisis, puzzles & campaigns	Two supported	Light	Place hidden cards as partners and solve a shared arrangement puzzle
+cozy	Cooperative crisis, puzzles & campaigns	Two supported	Light	Make story choices and create a shared town across sessions
+cah	Party clues & social play	Group-first	Light	Choose the response that best fits a prompt for a rotating judge
+onenight	Hidden roles & bluffing	Group-first	Light	Read changed roles, discuss one night’s actions, then vote
+secrethitler	Hidden roles & bluffing	Group-first	Light	Use votes and policy outcomes to infer allegiances
+unlock	Cooperative crisis, puzzles & campaigns	Two supported	Light	Share timed card-based escape puzzles with an app
+railink	Roll-and-write & flip-and-write	Two supported	Light	Draw personal route networks from shared dice
+railinkc	Roll-and-write & flip-and-write	Two supported	Light	Draw personal route networks and race for extra objectives
+coin	Asymmetric conflict & map control	Two supported	Heavy	Coordinate actions across factions with different goals and capabilities
+onenightjp	Hidden roles & bluffing	Group-first	Light	Short hidden-role rounds without player elimination
+rollgalaxy	Tableau & economic engines	Two supported	Medium	Assign dice in secret and build a space economy
+gaia	Tableau & economic engines	Two supported	Heavy	Build a network and develop a faction through research
+innovationage	Tableau & economic engines	Two supported	Heavy	Configure a faction and compete for space and upgrades
+caverna	Worker placement & hybrid strategy	Two supported	Heavy	Expand a farm and a cave with a fixed action pool
+feastodin	Worker placement & hybrid strategy	Two supported	Heavy	Turn action chains into a tightly fitted tile tableau
+concordia	Tableau & economic engines	Two supported	Medium	Expand on the map and score through your reusable action cards
+everdell	Worker placement & hybrid strategy	Two supported	Medium	Place workers and build a town of interacting cards
+emerland	Worker placement & hybrid strategy	Two supported	Medium	Explore new spaces and develop a woodland tableau
+dartmoor	Tableau & economic engines	Two supported	Medium	Assemble a habitat from multipurpose cards
+smoky	Tableau & economic engines	Two supported	Medium	Build habitats around streams and new synergies
+ascension	Deckbuilding & bag building	Two supported	Medium	Buy from a rotating row and defeat monsters
+starrealms	Deckbuilding & bag building	Two supported	Light	Buy ships and bases and attack the opposing player
+sushigo	Card duels & drafting	Two supported	Light	Pass a hand and assemble rewarding sets
+kingtokyo	Racing, betting & push-your-luck	Group-first	Light	Reroll dice to score, heal or attack
+loveletter	Deduction & logic	Two supported	Light	Read a tiny deck and infer who is holding what
+kingdomino	Spatial tactics & pattern puzzles	Two supported	Light	Balance turn order and the value of a land tile
+sagrada	Spatial tactics & pattern puzzles	Two supported	Medium	Place colored dice under spatial constraints
+mysterium	Cooperative crisis, puzzles & campaigns	Group-first	Medium	Interpret surreal art as clues to a mystery
+turing	Deduction & logic	Two supported	Medium	Test possible codes against physical verifiers
+leviathan	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Climb huge creatures and cooperate using asymmetric decks
+unmatched	Asymmetric conflict & map control	Two supported	Medium	Position fighters and time attacks from distinct decks
+agentavenue	Card duels & drafting	Two supported	Light	Offer one visible card and one hidden card
+faraway	Tableau & economic engines	Two supported	Light	Play left to right and score from right to left
+marvelchamp	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Construct a hero deck and tackle a villain scenario
+trio	Deduction & logic	Group-first	Light	Ask for high and low cards to reveal sets
+captainflip	Racing, betting & push-your-luck	Two supported	Light	Keep a drawn tile or commit to its reverse
+whitecastle	Worker placement & hybrid strategy	Two supported	Heavy	Draft a die and chain limited turns into multiple actions
+tagteam	Card duels & drafting	Two supported	Medium	Order a deck to program a team of fighters
+waterdeep	Worker placement & hybrid strategy	Two supported	Medium	Send agents to gather adventurers and complete quests
+viticulture	Worker placement & hybrid strategy	Two supported	Medium	Time workers across seasons to grow grapes and fill wine orders
+coup	Hidden roles & bluffing	Group-first	Light	Claim characters, challenge rivals and protect hidden influence
+cryptid	Deduction & logic	Two with special rules	Medium	Combine partial information to find a unique map hex
+ti4	Asymmetric conflict & map control	Group-first	Heavy	Trade and bargain as distinctive factions race to political and strategic objectives
+istanbul	Trade, routes & shared infrastructure	Two supported	Medium	Route a merchant and assistants through a busy market
+isleskye	Spatial tactics & pattern puzzles	Two supported	Medium	Price tiles and shape a territory around rotating goals
+paleo	Cooperative crisis, puzzles & campaigns	Two supported	Medium	Infer risks and coordinate a shared survival story
+livingforest	Racing, betting & push-your-luck	Two supported	Medium	Build a deck and press your luck before choosing actions
+challengers	Deckbuilding & bag building	Two supported	Medium	Draft a team and run it through repeated automatic duels
+vast	Asymmetric conflict & map control	Two supported	Heavy	Play radically different roles in a changing cave
+oath	Asymmetric conflict & map control	Group-first	Heavy	Negotiate shifting allegiances as each game's history can change the next
+brlanc	Trade, routes & shared infrastructure	Good at two with adjustments	Heavy	Build links and industries while opponents may consume shared resources and help flip your tiles.
+brpitt	Trade, routes & shared infrastructure	Publisher lists a two-player board	Heavy	Compete for industries and transportation in the Steel Belt. Profile follows published campaign materials.
+rebellion	Asymmetric conflict & map control	Designed around a duel	Heavy	Assign leaders to raids, political missions and searches while the Rebel base stays hidden.
+arrakis	Asymmetric conflict & map control	Designed around a duel	Heavy	Roll and assign action dice. Harkonnens protect the spice economy while Atreides and Fremen mount an insurgency with different victory goals.
