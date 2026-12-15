@@ -8,13 +8,30 @@ ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps i
 
 ## Print an existing edition
 
-Print the latest edition at actual size on 48 × 32 inch stock. It includes Moon Colony Bloodbath in the Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-15-r5/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
+Print the latest edition at actual size on 48 × 32 inch stock. For future editions, look in the footer for the print tag and the direct link to the original PDF. It includes Moon Colony Bloodbath in the Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-15-r5/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
 1. **Get the build tools.** Open Terminal. If the tools are missing, run `xcode-select --install`, click **Install** when macOS prompts you, and wait for setup to finish. Apple’s Command Line Tools provide Git, Make, and Python on current Macs.
-2. **Download a working copy.** A repository is the project’s collection of source files and change history. Cloning it makes a copy of both on your Mac. The first command below puts the copy in a folder named `boardgames-through-time`. The second command tells Terminal to work in that folder.
-3. **Build the poster.** The third command builds from that folder. `make` runs the project’s build instructions, installs the Python packages it needs on the first run, and writes the PDF.
+2. **Choose how to get the source files.** For a one-time build, use the ZIP steps below. To get a copy you can update or contribute to, follow the Git steps.
+
+### Build from the source ZIP
+
+1. On the [latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r5), look under **Assets** and click **Source code (zip)**. In Finder, open Downloads and double-click the ZIP if your Mac hasn't already unpacked it. The extracted folder has a name like `boardgames-through-time-print-2026-12-15-r5` and contains `README.md` and `Makefile`.
+2. In Terminal, type `cd` followed by a space, drag the extracted folder from Finder into the Terminal window, and press Return. This tells Terminal to work in that folder.
+3. Run these commands one at a time. The first builds the poster and the second opens it in your PDF viewer.
+
+```sh
+make
+open build/board-games-through-time.pdf
+```
+
+The first build downloads its Python packages and can take a few minutes. You can also open `build/board-games-through-time.pdf` in Finder. This ZIP workflow uses the Mac build tools and works without Git commands or a GitHub account.
+
+### Build from a Git copy
+
+1. **Download a working copy.** A repository is the project’s collection of source files and change history. Cloning it makes a copy of both on your Mac. The first command below puts the copy in a folder named `boardgames-through-time`. The second command tells Terminal to work in that folder.
+2. **Build the poster.** The third command builds from that folder. `make` runs the project’s build instructions, installs the Python packages it needs on the first run, and writes the PDF.
 
 ```sh
 git clone https://github.com/rgoerwit/boardgames-through-time.git
@@ -24,7 +41,7 @@ make
 
 Open the `build` folder in Finder and double-click `board-games-through-time.pdf`. From Terminal, `open build/board-games-through-time.pdf` does the same thing. Print at actual size on 48 × 32 inch stock.
 
-**Using Codex?** Open the `boardgames-through-time` folder in Codex and ask, “Build the poster, help me install anything missing, and show me where to open the PDF.” Codex may ask you to approve Apple’s installer or allow the first download of Python packages. A GitHub account is only needed when you want to contribute through GitHub. [Set up Codex for this checkout](#set-up-codex-for-this-checkout)
+**Using Codex?** Open the extracted or cloned folder in Codex and ask, “Build the poster, help me install anything missing, and show me where to open the PDF.” Codex may ask you to approve Apple’s installer or allow the first download of Python packages. A GitHub account is only needed when you want to contribute through GitHub. [Set up Codex for this checkout](#set-up-codex-for-this-checkout)
 
 ## Build details
 
