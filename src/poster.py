@@ -594,7 +594,7 @@ def masthead(d):
     d.rect(0,0,W,H,PAPER)
     d.rect(54,52,14,135,TEAL)
     d.text(95,131,'Board Games Through Time','headline',90)
-    d.text(99,182,'Board and card game lineages from the early commercial era to 2026','body',28,MUTED)
+    d.text(99,182,'Tabletop board-game lineages from the early commercial era to 2026','body',28,MUTED)
     d.text(1230,181,'Blue tabs lead to close-ups below.', 'strong',17,NAVY)
     d.text(1230,204,'Match letters across gaps. “Also” names a second play lane.', 'body',17,INK)
     d.line(1810,57,1810,198,LINE,1.4)

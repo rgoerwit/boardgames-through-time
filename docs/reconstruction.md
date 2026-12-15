@@ -18,7 +18,7 @@ Use the first relevant commercial edition unless the card explicitly identifies 
 | 2023–24 | Recent play and awards |
 | 2025–26 | New releases and current games |
 
-Start from the dated November 27, 2026 logged-play snapshot. Treat it as a sample of reported sessions. Use separately labeled market evidence, publisher sales, Board Game Arena activity, awards, retail rankings and historical evidence when weighting inclusion. Reserve space for foundational older designs and contextual stations. Use the [chronology export](../data/reference/chronology.tsv) for exact band coordinates and station counts.
+Start from the dated November 27, 2026 logged-play snapshot. Treat it as a sample of reported sessions. Use separately labeled market evidence, publisher sales, Board Game Arena activity, awards, retail rankings and historical evidence when weighting inclusion. Reserve space for foundational older designs and contextual stations. Apply the [selection rule for adjacent formats](architecture.md#use-game-rules-and-calibrate-evidence) to standalone card games and video games. Use the [chronology export](../data/reference/chronology.tsv) for exact band coordinates and station counts.
 
 ## Taxonomy
 
@@ -69,4 +69,4 @@ Use [the roster and ranked inputs](../data/reference/) for the complete records 
 
 The coordinate origin is the upper-left corner. The vector page is 3456 × 2304 points. Use x = 54–3400 for the content frame, y = 263–303 for the band headers and y = 304 as the start of nine lanes, each 136 points high. Close-ups are 1106 × 204 points. Their column origins are 54, 1174 and 2294, and row origins are 1563, 1772 and 1981. The code and manifests carry the exact positions, labels, routing and panel order.
 
-Trace Everdell, Arcs, Unmatched and Leviathan Wilds in both directions. Verify that a letter appears at both endpoint cards, each printed legend type occurs on the map or a close-up, and each video game has a board-game relationship. Shadow of the Colossus inspired Leviathan Wilds. Railroad Tycoon connects board and screen. The footer traces the tabletop adaptations of Dorfromantik and Slay the Spire. The specimen list of trading-card games and actual play stays off the poster. Inspect dense labels, close-ups and changed arrows at actual print size.
+Trace Everdell, Arcs, Unmatched and Leviathan Wilds in both directions. Verify that a letter appears at both endpoint cards, each printed legend type occurs on the map or a close-up, and each adjacent-format entry has a material, supported board-game connection. Shadow of the Colossus inspired Leviathan Wilds. Railroad Tycoon connects board and screen. The footer traces the tabletop adaptations of Dorfromantik and Slay the Spire. The specimen list of trading-card games and actual play stays off the poster. Inspect dense labels, close-ups and changed arrows at actual print size.
