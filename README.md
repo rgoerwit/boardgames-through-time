@@ -12,9 +12,9 @@ Print the latest edition at actual size on 48 × 32 inch stock. It includes Moon
 
 ## Mac quick start
 
-1. If Git, Make or Python are missing, run `xcode-select --install` in Terminal to install Apple's Command Line Tools. Wait for installation to finish.
-2. Clone the public repo. A GitHub account is needed only if you plan to contribute. To use Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, select Codex and open the cloned folder.
-3. Run `make` in that folder, or ask Codex: **“Run make and give me the print-ready PDF.”**
+1. **Get the build tools.** Open Terminal. If the tools are missing, run `xcode-select --install`, click **Install** when macOS prompts you, and wait for setup to finish. Apple’s Command Line Tools provide Git, Make, and Python on current Macs.
+2. **Download a working copy.** A repository is the project’s collection of source files and change history. Cloning it makes a copy of both on your Mac. The first command below puts the copy in a folder named `boardgames-through-time`. The second command tells Terminal to work in that folder.
+3. **Build the poster.** The third command builds from that folder. `make` runs the project’s build instructions, installs the Python packages it needs on the first run, and writes the PDF.
 
 ```sh
 git clone https://github.com/rgoerwit/boardgames-through-time.git
@@ -22,11 +22,13 @@ cd boardgames-through-time
 make
 ```
 
-Open `build/board-games-through-time.pdf` and print it at actual size on 48 × 32 inch stock. The build also generates an SVG, PNG preview and reference TSVs.
+Open the `build` folder in Finder and double-click `board-games-through-time.pdf`. From Terminal, `open build/board-games-through-time.pdf` does the same thing. Print at actual size on 48 × 32 inch stock.
+
+**Using Codex?** Open the `boardgames-through-time` folder in Codex and ask, “Build the poster, help me install anything missing, and show me where to open the PDF.” Codex may ask you to approve Apple’s installer or allow the first download of Python packages. A GitHub account is only needed when you want to contribute through GitHub. [Set up Codex for this checkout](#set-up-codex-for-this-checkout)
 
 ## Build details
 
-The first run creates `.venv/` and installs the dependencies from `requirements.txt`. Later runs reuse the environment and reinstall dependencies when that file changes. Run `make release` to refresh the artwork and tables checked into the repo. Run `make check` to verify structure and links in the checked-in TSVs, PDF and SVG without the print fonts.
+The first run creates `.venv/`, a private Python setup inside this project folder, and installs the dependencies from `requirements.txt` there. Later runs reuse the environment and reinstall dependencies when that file changes. Run `make release` to refresh the artwork and tables checked into the repo. Run `make check` to verify structure and links in the checked-in TSVs, PDF and SVG without the print fonts.
 
 The build needs Python 3.9 or newer with `venv`. The first dependency install needs access to the Python package index or a local package cache. If Codex's sandbox blocks that install, grant network access for the build when prompted or run `make` in Terminal from the same checkout. Subsequent builds use the dependencies already in `.venv/`. Use `make BOOTSTRAP_PYTHON=/path/to/python3` on a fresh checkout to select a newer interpreter. Use `make PYTHON=/path/to/venv/bin/python` to use an existing environment with the repo's dependencies installed.
 
