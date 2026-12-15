@@ -2,13 +2,13 @@
 
 A curated 48 × 32 inch map of board and card game design through November 2026. It starts from games current players recognize and traces the earlier designs that explain them. Follow a favorite game backward to see which ideas it borrowed, which designs it reworked, and which games make useful comparisons in play.
 
-[Print releases](https://github.com/rgoerwit/boardgames-through-time/releases) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
+[Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r2) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
 
 ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps its editorial decisions, evidence and drawing instructions in readable files so a human or a different AI can review and reproduce it.
 
 ## Print an existing edition
 
-Download the PDF from [Print releases](https://github.com/rgoerwit/boardgames-through-time/releases) and print at actual size on 48 × 32 inch stock. The download requires no local build.
+Print the latest edition at actual size on 48 × 32 inch stock. It includes Catan: New Energies in the Trade & networks close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-15-r2/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
@@ -52,7 +52,7 @@ PIP_NO_INDEX=1 PIP_FIND_LINKS=/path/to/wheelhouse make
 Use a separate clone at the release tag, run the source build, and compare with the PDF committed at the tag. `cmp` exits successfully and prints nothing when the files match.
 
 ```sh
-git clone --branch print-2026-12-15 --single-branch \
+git clone --branch print-2026-12-15-r2 --single-branch \
   https://github.com/rgoerwit/boardgames-through-time.git boardgames-through-time-print
 cd boardgames-through-time-print
 make
