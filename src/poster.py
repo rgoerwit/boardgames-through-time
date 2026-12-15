@@ -21,6 +21,9 @@ DATA = ROOT / 'data'
 OUTPUT = Path(environ.get('POSTER_OUTPUT_DIR', ROOT / 'build'))
 OUTPUT.mkdir(parents=True, exist_ok=True)
 STEM = 'board-games-through-time'
+REPOSITORY_URL = 'https://github.com/rgoerwit/boardgames-through-time'
+# Set this to the planned tag when preparing the final artwork in a print release PR.
+PRINT_RELEASE_TAG = None
 W, H = 3456, 2304
 PAPER, WHITE = '#FAF6ED', '#FFFCF6'
 INK, MUTED, LINE = '#192B2B', '#4B605D', '#D5D9CB'
@@ -932,7 +935,21 @@ def legend(d):
     d.text(73,y,'No documented onward link in this map','body',15,MUTED)
     d.text(540,y,'[a] Board Game Arena, 2025 play recap','body',17,TEAL,href='https://en.boardgamearena.com/news?id=1025')
     d.text(1640,y,'[b] BGG logged plays · 30 days to Nov 27, 2026','body',17,TEAL,href='https://bgmanual.com/lists/most-played-boardgames')
-    d.text(3399,y,'Source register and poster notes','strong',16,TEAL,'right',href='https://github.com/rgoerwit/boardgames-through-time/blob/main/docs/reconstruction.md')
+    d.text(3399,y,'Source register and poster notes','strong',16,TEAL,'right',href=f'{REPOSITORY_URL}/blob/main/docs/reconstruction.md')
+
+    if PRINT_RELEASE_TAG:
+        edition = f'Print edition {PRINT_RELEASE_TAG}'
+        pdf_url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf'
+        label = 'Original PDF'
+    else:
+        edition = 'Working proof'
+        pdf_url = f'{REPOSITORY_URL}/releases/latest/download/{STEM}.pdf'
+        label = 'Latest published PDF'
+    d.group('print-provenance')
+    d.text(55,2278,edition,'strong',16,NAVY)
+    x = 55 + width(edition,'strong',16) + 22
+    d.text(x,2278,f'{label} · {pdf_url}','body',16,TEAL,href=pdf_url)
+    d.end()
     d.end()
 
 
