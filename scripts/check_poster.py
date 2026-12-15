@@ -1,0 +1,129 @@
+"""Check source tables and the committed print files without rendering fonts."""
+import csv
+from pathlib import Path
+from xml.etree import ElementTree
+
+from pypdf import PdfReader
+
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+ART = ROOT / 'poster'
+STEM = 'board-games-through-time'
+XLINK = '{http://www.w3.org/1999/xlink}href'
+
+
+def require(condition, message):
+    if not condition:
+        raise SystemExit(message)
+
+
+def read_table(path):
+    quoting = csv.QUOTE_NONE if path.parent == DATA else csv.QUOTE_MINIMAL
+    with path.open(encoding='utf-8', newline='') as stream:
+        rows = csv.reader(stream, delimiter='\t', quoting=quoting)
+        header = next(rows, [])
+        require(header and all(header) and len(header) == len(set(header)),
+                f'{path.name}: invalid or missing header')
+        result = []
+        for row in rows:
+            require(len(row) == len(header), f'{path.name}:{rows.line_num}: expected {len(header)} fields')
+            result.append(dict(zip(header, row)))
+    return result
+
+
+def index(rows, fields, label):
+    keys = [tuple(row[field] for field in fields) for row in rows]
+    require(all(all(key) for key in keys), f'{label}: missing identifier')
+    require(len(keys) == len(set(keys)), f'{label}: duplicate identifier')
+    return set(keys)
+
+
+def check_data():
+    tables = {path.name: read_table(path) for path in sorted(DATA.glob('*.tsv'))}
+    reference = {path.name: read_table(path) for path in sorted((DATA / 'reference').glob('*.tsv'))}
+    roster_batches = ('games', 'modern-games', 'review-games', 'present-games',
+                      'revision-games', 'euro-games', 'genre-games')
+    roster = {}
+    for batch in roster_batches:
+        name = f'{batch}.tsv'
+        rows = tables[name]
+        index(rows, ('id',), name)
+        roster.update((row['id'], row) for row in rows)
+    games = set(roster)
+    require(games, 'No roster game IDs')
+    published_roster = reference['game-roster.tsv']
+    require(index(published_roster, ('id',), 'Game roster') == {(game,) for game in games},
+            'Published game-roster IDs differ from the source roster')
+    for row in published_roster:
+        game = row['id']
+        require(all(row.get(field) == value for field, value in roster[game].items()),
+                f'{game}: published roster differs from the authoritative game row')
+    require(index(reference['game-lineage.tsv'], ('id',), 'Game lineage') == {(game,) for game in games},
+            'Published game-lineage IDs differ from the source roster')
+
+    for name, rows in (*tables.items(), *reference.items()):
+        for row in rows:
+            ids = [value for field, value in row.items()
+                   if value and field in ('id', 'first_id', 'second_id', 'source_id', 'target_id')]
+            for field in ('game_ids', 'display_game_ids'):
+                if row.get(field):
+                    ids.extend(row[field].split(','))
+            require(set(ids) <= games, f'{name}: unknown game IDs {sorted(set(ids) - games)}')
+
+    pair = ('source_id', 'target_id')
+    comparisons = index(tables['map-comparisons.tsv'], ('first_id', 'second_id'), 'Comparisons')
+    comparison_displays = index(tables['map-comparison-display.tsv'], ('first_id', 'second_id'),
+                                'Comparison placements')
+    require(comparisons == comparison_displays, 'Every rules comparison needs one placement record')
+    editorial_pairs = comparisons.copy()
+    for name, rows in tables.items():
+        if name == 'relationships.tsv' or name.endswith('-relationships.tsv'):
+            editorial_pairs.update(index(rows, pair, name))
+    require(index(reference['relationships.tsv'], pair, 'Relationship register') == editorial_pairs,
+            'Published relationship pairs differ from the source tables')
+
+    source_routes = tables['poster-connectors.tsv']
+    published_routes = reference['map-routes.tsv']
+    require(index(source_routes, pair, 'Source routes') == index(published_routes, pair, 'Published routes'),
+            'Published route pairs differ from the source route table')
+    require({(r['source_id'], r['target_id'], r['style']) for r in source_routes} ==
+            {(r['source_id'], r['target_id'], r['placement']) for r in published_routes},
+            'Published route placements differ from the source route table')
+    stations = {game for game, in index(reference['map-stations.tsv'], ('id',), 'Published stations')}
+    require(all(a in stations and b in stations and a != b
+                for a, b in index(published_routes, pair, 'Route endpoints')),
+            'A published route is missing a distinct station endpoint')
+    return stations, published_routes
+
+
+def check_artwork(stations, routes):
+    svg = ElementTree.parse(ART / f'{STEM}.svg').getroot()
+    require(svg.attrib.get('viewBox') == '0 0 3456 2304'
+            and svg.attrib.get('width') == '48in' and svg.attrib.get('height') == '32in',
+            'SVG dimensions differ from the 48 × 32 inch print specification')
+    groups = {node.attrib['id']: node for node in svg.iter() if 'id' in node.attrib}
+    require({key[5:] for key in groups if key.startswith('game-')} == stations,
+            'SVG station IDs differ from the station manifest')
+    require({key for key in groups if key.startswith('edge-')} ==
+            {f"edge-{row['source_id']}-{row['target_id']}" for row in routes if row['placement'] == 'Arrow'},
+            'Direct arrows in the SVG differ from the route manifest')
+    for row in routes:
+        if row['placement'] == 'Arrow':
+            continue
+        a, b = row['source_id'], row['target_id']
+        for origin, target in ((a, b), (b, a)):
+            require(any(node.get(XLINK) == f'#game-{target}' for node in groups[f'game-{origin}'].iter()),
+                    f'Missing continuation link {origin} → {target}')
+
+    pdf = PdfReader(ART / f'{STEM}.pdf')
+    require(len(pdf.pages) == 1 and tuple(pdf.pages[0].mediabox) == (0, 0, 3456, 2304),
+            'PDF must be one 48 × 32 inch page')
+    require(pdf.pages[0].get('/Annots'), 'The PDF is missing its navigation and source annotations')
+
+
+if __name__ == '__main__':
+    station_ids, map_routes = check_data()
+    check_artwork(station_ids, map_routes)
+    print(f'Checked source and reference TSVs, {len(station_ids)} stations, '
+          f'{len(map_routes)} routes and the 48 × 32 inch PDF and SVG.')

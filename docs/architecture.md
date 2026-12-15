@@ -1,0 +1,41 @@
+# Editorial and technical architecture
+
+## Select from the present and trace backward
+
+The poster is a curated map of how games people play today came to play the way they do. Its visual chronology reads left to right. Its editorial research starts with recognizable current games on the right and works backward through their strongest inputs. Start a revision with dated evidence of play, sales, awards or reach. Keep each signal's audience, channel and dates visible in the register. Use the existing snapshot as a baseline until there is a reason and evidence to advance the coverage window. Keep release dates, later popularity, reissues, prototypes and announced availability distinct.
+
+Give modern cohorts wider bands per year and more slots. An older design earns a station when it explains an important modern branch or provides exceptional historical orientation. Save minor precedents, side branches and historically interesting games with little modern impact for a close-up or the research register. The map's emphasis and print area stay fixed through routine updates. Exhaustive lists, new lanes, new page sizes and sweeping reroutes change the project's scope and merit a separate decision.
+
+For a proposed addition, identify the particular edition and what a reader gains by seeing it. A well-supported link to a prominent current game carries more weight than age, novelty or a matching theme. A highly recognizable current game can merit a station for its own play story. Before leaving a modern station isolated, check for a specific precedent, recognizable rules parallel or close-up handoff. Preserve an honest gap where the evidence is thin. For a proposed exclusion, identify what lineage would become unreadable and consider moving the title to a panel or the register. Record the decision when it would otherwise be easy to reverse in a later edit.
+
+## Use game rules and calibrate evidence
+
+Read as an experienced tabletop player. Compare a concrete decision in both games, including what is chosen, what it costs, who competes for it and what it changes. Check the edition credits, publisher history, rulebook or designer account before relying on a review or comparison from another AI. Evaluate the substance of reader feedback separately from how it is worded. If photos or notes are ambiguous, record the interpretation and confidence and ask only when competing readings would materially change the artwork.
+
+Keep documented influence, adaptation or sequel, title or shared-setting heritage, and rules comparisons distinct. A familiar comparison can suggest influence. Shared authorship, chronological order and similar mechanics each fall short of proving it. Show a strong recognizable comparison with the rules-parallel mark, and record plausible but unconfirmed influence as such in the register or qualified panel prose. Use the relationship legend in the [reconstruction guide](reconstruction.md). If a new mark is ever introduced by agreement, use it on the artwork and verify the legend points to an actual example.
+
+Use one primary play lane plus a secondary fit when it helps explain a hybrid. Trade & networks describes routes, exchange and shared infrastructure. Actions & engines describes action selection and building productive capabilities. Brass legitimately fits both. A video game earns a station or panel mention when a real relationship explains the lineage of a tabletop game. A list of trading-card games or other adjacent formats needs a lineage story to earn print space.
+
+## Allocate limited print space
+
+Rank each input by how much it explains the target's play. Promote the strongest route to the main map when the reader can trace it at print size. Use matching lettered continuations for long or crowded routes, especially across the Cards and Actions lanes. Prefer one clear comparison annotation for a pair and use the close-ups for other significant inputs. Keep weak or repetitive parallels in the register. Preserve the poster's connection-rich character by improving a route before dropping it. Proof each affected station, both ends of any route and the blue tab's actual close-up.
+
+## Source-to-output map
+
+```text
+data/ editable TSVs + src/poster.py + src/genre_panels.py
+        → generated PDF and SVG in build/
+        → lineage audit and exporters → preview and reference tables in build/
+        → make release → checked-in poster/ and data/reference/
+```
+
+| Change | Review and update |
+| --- | --- |
+| Add or exclude a title or edition | Update the appropriate `data/*games.tsv` batch. Review `poster-roles.tsv` for its effective display role. Check any `modern-guide.tsv` profile and the play-family mappings in `src/lineage_audit.py`. For a main-map station, check row placement and date in `src/poster.py`, panel tabs, and related connectors, comparisons and notes. A title kept only for documented context can stay in the register. |
+| Revise a primary family or secondary fit | Review `modern-guide.tsv` and `src/lineage_audit.py` for the finer play family. Use `revision-lanes.tsv` for a display-lane override and `cross-lanes.tsv` for an “Also” annotation. Check the target lane, panel and nearby routes. |
+| Correct the printed name, date, note or legend | Update the roster for factual corrections. Inspect `SHORT_TITLES`, `stamp()`, `NOTE`, the legend definitions and the affected close-up in `src/` for separate print wording. If a game ID is already valid, keep it stable through a rename. |
+| Add, remove or reclassify a relationship | Edit the applicable `data/*relationships.tsv` row and source. Update input ranking and caption checks in `src/lineage_audit.py` where relevant. Update `poster-connectors.tsv` for a main-map route, `src/genre_panels.py` for a close-up, or both. For a parallel, check both comparison tables and the isolate handoff table. |
+| Change popularity evidence or the coverage window | Update `play-snapshot.tsv` or the relevant roster evidence, retaining the source and observation window. When the scope advances, review the title/subtitle, date bounds, labels, footer source note and chronology docs together. |
+| Record an editorial decision | Use `evidence-review.tsv` for a contested reading or attribution and `wall-priority.tsv` for a review of which close-up inputs deserve map space. Edit the relevant source rows and geometry when a decision changes the artwork. |
+
+The [data dictionary](data-dictionary.md) gives the exact input and export inventory. The [reconstruction guide](reconstruction.md) is the reference for taxonomy, date bands, marks, examples and dimensions. Search for a game's stable ID across `data/` and `src/` before removing or renaming it. Preserve released evidence and dates as historical snapshots when advancing them. Changes to the generator or chart data regenerate affected outputs through `make release` on a feature branch. Check the diffs, run `make check`, proof altered artwork, and use a pull request to change `main`.
