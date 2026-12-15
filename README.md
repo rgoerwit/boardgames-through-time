@@ -8,15 +8,25 @@ ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps i
 
 ## Build the poster
 
-Use Python 3.10 or newer and GNU Make. The exact layout uses Arial, Arial Bold, Arial Narrow Bold and Georgia. The generator defaults to the macOS supplemental font folder. On other systems, point `POSTER_FONT_DIR` to a folder from a licensed font installation containing `Arial.ttf`, `Arial Bold.ttf`, `Arial Narrow Bold.ttf` and `Georgia.ttf`. If the fonts are unavailable, use the checked-in PDF for printing.
+On macOS, clone the repo and run `make`. The stock Apple Command Line Tools provide Git, Make and Python on supported Macs. The first build creates `.venv/` and installs the dependencies from `requirements.txt`. Later builds reuse the environment and reinstall dependencies when that file changes.
 
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-make poster PYTHON=.venv/bin/python
+git clone https://github.com/rgoerwit/boardgames-through-time.git
+cd boardgames-through-time
+make
 ```
 
-The command writes the PDF, SVG, preview and TSV exports to `build/` and checks the drawing against the relationship data. Without Make, run `.venv/bin/python src/poster.py` followed by `.venv/bin/python scripts/export_tables.py`. Use `make release PYTHON=.venv/bin/python` to refresh the checked-in outputs after review. Print the PDF at actual size on 48 × 32 inch stock.
+The build writes the verified 48 × 32 inch PDF, SVG, preview and TSV exports to `build/`. Print the PDF at actual size. Run `make release` when you want to refresh the checked-in artwork and reference tables.
+
+The build needs Python 3.9 or newer with `venv` and internet access for the first dependency install. If a Mac is missing Apple's command-line tools, install them with `xcode-select --install`. Use `make BOOTSTRAP_PYTHON=/path/to/python3` on a fresh checkout to select a newer interpreter. Use `make PYTHON=/path/to/venv/bin/python` to use an existing environment with the repo's dependencies installed.
+
+The exact layout uses Arial, Arial Bold, Arial Narrow Bold and Georgia. The generator defaults to the macOS supplemental font folder. For a different installation, set `POSTER_FONT_DIR` to a folder containing `Arial.ttf`, `Arial Bold.ttf`, `Arial Narrow Bold.ttf` and `Georgia.ttf` from a licensed installation. The checked-in PDF is available for printing on a machine without those fonts.
+
+## Set up Codex for this checkout
+
+Codex is optional for the build. If you want to edit or review the chart with Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, and choose Codex. Open the cloned folder as a local project and reuse that sidebar project for future chats. The checkout already includes `AGENTS.md`, so you can start with the project's instructions and sources in place. [OpenAI's guide to projects and chats](https://learn.chatgpt.com/docs/projects)
+
+If the Codex CLI is on your PATH, `make codex` opens the current checkout on macOS by passing its canonical folder path to `codex app`. The target can be rerun and does not provision any named project. If the app asks you to add the folder, do that once, then select the existing project for that folder. From the CLI, running `codex` in the checkout already uses it as the working project. [Codex CLI command reference](https://learn.chatgpt.com/docs/developer-commands?surface=cli#codex-app)
 
 ## Repository map
 
