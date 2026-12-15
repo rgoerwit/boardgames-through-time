@@ -1,5 +1,9 @@
 # Changelog
 
+## [print-2026-12-15-r5](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r5)
+
+- Included the beginner-friendly Mac quick start in the source ZIP. This edition uses the revision 4 print artwork.
+
 ## [print-2026-12-15-r4](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r4)
 
 - Added this release history. This edition uses the revision 3 print artwork.
