@@ -94,6 +94,25 @@ def check_data():
     require(all(a in stations and b in stations and a != b
                 for a, b in index(published_routes, pair, 'Route endpoints')),
             'A published route is missing a distinct station endpoint')
+    # Archived entries can preserve evidence in the register, but cannot reappear on the poster.
+    panel_games = {
+        game.split(':', 1)[0]
+        for row in reference['close-up-rows.tsv']
+        for column in row['sequence'].split(' → ')
+        for game in column.split(', ')
+    }
+    review = tables['adjacent-format-review.tsv']
+    index(review, ('id',), 'Adjacent-format review')
+    for row in review:
+        game, decision = row['id'], row['disposition']
+        endpoints = set(filter(None, row['board_game_ids'].split(',')))
+        require(row['rationale'] and row['sources'], f'{game}: missing rationale or source')
+        require(decision in {'Archive', 'Lineage', 'Board format'},
+                f'{game}: invalid adjacent-format decision')
+        require((decision == 'Lineage') == bool(endpoints) and endpoints <= games - {game},
+                f'{game}: invalid board-game endpoint list')
+        if decision == 'Archive':
+            require(game not in stations | panel_games, f'{game}: archived title appears on the poster')
     return stations, published_routes
 
 

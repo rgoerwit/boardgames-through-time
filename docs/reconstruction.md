@@ -63,7 +63,7 @@ Use the release date for reading direction and rank inputs by contribution to th
 | Leviathan Wilds | Shadow of the Colossus, Gloomhaven, Marvel Champions and Pandemic | V traces climbing fantasy. Two map arrows trace card use. Pandemic remains in the register. |
 | Dune: War for Arrakis | War of the Ring | Z marks the documented action-dice lineage. P7 compares play with Star Wars: Rebellion. |
 
-Use [the roster and ranked inputs](../data/reference/) for the complete records and game-specific sources. The [evidence review](../data/evidence-review.tsv) preserves decisions including uncertain readings of the feedback about Dune and Lords of Waterdeep. Other examples from that review include the Chainmail → D&D → Pathfinder branch, the Werewolf → One Night Werewolf route and the shared clue-matching comparison involving Dixit.
+Use [the roster and ranked inputs](../data/reference/) for the complete records and game-specific sources. The [evidence review](../data/evidence-review.tsv) preserves decisions including uncertain readings of the feedback about Dune and Lords of Waterdeep. Other examples from that review include the Chainmail → D&D → Pathfinder branch and the documented Dixit → Mysterium influence. The [title-by-title format review](../data/adjacent-format-review.tsv) records which card and video games earn a place, which titles use board-like play spaces, and which records are kept for research only.
 
 ## Artwork and proof
 

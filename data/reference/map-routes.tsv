@@ -1,6 +1,5 @@
 source_id	target_id	placement	type	contribution	first_source
 codenames	cn_duet	Arrow	Adaptation	Team word-clue system redesigned as a cooperative pair	https://www.czechgames.com/for-press-games/codenames-duet-2017
-fellowtrick	twotowers	Arrow	Adaptation	Follow-up chapters using the trick-taking system	https://www.officedoggames.com/announcements/announcing-the-lord-of-the-rings-the-two-towers-trick-taking-game/
 aos	rrt	Arrow	Adaptation	Reworked Age of Steam for Eagle	https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas
 risklegacy	panlegacy	Continuation O	Influence	Persistent changes and campaign structure	https://www.pcgamer.com/the-making-of-pandemic-legacy/
 pandemic	panlegacy	Arrow	Adaptation	Cooperative outbreak system and roles	https://www.zmangames.com/game/pandemic-legacy-season-1/
@@ -23,7 +22,6 @@ carto	cartoheroes	Arrow	Adaptation	Terrain drawing game expanded as a standalone
 duel	middleduel	Continuation L	Adaptation	Two-player draft with revised victories	https://www.asmodee.co.uk/blogs/news/experience-the-clash-of-good-and-evil-in-the-lord-of-the-rings-duel-for-middle-earth
 ark	sanctuary	Arrow	Adaptation	Zoo development and action ideas refined for a shorter design	https://capstone-games.com/products/sanctuary?variant=50822859850030
 wingspan	wyrmspan	Arrow	Influence	Mechanics of the habitat tableau	https://store.stonemaiergames.com/products/wyrmspan
-crew	crewdeep	Arrow	Adaptation	Mission system with new task combinations	https://thames-kosmos.myshopify.com/products/the-crew-mission-deep-sea
 themind	taketime	Continuation M	Influence	Early prototype used a similar silent ordering structure	https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/
 sticheln	arcs	Continuation A	Influence	Cards used in the earliest action-economy prototype	https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing
 brass	brumb	Arrow	Adaptation	Standalone sequel with new industries and beer	https://roxley.com/products/brass-birmingham
@@ -34,7 +32,6 @@ everdell	emerland	Arrow	Adaptation	Woodland worker placement and tableau in a ne
 ttr	ttrlegacy	Arrow	Adaptation	Route claims become a persistent campaign	https://www.daysofwonder.com/games-news-2/ticket-to-ride-legacy-an-unforgettable-gaming-experience/
 pandemic	fate	Continuation I	Adaptation	Cooperative puzzle and spreading threat	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
 gloom	frost	Continuation J	Adaptation	Standalone sequel	https://cephalofair.com/blogs/chronicle/frosthaven-is-now-available
-onenightjp	onenight	Arrow	Adaptation	Japanese one-night design adapted for the Ultimate edition	https://boardgamegeek.com/blog/1/blogpost/24181/bezier-games-prepares-one-night-ultimate-werewolf
 avalon	secrethitler	Arrow	Influence	Resistance/Avalon group decisions as a point of departure	https://medium.com/%40tommygents/hidden-information-in-secret-hitler-f71d0251ee82
 racegalaxy	rollgalaxy	Arrow	Adaptation	Space empire phases reworked through dice	https://boardgamegeek.com/blogpost/35058/designer-diary-roll-galaxy
 agricola	caverna	Arrow	Adaptation	Farming worker placement reimagined	https://cdn.svc.asmodee.net/corporate/uploads/2018/02/pr-20180209-asmodee-lookout-games-en.pdf#page=1
@@ -43,8 +40,6 @@ terramystica	scythe	Arrow	Influence	Uncover benefits as buildings leave player m
 epicduels	unmatched	Arrow	Adaptation	Card-driven character skirmish restored and revised	https://restorationgames.com/wp-content/uploads/2019/07/UM-Battle_of_Legends_vol1_Rules-two-page.pdf#page=9
 dominion	ascension	Arrow	Influence	First tested the rotating offer with Dominion cards	https://nevernormalshow.com/episodes/justin-gary/transcript/
 kingdom	sushigo	Arrow	Influence	Pass drafting	https://www.mojo-nation.com/sushi-go-creator-phil-walker-harding-accessibility-creativity-future-sushi-series/
-forest	dartmoor	Arrow	Adaptation	Habitat tableau reworked for Dartmoor	https://www.lookout-spiele.de/en/games/dartmoor.html
-forest	smoky	Arrow	Adaptation	Habitat tableau reworked with waterways	https://www.lookout-spiele.de/en/games/smoky.html
 terramystica	innovationage	Continuation N	Adaptation	The Terra Mystica system with more configurable factions	https://capstone-games.com/products/age-of-innovation/
 werewolf	secrethitler	Continuation E	Influence	Hidden teams as a starting point; added policy evidence	https://medium.com/%40tommygents/hidden-information-in-secret-hitler-f71d0251ee82
 yahtzee	kingtokyo	Arrow	Influence	Dice rerolls redesigned for interaction	https://www.jeanbooknerd.com/2019/10/richard-garfield-interview.html
@@ -69,9 +64,7 @@ puertorico	racegalaxy	Arrow	Influence	Role-selection card-game prototype	https:/
 people	twilight	Arrow	Influence	Card-driven system couples operations and events	https://www.gmtgames.com/living_rules/TSRules2nd.pdf#page=2
 hannibal	twilight	Arrow	Influence	Card-driven conflict system	https://www.gmtgames.com/living_rules/TSRules2nd.pdf#page=2
 oath	arcs	Arrow	Influence	Lessons about campaign states and player-driven stories	https://ledergames.com/blogs/news/arcs-designer-diary-2-interventions-and-origins
-ascension	starrealms	Arrow	Influence	Experience with deckbuilding and a deliberate move to direct duels	https://geeklyinc.com/an-interview-with-star-realms-co-creator-rob-dougherty/
 dnd	gloom	Continuation X	Influence	Named dungeon-campaign inspiration	https://cephalofair.com/blogs/chronicle/value-inspiration
-werewolf	onenightjp	Arrow	Influence	The Werewolf format condensed into one night and one vote	https://www.4gamer.net/games/999/G999905/20140331066/
 brass	brlanc	Arrow	Adaptation	Revised edition of the 2007 original	https://roxley.com/collections/all/products/brass-lancashire?currency=GBP
 chainmail	dnd	Arrow	Influence	Miniatures combat and fantasy wargaming rules	https://www.dndbeyond.com/posts/281-happy-founders-day-gary-gygax-dave-arneson-and-the?page=2
 dnd	pathfinder	Arrow	Adaptation	D&D lineage through its 3.5 open rules	https://paizo.com/blog/paizo-publishing-reg-announces-the-em-pathfinder-rpg-em-trade

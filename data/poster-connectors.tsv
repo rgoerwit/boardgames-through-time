@@ -1,6 +1,5 @@
 source_id	target_id	style
 codenames	cn_duet	Arrow
-fellowtrick	twotowers	Arrow
 aos	rrt	Arrow
 risklegacy	panlegacy	Continuation O
 pandemic	panlegacy	Arrow
@@ -23,7 +22,6 @@ carto	cartoheroes	Arrow
 duel	middleduel	Continuation L
 ark	sanctuary	Arrow
 wingspan	wyrmspan	Arrow
-crew	crewdeep	Arrow
 themind	taketime	Continuation M
 sticheln	arcs	Continuation A
 brass	brumb	Arrow
@@ -34,7 +32,6 @@ everdell	emerland	Arrow
 ttr	ttrlegacy	Arrow
 pandemic	fate	Continuation I
 gloom	frost	Continuation J
-onenightjp	onenight	Arrow
 avalon	secrethitler	Arrow
 racegalaxy	rollgalaxy	Arrow
 agricola	caverna	Arrow
@@ -43,8 +40,6 @@ terramystica	scythe	Arrow
 epicduels	unmatched	Arrow
 dominion	ascension	Arrow
 kingdom	sushigo	Arrow
-forest	dartmoor	Arrow
-forest	smoky	Arrow
 terramystica	innovationage	Continuation N
 werewolf	secrethitler	Continuation E
 yahtzee	kingtokyo	Arrow
@@ -69,9 +64,7 @@ puertorico	racegalaxy	Arrow
 people	twilight	Arrow
 hannibal	twilight	Arrow
 oath	arcs	Arrow
-ascension	starrealms	Arrow
 dnd	gloom	Continuation X
-werewolf	onenightjp	Arrow
 brass	brlanc	Arrow
 chainmail	dnd	Arrow
 dnd	pathfinder	Arrow
