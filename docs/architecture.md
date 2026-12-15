@@ -20,6 +20,12 @@ Use one primary play lane plus a secondary fit when it helps explain a hybrid. T
 
 Rank each input by how much it explains the target's play. Promote the strongest route to the main map when the reader can trace it at print size. Use matching lettered continuations for long or crowded routes, especially across the Cards and Actions lanes. Prefer one clear comparison annotation for a pair and use the close-ups for other significant inputs. Keep weak or repetitive parallels in the register. Preserve the poster's connection-rich character by improving a route before dropping it. Proof each affected station, both ends of any route and the blue tab's actual close-up.
 
+## Handle requests for more density or a different organizing scheme
+
+When a request would pack substantially more boxes or links onto the main grid, explain the print trade-off before editing. More boxes can make the poster look more informative, but they leave less room for legible labels, traceable arrows and unambiguous crossings. Test the most crowded affected area at actual size. Offer a smaller selection of nodes, a close-up, or a register entry if the requested additions would make routes harder to follow.
+
+Keep chronology as the main reading axis. Date bands help readers who know a few games find familiar landmarks and see which ideas came earlier and how they changed. Play lanes and rules parallels add affinities without asking readers to already know the taxonomy. An affinity-only view may suit experienced gamers exploring similarities. Offer it as a separate index or prototype if that serves the request. Explain the audience and navigation trade-offs and get agreement before replacing the canonical timeline or substantially increasing its density.
+
 ## Source-to-output map
 
 ```text
