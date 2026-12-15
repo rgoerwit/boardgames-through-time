@@ -14,7 +14,13 @@ Read as an experienced tabletop player. Compare a concrete decision in both game
 
 Keep documented influence, adaptation or sequel, title or shared-setting heritage, and rules comparisons distinct. A familiar comparison can suggest influence. Shared authorship, chronological order and similar mechanics each fall short of proving it. Show a strong recognizable comparison with the rules-parallel mark, and record plausible but unconfirmed influence as such in the register or qualified panel prose. Use the relationship legend in the [reconstruction guide](reconstruction.md). If a new mark is ever introduced by agreement, use it on the artwork and verify the legend points to an actual example.
 
-Use one primary play lane plus a secondary fit when it helps explain a hybrid. Trade & networks describes routes, exchange and shared infrastructure. Actions & engines describes action selection and building productive capabilities. Brass legitimately fits both. Tabletop board games are the focus, including board games that rely on cards. A standalone card game, video game or other adjacent format earns a station or panel mention when a well-supported relationship in either direction materially explains a board-game lineage. Name the board game and explain the design idea or adaptation the reader can trace. Popularity, shared theme and resemblance alone are too weak for an adjacent-format entry. Apply this same standard to existing entries when reviewing the roster.
+Use one primary play lane plus a secondary fit when it helps explain a hybrid. Trade & networks describes routes, exchange and shared infrastructure. Actions & engines describes action selection and building productive capabilities. Brass legitimately fits both.
+
+## Include standalone card games and video games
+
+A standalone card game or video game earns a place on the timeline, in a close-up, or in the footer when a sourced connection explains a substantial part of a board-game lineage. Identify the board-game endpoint and the design idea or adaptation that connects them. A documented chain is eligible when the relevant design idea can be traced through each step to the board game. Popularity, shared branding and rules resemblance alone are insufficient. Preserve the evidence type when drawing the link.
+
+Check the rules of the particular edition before deciding that a card-driven game is standalone. Cards can form a rule-bearing board, as in Codenames’ keyed grid or Castle Combo’s placement grid. A score track or a mat used to organize piles is insufficient on its own. Record the decision, source, and any board-game endpoint in the [title-by-title review](../data/adjacent-format-review.tsv). Use the Archive role for research worth keeping off the poster. Apply the same criteria to new proposals and existing titles.
 
 ## Allocate limited print space
 

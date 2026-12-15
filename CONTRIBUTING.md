@@ -46,6 +46,8 @@ GitHub requires a PR even for maintainers. The branch must be up to date with `m
 
 See the [reconstruction guide](docs/reconstruction.md) and [data dictionary](docs/data-dictionary.md) for the underlying decisions and table formats.
 
+For a standalone card game or video game proposal, include the edition, the board-game endpoint and a source that traces the design or adaptation. Record the decision in the title-by-title review. [Inclusion criteria](docs/architecture.md#include-standalone-card-games-and-video-games) · [Format review](data/adjacent-format-review.tsv)
+
 ## Print releases
 
 In the release PR, add one section to [CHANGELOG.md](CHANGELOG.md) with the exact tag and a link to its GitHub release. Use one to three short bullets for changes readers can see or act on. Combine small related changes and use Git history for routine cleanup, checks and dependency maintenance.
