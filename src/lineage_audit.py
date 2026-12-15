@@ -97,13 +97,14 @@ ORDERS = {
     'fate': 'pandemic fallrome war1977', 'fellowtrick': 'familiar hameln',
     'root': 'coin vast', 'twilight': 'people hannibal',
     'steampower': 'via aos brass', 'taketime': 'themind hanabi',
-    'ascension': 'dominion magic', 'sushigo': 'fairytale kingdom',
+    'ascension': 'dominion magic', 'sushigo': 'fairytale kingdom', 'slaypc': 'dominion ascension',
     'secrethitler': 'werewolf avalon', 'unmatched': 'epicduels tannhauser',
     'leviathan': 'colossus gloom marvelchamp pandemic', 'everdell': 'agricola racegalaxy',
     'dominion': 'spiritwarriors2 magic', 'arcs':'sticheln root oath', 'marvelchamp':'lotrlcg arkham',
 }
 CO_CREDITS = {
     'cranium': 'Two co-credited prompt-game inputs',
+    'slaypc': 'Two cited physical deckbuilders',
     'gloom': 'Three jointly named tabletop inspirations',
     'fellowtrick': 'Two jointly named trick-taking games',
     'twilight': 'Two jointly named foundations for the card system',
@@ -115,8 +116,6 @@ CO_CREDITS = {
 # Every prose entry is checked against the rendered SVG, since a note may
 # disappear when a card wraps. Panel drawings are read from the real graph.
 CAPTIONS = {
-    ('tricktaking','crew'): ('game-crew','From classic trick-taking','Map caption'),
-    ('holdem','gang'): ('game-gang','From Hold’em','Map caption'),
     ('dorfpc','dorftable'): ('game-dorftable','From Dorfromantik (PC)','Map caption + footer'),
     ('slaypc','slay'): ('game-slay','From PC original','Map caption + footer'),
     ('catanproto','catan'): ('Context and later editions','Earlier: Teuber’s prototype','Map caption'),
@@ -128,12 +127,9 @@ CAPTIONS = {
     ('dnd','gloom'): ('p4','D&D and Mice and Mystics also inspired Gloomhaven.','P4 caption'),
     ('mice','gloom'): ('p4','D&D and Mice and Mystics also inspired Gloomhaven.','P4 caption'),
     ('ships','battleship'): ('game-battleship','From paper grids','Map caption'),
-    ('netrunner','android'): ('game-android','From 1996 game','Map caption'),
     ('lr','aos'): ('p2','Lancashire Railways shaped Age of Steam','P2 caption'),
     ('1829','aos'): ('p2','18xx track laying and Lancashire Railways shaped Age of Steam','P2 caption'),
     ('conquete','risk'): ('p7','Risk began as La Conquête du Monde','P7 caption'),
-    ('familiar','fellowtrick'): ('p4','Familiar’s Trouble and Hameln Cave inspired Fellowship','P4 caption'),
-    ('hameln','fellowtrick'): ('p4','Familiar’s Trouble and Hameln Cave inspired Fellowship','P4 caption'),
     ('funkenschlag','powergrid'): ('p2','Power Grid reworks the original Funkenschlag','P2 caption'),
     ('puertorico','sanjuan'): ('p6','Puerto Rico led to San Juan','P6 caption'),
 }

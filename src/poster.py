@@ -237,23 +237,21 @@ SHORT_TITLES = {
     'ttr': 'Ticket to Ride', 'terraform': 'Terraforming Mars',
     'arkham': 'Arkham Horror\nThe Card Game', 'clank': 'Clank!', 'duneimp': 'Dune: Imperium',
     'uprising': 'Dune: Imperium\nUprising', 'middleduel': 'Duel for Middle-earth',
-    'sky': 'Sky Team', 'panlegacy': 'Pandemic Legacy\nSeason 1', 'crew': 'The Crew\nPlanet Nine',
+    'sky': 'Sky Team', 'panlegacy': 'Pandemic Legacy\nSeason 1',
     'cozy': 'Cozy Stickerville', 'dorftable': 'Dorfromantik', 'daybreak': 'Daybreak',
-    'fellowtrick': 'Fellowship of the\nRing: Trick-Taking', 'twotowers': 'The Two Towers\nTrick-Taking',
-    'fate': 'Fate of the Fellowship', 'gang': 'The Gang', 'slay': 'Slay the Spire\nThe Board Game',
-    'heat': 'Heat: Pedal to the Metal', 'seti': 'SETI', 'jinxo': 'JinxO / Dito!',
-    'sixnimmt': '6 nimmt!', 'cn_duet': 'Codenames Duet', 'mahjong': 'Mahjong',
+    'fate': 'Fate of the Fellowship', 'slay': 'Slay the Spire\nThe Board Game',
+    'heat': 'Heat: Pedal to the Metal', 'seti': 'SETI',
+    'cn_duet': 'Codenames Duet', 'mahjong': 'Mahjong',
     'quacks': 'Quacks', 'micro': 'MicroMacro: Crime City', 'castles': 'Castles of Burgundy',
-    'taketime': 'Take Time', 'familiar': 'Familiar’s Trouble', 'hameln': 'Hameln Cave',
-    'crewdeep': 'The Crew:\nMission Deep Sea', 'ttrlegacy': 'Ticket to Ride\nLegacy',
+    'taketime': 'Take Time',
+    'ttrlegacy': 'Ticket to Ride\nLegacy',
     'coin': 'Cuba Libre', 'avalon': 'The Resistance: Avalon',
-    'onenight': 'One Night Ultimate\nWerewolf', 'sanctuary': 'Sanctuary',
-    'exit': 'EXIT: The Game', 'unlock':'Unlock! Escape Adventures',
-    'caverna':'Caverna', 'dartmoor':'Forest Shuffle: Dartmoor', 'smoky':'Forest Shuffle:\nSmoky Mountains',
+    'sanctuary': 'Sanctuary',
+    'caverna':'Caverna',
     'folkmonopoly':'Folk Monopoly', 'lr':'Lancashire Railways', 'knizialotr':'Lord of the Rings',
     'pathfinder':'Pathfinder',
-    'micro':'MicroMacro', 'crew':'The Crew', 'oath':'Oath', 'android':'Netrunner', 'people':'We the People', 'hannibal':'Hannibal: Rome vs. Carthage',
-    '1830':'1830', 'ti4':'Twilight Imperium IV', 'marvelchamp':'Marvel Champions', 'ttrlegacy':'Ticket to Ride Legacy', 'fate':'Fate of the Fellowship', 'epicduels':'Star Wars: Epic Duels', 'onenightjp':'One Night Werewolf',
+    'micro':'MicroMacro', 'oath':'Oath', 'people':'We the People', 'hannibal':'Hannibal: Rome vs. Carthage',
+    '1830':'1830', 'ti4':'Twilight Imperium IV', 'marvelchamp':'Marvel Champions', 'ttrlegacy':'Ticket to Ride Legacy', 'fate':'Fate of the Fellowship', 'epicduels':'Star Wars: Epic Duels',
     'vast':'Vast: The Crystal Caverns', 'colossus':'Shadow of the Colossus',
     'slay':'Slay the Spire', 'racegalaxy':'Race for the Galaxy',
 }
@@ -261,23 +259,23 @@ TRACE_GAMES = {'everdell', 'arcs', 'unmatched', 'leviathan'}
 TRACE_STATIONS = TRACE_GAMES | {'sticheln', 'racegalaxy', 'agricola', 'caylus', 'tannhauser', 'colossus'}
 TRACE_EDGES = {('agricola','everdell'), ('epicduels','unmatched'), ('root','arcs'),
                ('gloom','leviathan'), ('marvelchamp','leviathan'), ('brass','brumb'), ('everdell','emerland')}
-KEY_GAMES = set('leviathan unmatched everdell terramystica gaia scythe agentavenue tagteam monopoly catan rrt brumb ttr brass hanabi taketime patchwork heat flip sky ark wingspan panlegacy blood toy arcs bomb cozy rebirth ttrlegacy'.split())
+KEY_GAMES = set('leviathan unmatched everdell terramystica gaia scythe agentavenue tagteam monopoly catan rrt brumb ttr brass hanabi taketime patchwork heat sky ark wingspan panlegacy blood toy arcs bomb cozy rebirth ttrlegacy'.split())
 STORY = {
-    **dict.fromkeys('blood mafia werewolf resistance avalon onenight onenightjp secrethitler coup'.split(),1),
+    **dict.fromkeys('blood mafia werewolf resistance avalon secrethitler'.split(),1),
     **dict.fromkeys('monopoly landlord folkmonopoly catan aos 1829 1830 lr rrt brass brumb powergrid ttr ttrlegacy gwt'.split(),2),
-    **dict.fromkeys('magic android dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak'.split(),3),
-    **dict.fromkeys('pandemic knizialotr panlegacy hanabi themind taketime fate gloom frost spirit sky crew fellowtrick colossus leviathan marvelchamp'.split(),4),
+    **dict.fromkeys('magic dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak'.split(),3),
+    **dict.fromkeys('pandemic knizialotr panlegacy hanabi themind taketime fate gloom frost spirit colossus leviathan marvelchamp'.split(),4),
     **dict.fromkeys('carcassonne azul cascadia qwixx carto cartoheroes railink railinkc'.split(),5),
     **dict.fromkeys('puertorico racegalaxy rollgalaxy caylus agricola caverna terramystica scythe ark sanctuary terraform wingspan everdell emerland gaia innovationage whitecastle'.split(),6),
     **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched ti4'.split(),7),
-    **dict.fromkeys('clue scrabble pictionary cranium codenames cn_duet justone mysterium turing hitster'.split(),8),
-    **dict.fromkeys('yahtzee kingtokyo life cantstop quacks flamme heat flip hotstreak'.split(),9),
+    **dict.fromkeys('clue scrabble pictionary cranium codenames cn_duet mysterium turing'.split(),8),
+    **dict.fromkeys('yahtzee kingtokyo life cantstop quacks flamme heat hotstreak'.split(),9),
 }
 NOTE = {
-    'gang': 'From Hold’em', 'dorftable': 'From Dorfromantik (PC)', 'slay': 'From PC original',
-    'battleship':'From paper grids', 'android':'From 1996 game', 'ti4':'From 1997 edition',
-    'jinxo': 'Dito!: 2026 German award', 'rebirth': '2026 Kennerspiel winner',
-    'mahjong': 'Draw, discard, make sets', 'sixnimmt': 'BGA: most players [a]',
+    'dorftable': 'From Dorfromantik (PC)', 'slay': 'From PC original',
+    'battleship':'From paper grids', 'ti4':'From 1997 edition',
+    'rebirth': '2026 Kennerspiel winner',
+    'mahjong': 'Draw, discard, make sets',
     'sky': '2 players only', 'toy': '2 players only', 'patchwork': '2 players only',
     'ark': '1–4 players · BGA most hours [a]', 'brumb': 'Sequel to Brass', 'brass': 'Reissued as Brass: Lancashire',
     'wingspan': '1–5 players', 'carto': '1–100 players', 'taketime':'From Hanabi + The Mind',
@@ -291,7 +289,7 @@ NOTE = {
     'leviathan':'From Shadow of the Colossus', 'unmatched':'Epic Duels · zones in P7',
     'pathfinder':'From D&D 3.5', 'brpitt':'Expected 2027 fulfillment',
     'colossus':'Video game · giant climbing',
-    'crew':'From classic trick-taking', 'knizialotr':'Shared goals, scarce resources',
+    'knizialotr':'Shared goals, scarce resources',
     'lr':'Also published as Volldampf',
     'gloom':'Dual-use cards', 'marvelchamp':'Cards as resources', 'tannhauser':'Pathfinding zones',
     'vast':'Deep asymmetry',
@@ -310,7 +308,7 @@ def year(id):
         return {'mafia':1988,'werewolf':1997}[id]
     return int(re.search(r'\b(?:18|19|20)\d{2}\b', GAMES[id][2]).group())
 STORY.update(vantage=4, endeavor_deep=6, arkham=4, chainmail=4, dnd=4, pathfinder=4,
-             waterdeep=6, arrakis=7, brlanc=2, brpitt=2, apples=8, cah=8, war2004=7, rebellion=7,
+             waterdeep=6, arrakis=7, brlanc=2, brpitt=2, war2004=7, rebellion=7,
              splendor=3, splduel=3)
 
 
@@ -326,10 +324,8 @@ def stamp(id):
     if id == 'war2004': return '2004 · rev. 2011'
     if id == 'dnd': return '1974 · Gygax & Arneson'
     if id == 'brpitt': return '2026 campaign'
-    if id == 'android': return '2012'
     if id in ('mafia','werewolf'): return {'mafia':'Late 1980s','werewolf':'Late 1990s'}[id]
     if id == 'leviathan': return '2024 release'
-    if id == 'hitster': return '2022 Jumbo'
     if id == 'resistance': return '2009/10 editions'
     if id in ('risk','monopoly','acquire'): return f'{year(id)} edition'
     return str(year(id))
@@ -337,18 +333,18 @@ def stamp(id):
 
 # Three registers per lane leave channels for the arrows.
 ROW_PLANS = {
-    ('Race & family',5): [['flamme'], ['quacks'], ['kittens']],
-    ('Words & party',2): [['sticheln','apples'], ['sixnimmt'], ['cranium']],
-    ('Words & party',5): [['codenames','cn_duet'], ['justone','scout'], ['mysterium','cryptid','wavelength']],
-    ('Words & party',6): [['hues','hitster'], ['micro','seasalt'], ['trio','turing']],
+    ('Race & family', 5): [['flamme'], ['quacks']],
+    ('Words & party', 2): [['sticheln'], ['cranium']],
+    ('Words & party', 5): [['codenames', 'cn_duet'], ['mysterium', 'cryptid', 'wavelength']],
+    ('Words & party', 6): [['hues'], ['micro'], ['turing']],
     ('Abstract',6): [['cascadia'], ['railinkc'], ['cartoheroes']],
-    ('Trade & networks',0): [['pit'], ['landlord'], ['folkmonopoly','monopoly']],
+    ('Trade & networks', 0): [['landlord'], ['folkmonopoly', 'monopoly']],
     ('Trade & networks',1): [['acquire','masterpiece'], ['1829'], ['1830']],
     ('Trade & networks',2): [['lr'], ['catan']],
     ('Trade & networks',3): [['aos','rrt'], ['brass'], ['powergrid','ttr']],
     ('Trade & networks',5): [['brlanc'], ['brumb']],
     ('Trade & networks',8): [['brpitt']],
-    ('Hidden roles',4): [['onenightjp','onenight'], ['avalon','coup']],
+    ('Hidden roles', 4): [['avalon']],
     ('Conflict',2): [['people'], ['elgrande'], ['hannibal']],
     ('Conflict',3): [['epicduels'], ['twilight'], ['war2004']],
     ('Conflict',4): [['coin'], ['risklegacy']],
@@ -359,31 +355,38 @@ ROW_PLANS = {
     ('Engine & actions',5): [['gaia','terraform'], ['scythe','everdell'], ['feastodin','gwt']],
     ('Engine & actions',8): [['sanctuary'], ['emerland']],
     ('Cards & combinations',3): [['racegalaxy'], ['spiritwarriors2'], ['dominion']],
-    ('Cards & combinations',4): [['kingdom','sushigo'], ['rollgalaxy','splendor'], ['ascension','starrealms','android']],
+    ('Cards & combinations', 4): [['kingdom', 'sushigo'], ['rollgalaxy', 'splendor'], ['ascension']],
     ('Cards & combinations',5): [['duel','clank'], ['wingspan']],
     ('Cards & combinations',6): [['duneimp'], ['arnak','splduel']],
-    ('Cards & combinations',7): [['uprising','middleduel'], ['wyrmspan','faraway','castlecombo'], ['forest']],
-    ('Cards & combinations',8): [['finspan','wingspocket'], ['smoky'], ['dartmoor']],
+    ('Cards & combinations', 7): [['uprising', 'middleduel'], ['wyrmspan', 'castlecombo']],
+    ('Cards & combinations', 8): [['finspan', 'wingspocket']],
     ('Co-op & campaign',1): [['dnd'], ['chainmail'], ['sherlock']],
     ('Co-op & campaign',3): [['pathfinder','pandemic'], ['knizialotr'], ['colossus']],
-    ('Co-op & campaign',5): [['panlegacy','arkham','themind'], ['exit','gloom','crew'], ['unlock','spirit','marvelchamp']],
-    ('Co-op & campaign',6): [['crewdeep'], ['dorftable','frost']],
-    ('Co-op & campaign',7): [['sky','bomb'], ['daybreak','gang','slay'], ['leviathan']],
-    ('Co-op & campaign',8): [['fate','vantage'], ['fellowtrick','twotowers'], ['taketime','cozy']],
+    ('Co-op & campaign', 5): [['panlegacy', 'arkham', 'themind'], ['gloom'], ['spirit', 'marvelchamp']],
+    ('Co-op & campaign', 6): [['dorftable', 'frost']],
+    ('Co-op & campaign', 7): [['sky', 'bomb'], ['daybreak', 'slay'], ['leviathan']],
+    ('Co-op & campaign', 8): [['fate', 'vantage'], ['taketime', 'cozy']],
 }
+
 ROW_SLOTS = {
+    ('Words & party', 2): [0, 2],
+    ('Words & party', 5): [0, 2],
+    ('Trade & networks', 0): [1, 2],
+    ('Cards & combinations', 7): [0, 1],
+    ('Cards & combinations', 8): [0],
+    ('Co-op & campaign', 8): [0, 2],
     ('Trade & networks',5):[0,1], ('Trade & networks',8):[2],
     ('Race & family',0):[0], ('Race & family',1):[1,2], ('Race & family',4):[0],
 
     ('Cards & combinations',5): [0,1], ('Engine & actions',6):[0], ('Engine & actions',8):[0,1], ('Trade & networks',7):[2],
-    ('Race & family',5): [1,0,2], ('Race & family',6):[1],
+    ('Race & family',5):[1,0], ('Race & family',6):[1],
     ('Conflict',1):[1], ('Conflict',3):[0,1,2], ('Conflict',4):[1,2], ('Conflict',2):[0,1,2], ('Conflict',7):[1,2],
-    ('Co-op & campaign',3):[0,1,2], ('Co-op & campaign',6):[0,1], ('Co-op & campaign',4):[2],
+    ('Co-op & campaign',3):[0,1,2], ('Co-op & campaign',6):[1], ('Co-op & campaign',4):[2],
     ('Hidden roles',1):[1], ('Hidden roles',2):[1], ('Hidden roles',3):[2],
-    ('Hidden roles',4):[0,2], ('Hidden roles',5):[0], ('Hidden roles',6):[1],
+    ('Hidden roles',4):[2], ('Hidden roles',5):[0], ('Hidden roles',6):[1],
 }
 X_BIAS = {'aos':.08, 'rrt':.92, 'ttr':.24,'brass':.94,'panlegacy':.13,'fate':.11,
-          'fellowtrick':.10,'twotowers':.90,'taketime':.08,'cozy':.94,'vantage':.92,
+          'taketime':.08,'cozy':.94,'vantage':.92,
           'wingspan':.74,'wingspocket':.68,'heat':.70,'flamme':.45,'kingdom':.06,
           'duneimp':.10,'uprising':.08,'root':.81,'arcs':.68,'leviathan':.04,'folkmonopoly':.48,'people':.10,'hannibal':.10,'coin':.50,'oath':.17,'brlanc':.74,'chainmail':.21,'pathfinder':.04,'pandemic':.96,'arrakis':.72}
 
@@ -413,8 +416,6 @@ def plan_cards():
                     w = min(216, (hi-lo-24*(len(row)-1))//len(row))
                     if len(row) == 1:
                         w = min(w, 184 if j < 4 else 190)
-                    if (lane,j) == ('Cards & combinations',4):
-                        w = {'ascension':88,'starrealms':72,'android':96}.get(id,w)
                     if id == 'leviathan':
                         w = 232
                     ws.append(w//8*8)
@@ -447,12 +448,12 @@ RESERVED_STEPS = set()
 RESERVED_POINTS = set()
 DIRECT = [(a,b) for a,b,style in records('poster-connectors.tsv') if style == 'Arrow']
 PORTS = {('pandemic','panlegacy'):(0,-8), ('risklegacy','panlegacy'):(0,8),
-         ('pandemic','fate'):(-16,-8), ('brass','brlanc'):(-9,0), ('werewolf','onenightjp'):(-11,0),
+         ('pandemic','fate'):(-16,-8), ('brass','brlanc'):(-9,0),
          ('agricola','everdell'):(8,0), ('racegalaxy','wingspan'):(8,-8), ('root','arcs'):(0,-8), ('oath','arcs'):(0,8), ('coin','root'):(0,8), ('vast','root'):(0,-8),
          ('people','twilight'):(0,-8), ('hannibal','twilight'):(0,8),
          ('epicduels','unmatched'):(0,-8), ('tannhauser','unmatched'):(0,8),
          ('gloom','leviathan'):(0,-8), ('marvelchamp','leviathan'):(0,8), ('pictionary','cranium'):(0,8), ('scrabble','cranium'):(0,-8),
-         ('kingdom','sushigo'):(-8,0), ('kingdom','duel'):(8,0), ('forest','smoky'):(-8,0), ('forest','dartmoor'):(8,0), ('terramystica','gaia'):(-8,0),
+         ('kingdom','sushigo'):(-8,0), ('kingdom','duel'):(8,0), ('terramystica','gaia'):(-8,0),
          ('terramystica','scythe'):(0,0), ('terramystica','innovationage'):(8,0), ('wingspan','wyrmspan'):(-8,0), ('wingspan','finspan'):(8,0), ('themind','taketime'):(0,-8)}
 MAP_NAMES = {
     'brumb':'Birmingham', 'ttrlegacy':'Rail Legacy', 'terraform':'T. Mars', 'wingspan':'Wingspan', 'themind':'The Mind',
@@ -487,9 +488,6 @@ for src, dst, aliases, rationale, mode, evidence in COMPARE_ROWS:
             for ix,iy,iw,ih,*_ in CARDS.values():
                 assert not (ix < end[0] and ix+iw > start[0] and iy < start[1] < iy+ih), (src,dst,ix,iy)
             COMPARE_PATHS[src,dst] = [start,end]
-        elif src == 'exit':
-            gap = ax-12
-            COMPARE_PATHS[src,dst] = [(ax-2,ay+ah/2),(gap,ay+ah/2),(gap,by+bh/2),(bx-2,by+bh/2)]
         else:
             raise ValueError((src,dst))
 assert set(COMPARE_DISPLAY) == {(a,b) for a,b,*_ in COMPARE_ROWS}
@@ -746,9 +744,8 @@ def stations(d):
             if ' · P' in alias:
                 href = '#p'+alias.rsplit(' · P',1)[1]
             d.text(x+9,y+37,label,'strong',label_size,RULES_COLOR,href=href)
-        elif id in {'flip','vantage','whitecastle'}:
+        elif id in {'vantage','whitecastle'}:
             source_hint = {
-                'flip': ('From stud poker · P9', TEAL),
                 'vantage': ('From The 7th Continent · P4', TEAL),
                 'whitecastle': ('From a shared dice brief · P6', TEAL),
             }

@@ -14,6 +14,7 @@ Tables are UTF-8 TSV with one header row. Game IDs join the tables. The catalog 
 | `map-isolate-sources.tsv` | Brief handoff for a game without a routed lineage on the main grid. |
 | `wall-priority.tsv` | Reasons for keeping or promoting the strongest input for 17 games with close-up coverage. |
 | `evidence-review.tsv` | Resolved criticisms, uncertain interpretations, and source links. |
+| `adjacent-format-review.tsv` | Title-by-title decisions for standalone card games, video games and borderline tabletop formats. `Lineage` lists the board-game endpoint IDs. `Board format` describes the game’s rule-bearing play area. `Archive` preserves research while excluding the title from the poster. |
 
 Roster evidence codes distinguish documented reach (R), awards or dated hobby participation (A), durable cultural presence (C), and retained lineage/context titles (L). Check the audience window and scope alongside the code.
 
