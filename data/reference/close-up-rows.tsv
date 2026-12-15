@@ -16,12 +16,13 @@ P3	1	PASS A HAND	magic:Magic → kingdom → duel → middleduel:Middle-earth Du
 P3	2	TWO DRAFTING INPUTS	fairytale, kingdom → sushigo	Walker-Harding credits both games. Sushi Go! uses the shared drafting procedure for set collection.
 P3	3	DECKBUILDING BEGINS	spiritwarriors2:Spirit Warriors II, magic:Magic → dominion	The unpublished prototype gave Vaccarino in-play deckbuilding. Magic suggested interacting rules and personal decks.
 P3	4	BUILD WHILE PLAYING	magic:Magic, dominion → ascension	Gary combined in-game deckbuilding with a rotating offer inspired by Magic’s variable draft pools.
-P3	5	FROM CARDS TO BOARD	dominion → arnak:Arnak → duneimp:Dune: Imperium	Dominion inspired Arnak. Arnak and Dune independently paired decks with worker placement.
-P3	6	BUILD DISCOUNTS	splendor → splduel	Both build permanent gem discounts. Duel uses a shared token grid, card powers and three ways to win.
-P3	7	THEMATIC DECKS	clank → duneimp → uprising:Uprising	Dennen cites Clank! as a thematic deckbuilding precedent. Uprising reworks the board and adds spies.
+P3	5	ONE SHARED DECK	panlegacy0:Pandemic Legacy: Season 0 → mooncolony:Moon Colony Bloodbath	Season 0’s infection deck inspired a shared deck that players and the game reshape.
+P3	6	FROM CARDS TO BOARD	dominion → arnak:Arnak → duneimp:Dune: Imperium	Dominion inspired Arnak. Arnak and Dune independently paired decks with worker placement.
+P3	7	BUILD DISCOUNTS	splendor → splduel	Both build permanent gem discounts. Duel uses a shared token grid, card powers and three ways to win.
+P3	8	THEMATIC DECKS	clank → duneimp → uprising:Uprising	Dennen cites Clank! as a thematic deckbuilding precedent. Uprising reworks the board and adds spies.
 P4	1	CRISIS ON A MAP	knizialotr:LOTR (Knizia) → pandemic → fallrome:Fall of Rome → fate:Fate of the Fellowship	Fall of Rome’s marching threats and dice battles helped bring the Pandemic system back to Tolkien.
 P4	2	CO-OP CARD GAMES	lotrlcg:LOTR Card Game, arkham:Arkham Horror LCG → marvelchamp	LOTR’s success led to Arkham. Marvel shifts from completing your own quest to stopping a villain’s scheme.
-P4	3	PERSISTENT WORLD	pandemic, risklegacy → panlegacy:Pandemic Legacy	Pandemic supplies the outbreak system. Risk Legacy supplies permanent consequences between sessions.
+P4	3	PERSISTENT WORLD	pandemic, risklegacy → panlegacy:Pandemic Legacy S1 → panlegacy0:Season 0	Pandemic supplies outbreak play. Risk Legacy adds lasting changes. Season 0 moves to Cold War espionage.
 P4	4	TEAM COMMUNICATION	hanabi, themind → taketime	The Mind and Hanabi shaped Take Time. Compare a single radio clue in The Crew with Sky Team’s silent dice placements.
 P4	5	OPEN EXPLORATION	seventh:The 7th Continent → vantage	Stegmaier credits The 7th Continent. Vantage gives each player a first-person view and a one-session adventure.
 P4	6	SHARED TRICKS	crew:The Crew → crewdeep:Mission Deep Sea → fellowtrick:Fellowship → twotowers:Two Towers → returnking:Return of the King · Feb 2027	Familiar’s Trouble and Hameln Cave inspired Fellowship. Mission Deep Sea shares varied team trick goals.
