@@ -23,7 +23,7 @@ OUTPUT.mkdir(parents=True, exist_ok=True)
 STEM = 'board-games-through-time'
 REPOSITORY_URL = 'https://github.com/rgoerwit/boardgames-through-time'
 # Set this to the planned tag when preparing the final artwork in a print release PR.
-PRINT_RELEASE_TAG = None
+PRINT_RELEASE_TAG = 'print-2026-12-16'
 W, H = 3456, 2304
 PAPER, WHITE = '#FAF6ED', '#FFFCF6'
 INK, MUTED, LINE = '#192B2B', '#4B605D', '#D5D9CB'

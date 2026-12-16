@@ -2,13 +2,13 @@
 
 A curated 48 × 32 inch map of tabletop board-game design through November 2026. Standalone card games and video games appear where they help explain a significant board-game lineage. It starts from games current players recognize and traces the earlier designs that explain them. Follow a favorite game backward to see which ideas it borrowed, which designs it reworked, and which games make useful comparisons in play.
 
-[Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r5) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
+[Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16) · [Current PDF](poster/board-games-through-time.pdf) · [SVG](poster/board-games-through-time.svg) · [Preview](poster/preview.png)
 
 ChatGPT-6.2 Sol Medium effort was used for most of the work. The project keeps its editorial decisions, evidence and drawing instructions in readable files so a human or a different AI can review and reproduce it.
 
 ## Print an existing edition
 
-Print the latest edition at actual size on 48 × 32 inch stock. For future editions, look in the footer for the print tag and the direct link to the original PDF. It includes Moon Colony Bloodbath in the Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-15-r5/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
+Print the latest edition at actual size on 48 × 32 inch stock. The footer shows the edition’s print tag and the direct link to its original PDF. Revision 6 adds Moon Colony Bloodbath to the timeline and keeps its Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
@@ -17,7 +17,7 @@ Print the latest edition at actual size on 48 × 32 inch stock. For future editi
 
 ### Build from the source ZIP
 
-1. On the [latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r5), look under **Assets** and click **Source code (zip)**. In Finder, open Downloads and double-click the ZIP if your Mac hasn't already unpacked it. The extracted folder has a name like `boardgames-through-time-print-2026-12-15-r5` and contains `README.md` and `Makefile`.
+1. On the [latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16), look under **Assets** and click **Source code (zip)**. In Finder, open Downloads and double-click the ZIP if your Mac hasn't already unpacked it. The extracted folder has a name like `boardgames-through-time-print-2026-12-16` and contains `README.md` and `Makefile`.
 2. In Terminal, type `cd` followed by a space, drag the extracted folder from Finder into the Terminal window, and press Return. This tells Terminal to work in that folder.
 3. Run these commands one at a time. The first builds the poster and the second opens it in your PDF viewer.
 
@@ -71,7 +71,7 @@ PIP_NO_INDEX=1 PIP_FIND_LINKS=/path/to/wheelhouse make
 Use a separate clone at the release tag, run the source build, and compare with the PDF committed at the tag. `cmp` exits successfully and prints nothing when the files match.
 
 ```sh
-git clone --branch print-2026-12-15-r5 --single-branch \
+git clone --branch print-2026-12-16 --single-branch \
   https://github.com/rgoerwit/boardgames-through-time.git boardgames-through-time-print
 cd boardgames-through-time-print
 make
