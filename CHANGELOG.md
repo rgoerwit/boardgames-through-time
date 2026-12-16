@@ -1,5 +1,11 @@
 # Changelog
 
+## [print-2026-12-16-r2](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r2)
+
+- Added Memoir ’44 and Orléans to the timeline, with new close-ups on scenario tactics, bag-building, rail routes, and hidden loyalties.
+- Put the edition tag under the title and gave working copies a short code for comparing versions.
+- Rewrote the Mac quick start and contributor guide for first-time readers.
+
 ## [print-2026-12-16](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16)
 
 - Added Moon Colony Bloodbath to the timeline and kept its P3 close-up.

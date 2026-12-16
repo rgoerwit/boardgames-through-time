@@ -1,4 +1,5 @@
 from collections import defaultdict
+from hashlib import sha256
 from html import escape
 from heapq import heappop, heappush
 from math import atan2, cos, sin
@@ -23,7 +24,7 @@ OUTPUT.mkdir(parents=True, exist_ok=True)
 STEM = 'board-games-through-time'
 REPOSITORY_URL = 'https://github.com/rgoerwit/boardgames-through-time'
 # Set this to the planned tag when preparing the final artwork in a print release PR.
-PRINT_RELEASE_TAG = None
+PRINT_RELEASE_TAG = 'print-2026-12-16-r2'
 W, H = 3456, 2304
 PAPER, WHITE = '#FAF6ED', '#FFFCF6'
 INK, MUTED, LINE = '#192B2B', '#4B605D', '#D5D9CB'
@@ -948,9 +949,14 @@ def legend(d):
         pdf_url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf'
         label = 'Original PDF'
     else:
-        edition = 'Working proof'
+        # Identify the rendered chart before adding the version label itself.
+        fingerprint = sha256('\n'.join(d.svg).encode('utf-8')).hexdigest()[:12]
+        edition = f'Working proof {fingerprint}'
         pdf_url = f'{REPOSITORY_URL}/releases/latest/download/{STEM}.pdf'
         label = 'Latest published PDF'
+    d.group('version-label')
+    d.text(99,205,edition,'strong',17,NAVY)
+    d.end()
     d.group('print-provenance')
     d.text(55,2278,edition,'strong',16,NAVY)
     x = 55 + width(edition,'strong',16) + 22
