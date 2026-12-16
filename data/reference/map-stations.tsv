@@ -127,6 +127,7 @@ splendor	Splendor	2014 / P3 / Splendor / Also: Actions & engines	Cards & combina
 wingspan	Wingspan	2019 / P6 / Wingspan / F from T. Mars / K to Pocket	Cards & combinations	2015–19	2000	1308	184	40	6		Tinted · selected starting point
 wyrmspan	Wyrmspan	2024 / Wyrmspan / Inspired by Wingspan	Cards & combinations	2023–24	2688	1308	168	40			Standard
 castlecombo	Castle Combo	2024 / Castle Combo	Cards & combinations	2023–24	2880	1308	168	40			Standard
+mooncolony	Moon Colony Bloodbath	2025 / P3 / Moon Colony Bloodbath	Cards & combinations	2025–26	3080	1308	184	40	3		Standard
 dominion	Dominion	2008 / P3 / Dominion / Q to Arnak	Cards & combinations	2000s	1240	1348	184	40	3		Standard
 ascension	Ascension	2010 / P3 / Ascension	Cards & combinations	2010–14	1464	1348	184	40	3		Standard
 arnak	Lost Ruins of Arnak	2020 / P3 / Lost Ruins of Arnak / Q from Dominion	Cards & combinations	2020–22	2288	1348	168	40	3		Standard
@@ -134,9 +135,8 @@ splduel	Splendor Duel	2022 / P3 / Splendor Duel / Also: Actions & engines	Cards 
 dnd	Dungeons & Dragons	1974 · Gygax & Arneson / P4 / Dungeons & Dragons / X Gloomhaven / Y Waterdeep	Co-op & campaigns	1960–89	648	1396	184	40	4		Standard
 pathfinder	Pathfinder RPG	2009 / P4 / Pathfinder / From D&D 3.5	Co-op & campaigns	2000s	1152	1396	128	40	4		Standard
 pandemic	Pandemic	2008 / P4 / Pandemic / I to Fate (LOTR)	Co-op & campaigns	2000s	1304	1396	128	40	4		Standard
-panlegacy	Pandemic Legacy: Season 1	2015 / P4 / Pandemic Legacy Season 1 / O from Risk Legacy	Co-op & campaigns	2015–19	1800	1396	136	40	4		Tinted · selected starting point
-arkham	Arkham Horror: The Card Game	2016 / P4 / Arkham Horror / The Card Game	Co-op & campaigns	2015–19	1960	1396	136	40	4		Standard
-themind	The Mind	2018 / P4 / The Mind / M to Take Time	Co-op & campaigns	2015–19	2120	1396	136	40	4		Standard
+panlegacy	Pandemic Legacy: Season 1	2015 / P4 / Pandemic Legacy Season 1 / O from Risk Legacy	Co-op & campaigns	2015–19	1800	1396	216	40	4		Tinted · selected starting point
+arkham	Arkham Horror: The Card Game	2016 / P4 / Arkham Horror / The Card Game	Co-op & campaigns	2015–19	2040	1396	216	40	4		Standard
 sky	Sky Team	2023 / Sky Team / 2 players only	Co-op & campaigns	2023–24	2688	1396	168	40			Tinted · selected starting point
 bomb	Bomb Busters	2024 / Bomb Busters / ≈ Hanabi	Co-op & campaigns	2023–24	2880	1396	168	40			Tinted · selected starting point
 fate	The Lord of the Rings: Fate of the Fellowship	2025 / P4 / Fate of the Fellowship / I from Pandemic	Co-op & campaigns	2025–26	3088	1396	136	40	4		Standard
@@ -154,5 +154,5 @@ hanabi	Hanabi	2010 / P4 / Hanabi / D to Take Time	Co-op & campaigns	2010–14	14
 spirit	Spirit Island	2017 / P4 / Spirit Island / ≈ Pandemic	Co-op & campaigns	2015–19	1800	1484	216	40	4		Standard
 marvelchamp	Marvel Champions: The Card Game	2019 / P4 / Marvel Champions / Cards as resources	Co-op & campaigns	2015–19	2040	1484	216	40	4		Standard
 leviathan	Leviathan Wilds	2024 release / P4 / Leviathan Wilds / V from Shadow of the Colossus	Co-op & campaigns	2023–24	2696	1484	232	40	4		Tinted · selected starting point
-taketime	Take Time	2025 / P4 / Take Time / D Hanabi / M The Mind	Co-op & campaigns	2025–26	3088	1484	136	40	4		Tinted · selected starting point
+taketime	Take Time	2025 / P4 / Take Time / D Hanabi	Co-op & campaigns	2025–26	3088	1484	136	40	4		Tinted · selected starting point
 cozy	Cozy Stickerville	2026 / Cozy Stickerville / ≈ Dorfromantik	Co-op & campaigns	2025–26	3248	1484	136	40			Tinted · selected starting point
