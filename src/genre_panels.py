@@ -8,6 +8,8 @@ GENRE_PANELS = [
          'Maranges names both earlier games. Policy cards and government votes leave evidence to test accusations.'),
         ('AFTER DEATH', ['werewolf:Werewolf', 'blood:Blood on the Clocktower'],
          'Medway keeps day–night voting. The dead continue to speak and retain one vote.'),
+        ('SECRET SABOTAGE', ['battlestar:Battlestar Galactica', 'unfathomable'],
+         'Hidden enemies can secretly sabotage crisis checks. Unfathomable moves the system to a steamship.'),
     ]),
     ('Trade & networks', 'What players trade, own, build and deliver', [
         ('OWN PROPERTY', ['landlord', 'folkmonopoly:Folk versions', 'monopoly'],
@@ -26,6 +28,8 @@ GENRE_PANELS = [
          'Familiar trading and building meet a shared pollution cost for cheap power.'),
         ('GATEWAY ROUTES', ['ttr', 'ttrlegacy:Ticket to Ride Legacy'],
          'Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original Funkenschlag.'),
+        ('BORROWED ROUTES', ['ttr', 'ttreurope'],
+         'Europe adds tunnels with uncertain costs and stations that borrow a rival’s route for a ticket.'),
     ]),
     ('Cards & combinations', 'Choose cards, upgrade the deck, or use cards to claim actions', [
         ('PASS A HAND', ['magic:Magic', 'kingdom', 'duel', 'middleduel:Middle-earth Duel'],
@@ -80,6 +84,8 @@ GENRE_PANELS = [
          'Hargrave credits Race for persistent bonuses to actions. Stegmaier credits Terraforming Mars for the habitat-mat progression.'),
         ('SCARCE ACTIONS', ['caylus', 'agricola', 'caverna'],
          'Rosenberg modified Caylus before sketching Agricola. Caverna revisits the worker-placement system.'),
+        ('DRAW YOUR WORKERS', ['orleans', 'orleansstories'],
+         'Draw followers from a bag and assign sets to actions. Stories adapts the system to changing era goals.'),
         ('WORKERS MEET CARDS', [['agricola', 'racegalaxy:Race for the Galaxy'], 'everdell', 'emerland:Emerland'],
          'Wilson foregrounded Agricola’s occupation and improvement cards and used Race as a tableau model. Emerland reworks Everdell.'),
         ('WHEN TO REPEAT', ['antike', 'concordia'],
@@ -94,6 +100,8 @@ GENRE_PANELS = [
     ('Conflict & tactics', 'From orders and events to factions with different goals', [
         ('ORDERS & EVENTS', [['people:We the People', 'hannibal:Hannibal'], 'twilight', 'labyrinth:Labyrinth'],
          'Two card-driven wars shaped Twilight Struggle. Ruhnke took it as the strategic-scale model for Labyrinth.'),
+        ('ORDERS BY SECTOR', ['battlecry', 'memoir44'],
+         'Borg adapts sector command cards from Civil War battles to modular World War II scenarios.'),
         ('FACTION GOALS', ['labyrinth:Labyrinth', 'andean', 'coin:Cuba Libre', 'root'],
          'From two opposing sides to four factions in COIN. Wehrle names the tension among factions as an input to Root.'),
         ('ASYMMETRY TO TRICKS', [['root', 'sticheln'], 'arcs'],

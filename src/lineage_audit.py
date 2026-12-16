@@ -29,19 +29,20 @@ OTHER_FAMILIES = {
     'Racing, betting & push-your-luck': ('pachisi snakes checkered stern mensch wiggily chinese sorry chutes candy '
                                       'life magicath magicathorig yahtzee cantstop nightmare atmosapp tokyoduel studvariant camelup'),
     'Trade, routes & shared infrastructure': ('pit landlord folkmonopoly monopoly acquire 1829 1830 catanproto catan '
-                                             'lr aos ttr rrt brass rotw masterpiece via steampower powergrid funkenschlag'),
+                                             'lr aos ttr ttreurope rrt brass rotw masterpiece via steampower powergrid funkenschlag'),
     'Deduction & logic': 'ships clue battleship scotland sherlock',
     'Party clues & social play': 'scrabble twister trivial pictionary cranium dixit ungame telestrations weareword timeline apples',
     'Asymmetric conflict & map control': ('tactics conquete stratego risk diplomacy cosmic dune elgrande war1977 '
                                          'people hannibal twilight epicduels labyrinth andean tannhauser ti1 blitz war2004 chainmail'),
+    'Scenario tactics & sector orders': 'battlecry memoir44',
     'Tabletop role-playing (adjacent format)': 'dnd daggerheart dnd5e pathfinder',
     'Video game (adjacent format)': 'pcrail dorfpc slaypc colossus',
     'Card duels & drafting': 'magic netrunner nullsignal poketcg opcg lorcana unlimited riftbound fairytale',
     'Cooperative crisis, puzzles & campaigns': 'descent pandemic mice knizialotr fallrome lotrlcg seventh',
     'Deckbuilding & bag building': 'dominion spiritwarriors2',
-    'Worker placement & hybrid strategy': 'caylus agricola',
+    'Worker placement & hybrid strategy': 'caylus agricola orleans orleansstories',
     'Tableau & economic engines': 'racegalaxy civnewdawn endeavor endeavor_sail puertorico sanjuan antike redcathedral',
-    'Hidden roles & bluffing': 'mafia werewolf resistance',
+    'Hidden roles & bluffing': 'mafia werewolf resistance battlestar unfathomable',
     'Actual play (adjacent format)': 'critshow',
 }
 # One best-fit home plus a stated, play-based justification for supported
