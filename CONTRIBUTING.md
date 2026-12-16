@@ -4,7 +4,7 @@ You can suggest a correction, try an edit on your Mac, or offer a change to the 
 
 ## Suggest a correction
 
-Open a GitHub issue, which gives the project one page to discuss and track your suggestion. Include the poster’s edition tag or working-proof code from under the title. Name the game and edition, point to the part of the poster you mean, and explain the change in everyday terms. If two games seem connected, describe one thing players do in both and link to the rulebook, a designer interview, or other evidence you found. A question is welcome even if you’re still looking for a source. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
+Open a GitHub issue, which gives the project one page to discuss and track your suggestion. Copy the version line under the title. For a working proof, include both the code and the “Based on” tag if shown. Name the game and edition, point to the part of the poster you mean, and explain the change in everyday terms. If two games seem connected, describe one thing players do in both and link to the rulebook, a designer interview, or other evidence you found. A question is welcome even if you’re still looking for a source. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
 
 ## Edit and view the poster locally
 
@@ -69,7 +69,7 @@ Read the project instructions before editing the source files. [AI and project i
 
 In the release PR, add one section to [CHANGELOG.md](CHANGELOG.md) with the exact tag and a link to its GitHub release. Use one to three short bullets for changes readers can see or act on. Combine small related changes and use Git history for routine cleanup, checks and dependency maintenance.
 
-In the same PR, run `make` and copy the full hash from the `Artwork SHA-256` line into `PRINT_RELEASE_ARTWORK_SHA256` in [src/poster.py](src/poster.py). Set `PRINT_RELEASE_TAG` to the exact new tag and run `make release`. Check that the tag appears under the title and in the footer. In both print files, check that the footer shows the full, clickable GitHub PDF download URL for that edition. A build with different artwork automatically shows a working-proof code and links to the latest published PDF.
+In the same PR, run `make` and copy the full hash from the `Artwork SHA-256` line into `PRINT_RELEASE_ARTWORK_SHA256` in [src/poster.py](src/poster.py). Set `PRINT_RELEASE_TAG` to the exact new tag and run `make release`. Check that the tag appears under the title and in the footer. In both print files, check that the footer shows the full, clickable GitHub PDF download URL for that edition. A build with different artwork automatically shows a working-proof code. It also names and links to the configured print release if there is one.
 
 After merging, tag the reviewed commit on `main` as `print-YYYY-MM-DD`. For another edition on the same date, use the next revision suffix, such as `-r2`. Build from that commit with the specified fonts and verify the one-page 48 × 32 inch PDF. Publish the GitHub release under the same tag with the exact verified print files. After publishing, check that the URL printed on the poster downloads the released PDF and that its bytes match the verified build. Reuse the changelog bullets in the release notes and include [reuse credit](LICENSES/README.md) there.
 
