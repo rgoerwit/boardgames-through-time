@@ -263,8 +263,8 @@ KEY_GAMES = set('leviathan unmatched everdell terramystica gaia scythe agentaven
 STORY = {
     **dict.fromkeys('blood mafia werewolf resistance avalon secrethitler'.split(),1),
     **dict.fromkeys('monopoly landlord folkmonopoly catan aos 1829 1830 lr rrt brass brumb powergrid ttr ttrlegacy gwt'.split(),2),
-    **dict.fromkeys('magic dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak'.split(),3),
-    **dict.fromkeys('pandemic knizialotr panlegacy hanabi themind taketime fate gloom frost spirit colossus leviathan marvelchamp'.split(),4),
+    **dict.fromkeys('magic dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak mooncolony'.split(),3),
+    **dict.fromkeys('pandemic knizialotr panlegacy hanabi taketime fate gloom frost spirit colossus leviathan marvelchamp'.split(),4),
     **dict.fromkeys('carcassonne azul cascadia qwixx carto cartoheroes railink railinkc'.split(),5),
     **dict.fromkeys('puertorico racegalaxy rollgalaxy caylus agricola caverna terramystica scythe ark sanctuary terraform wingspan everdell emerland gaia innovationage whitecastle'.split(),6),
     **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched ti4'.split(),7),
@@ -278,7 +278,7 @@ NOTE = {
     'mahjong': 'Draw, discard, make sets',
     'sky': '2 players only', 'toy': '2 players only', 'patchwork': '2 players only',
     'ark': '1–4 players · BGA most hours [a]', 'brumb': 'Sequel to Brass', 'brass': 'Reissued as Brass: Lancashire',
-    'wingspan': '1–5 players', 'carto': '1–100 players', 'taketime':'From Hanabi + The Mind',
+    'wingspan': '1–5 players', 'carto': '1–100 players',
     'wingspocket': 'A Wingspan adaptation', 'finspan':'Inspired by Wingspan',
     'wyrmspan':'Inspired by Wingspan', 'middleduel':'From 7 Wonders Duel',
     'hues': 'Clues by color', 'endeavor_deep':'Reworks Age of Sail', 'cozy':'Cooperative · 1–6 players',
@@ -359,10 +359,10 @@ ROW_PLANS = {
     ('Cards & combinations',5): [['duel','clank'], ['wingspan']],
     ('Cards & combinations',6): [['duneimp'], ['arnak','splduel']],
     ('Cards & combinations', 7): [['uprising', 'middleduel'], ['wyrmspan', 'castlecombo']],
-    ('Cards & combinations', 8): [['finspan', 'wingspocket']],
+    ('Cards & combinations', 8): [['finspan', 'wingspocket'], ['mooncolony']],
     ('Co-op & campaign',1): [['dnd'], ['chainmail'], ['sherlock']],
     ('Co-op & campaign',3): [['pathfinder','pandemic'], ['knizialotr'], ['colossus']],
-    ('Co-op & campaign', 5): [['panlegacy', 'arkham', 'themind'], ['gloom'], ['spirit', 'marvelchamp']],
+    ('Co-op & campaign', 5): [['panlegacy', 'arkham'], ['gloom'], ['spirit', 'marvelchamp']],
     ('Co-op & campaign', 6): [['dorftable', 'frost']],
     ('Co-op & campaign', 7): [['sky', 'bomb'], ['daybreak', 'slay'], ['leviathan']],
     ('Co-op & campaign', 8): [['fate', 'vantage'], ['taketime', 'cozy']],
@@ -373,7 +373,7 @@ ROW_SLOTS = {
     ('Words & party', 5): [0, 2],
     ('Trade & networks', 0): [1, 2],
     ('Cards & combinations', 7): [0, 1],
-    ('Cards & combinations', 8): [0],
+    ('Cards & combinations', 8): [0, 1],
     ('Co-op & campaign', 8): [0, 2],
     ('Trade & networks',5):[0,1], ('Trade & networks',8):[2],
     ('Race & family',0):[0], ('Race & family',1):[1,2], ('Race & family',4):[0],
@@ -454,9 +454,9 @@ PORTS = {('pandemic','panlegacy'):(0,-8), ('risklegacy','panlegacy'):(0,8),
          ('epicduels','unmatched'):(0,-8), ('tannhauser','unmatched'):(0,8),
          ('gloom','leviathan'):(0,-8), ('marvelchamp','leviathan'):(0,8), ('pictionary','cranium'):(0,8), ('scrabble','cranium'):(0,-8),
          ('kingdom','sushigo'):(-8,0), ('kingdom','duel'):(8,0), ('terramystica','gaia'):(-8,0),
-         ('terramystica','scythe'):(0,0), ('terramystica','innovationage'):(8,0), ('wingspan','wyrmspan'):(-8,0), ('wingspan','finspan'):(8,0), ('themind','taketime'):(0,-8)}
+         ('terramystica','scythe'):(0,0), ('terramystica','innovationage'):(8,0), ('wingspan','wyrmspan'):(-8,0), ('wingspan','finspan'):(8,0)}
 MAP_NAMES = {
-    'brumb':'Birmingham', 'ttrlegacy':'Rail Legacy', 'terraform':'T. Mars', 'wingspan':'Wingspan', 'themind':'The Mind',
+    'brumb':'Birmingham', 'ttrlegacy':'Rail Legacy', 'terraform':'T. Mars', 'wingspan':'Wingspan',
     'arrakis':'War for Arrakis', 'magic':'Magic', 'splduel':'Splendor Duel', 'dnd':'D&D', 'waterdeep':'Waterdeep', 'gwt':'Great Western Trail', 'arnak':'Arnak', 'panlegacy':'Pandemic Legacy', 'risklegacy':'Risk Legacy', 'taketime':'Take Time', 'wingspocket':'Pocket', 'middleduel':'Middle-earth',
     'colossus':'Shadow of the Colossus', 'everdell':'Everdell', 'racegalaxy':'Race for the Galaxy',
     'duel':'7 Wonders Duel', 'fate':'Fate (LOTR)', 'innovationage':'Age of Innovation',
@@ -697,6 +697,8 @@ def stations(d):
         fs = 22 if id in TRACE_GAMES else 17.7 if strong else 16.8
         if id in {'cozy','endeavor_deep','slay'}:
             fs = 12.5 if id == 'slay' else 14.5
+        if id == 'mooncolony':
+            fs = 13.8  # Keep the full title on one line below the year.
         for sz in [fs,16,15.4,14.5,13.8,13.2,12.5]:
             lines = wrap(name,'strong',sz,w-18)
             if len(lines)<=2 and all(width(s,'strong',sz)<=w-18 for s in lines):

@@ -96,7 +96,7 @@ ORDERS = {
     'gloom': 'dnd descent mice', 'wingspan': 'racegalaxy terraform',
     'fate': 'pandemic fallrome war1977', 'fellowtrick': 'familiar hameln',
     'root': 'coin vast', 'twilight': 'people hannibal',
-    'steampower': 'via aos brass', 'taketime': 'themind hanabi',
+    'steampower': 'via aos brass',
     'ascension': 'dominion magic', 'sushigo': 'fairytale kingdom', 'slaypc': 'dominion ascension',
     'secrethitler': 'werewolf avalon', 'unmatched': 'epicduels tannhauser',
     'leviathan': 'colossus gloom marvelchamp pandemic', 'everdell': 'agricola racegalaxy',
@@ -110,7 +110,6 @@ CO_CREDITS = {
     'twilight': 'Two jointly named foundations for the card system',
     'sushigo': 'Two jointly named pass-drafting references',
     'secrethitler': 'Two named hidden-role precedents',
-    'taketime': 'An early structure and a distinct philosophy of communication',
     'arcs': 'One prototype using a modified map and borrowed cards',
 }
 # Every prose entry is checked against the rendered SVG, since a note may

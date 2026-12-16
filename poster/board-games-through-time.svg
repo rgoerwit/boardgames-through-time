@@ -1530,6 +1530,14 @@
 <path d="M 3249.00 1294.00 L 3258.00 1294.00" fill="none" stroke="#245475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <a xlink:href="#game-wingspan"><text x="3260" y="1297" fill="#245475" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="start">K from Wingspan</text></a>
 </g>
+<g id="game-mooncolony">
+<rect x="3080" y="1308" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
+<rect x="3081" y="1315" width="3" height="26" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<text x="3089" y="1319" fill="#545383" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2025</text>
+<rect x="3231" y="1310" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
+<a xlink:href="#p3"><text x="3245.5" y="1320" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P3</text></a>
+<text x="3089" y="1334" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.8" font-weight="bold" text-anchor="start">Moon Colony Bloodbath</text>
+</g>
 <g id="game-dnd">
 <rect x="648" y="1396" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
 <rect x="649" y="1403" width="3" height="26" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
@@ -1607,33 +1615,23 @@
 <a xlink:href="#game-taketime"><text x="1484" y="1521" fill="#245475" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="start">D to Take Time</text></a>
 </g>
 <g id="game-panlegacy">
-<rect x="1800" y="1396" width="136" height="40" rx="6" fill="#E8EFF0" stroke="#465F6C" stroke-width="1.3"/>
+<rect x="1800" y="1396" width="216" height="40" rx="6" fill="#E8EFF0" stroke="#465F6C" stroke-width="1.3"/>
 <rect x="1801" y="1403" width="3" height="26" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="1809" y="1407" fill="#465F6C" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2015</text>
-<rect x="1903" y="1398" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
-<a xlink:href="#p4"><text x="1917.5" y="1408" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P4</text></a>
-<text x="1809" y="1420" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.99583085169744" font-weight="bold" text-anchor="start">Pandemic Legacy Season 1</text>
+<rect x="1983" y="1398" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
+<a xlink:href="#p4"><text x="1997.5" y="1408" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P4</text></a>
+<text x="1809" y="1420" fill="#192B2B" font-family="Arial, sans-serif" font-size="15.0946992257296" font-weight="bold" text-anchor="start">Pandemic Legacy Season 1</text>
 <path d="M 1809.00 1430.00 L 1818.00 1430.00" fill="none" stroke="#245475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2"/>
 <a xlink:href="#game-risklegacy"><text x="1820" y="1433" fill="#245475" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="start">O from Risk Legacy</text></a>
 </g>
 <g id="game-arkham">
-<rect x="1960" y="1396" width="136" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
-<rect x="1961" y="1403" width="3" height="26" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
-<text x="1969" y="1407" fill="#465F6C" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2016</text>
-<rect x="2063" y="1398" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
-<a xlink:href="#p4"><text x="2077.5" y="1408" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P4</text></a>
-<text x="1969" y="1419" fill="#192B2B" font-family="Arial, sans-serif" font-size="15.4" font-weight="bold" text-anchor="start">Arkham Horror</text>
-<text x="1969" y="1432" fill="#192B2B" font-family="Arial, sans-serif" font-size="15.4" font-weight="bold" text-anchor="start">The Card Game</text>
-</g>
-<g id="game-themind">
-<rect x="2120" y="1396" width="136" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
-<rect x="2121" y="1403" width="3" height="26" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
-<text x="2129" y="1407" fill="#465F6C" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2018</text>
+<rect x="2040" y="1396" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
+<rect x="2041" y="1403" width="3" height="26" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
+<text x="2049" y="1407" fill="#465F6C" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2016</text>
 <rect x="2223" y="1398" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
 <a xlink:href="#p4"><text x="2237.5" y="1408" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P4</text></a>
-<text x="2129" y="1420" fill="#192B2B" font-family="Arial, sans-serif" font-size="16.8" font-weight="bold" text-anchor="start">The Mind</text>
-<path d="M 2129.00 1430.00 L 2138.00 1430.00" fill="none" stroke="#245475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2"/>
-<a xlink:href="#game-taketime"><text x="2140" y="1433" fill="#245475" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="start">M to Take Time</text></a>
+<text x="2049" y="1419" fill="#192B2B" font-family="Arial, sans-serif" font-size="16.8" font-weight="bold" text-anchor="start">Arkham Horror</text>
+<text x="2049" y="1432" fill="#192B2B" font-family="Arial, sans-serif" font-size="16.8" font-weight="bold" text-anchor="start">The Card Game</text>
 </g>
 <g id="game-gloom">
 <rect x="1936" y="1444" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
@@ -1747,9 +1745,7 @@
 <a xlink:href="#p4"><text x="3205.5" y="1496" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P4</text></a>
 <text x="3097" y="1508" fill="#192B2B" font-family="Arial, sans-serif" font-size="17.7" font-weight="bold" text-anchor="start">Take Time</text>
 <path d="M 3097.00 1518.00 L 3106.00 1518.00" fill="none" stroke="#245475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2"/>
-<a xlink:href="#game-hanabi"><text x="3108" y="1521" fill="#245475" font-family="Arial, sans-serif" font-size="9.1" font-weight="bold" text-anchor="start">D Hanabi</text></a>
-<path d="M 3152.44 1518.00 L 3161.44 1518.00" fill="none" stroke="#245475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2"/>
-<a xlink:href="#game-themind"><text x="3163.4392578125" y="1521" fill="#245475" font-family="Arial, sans-serif" font-size="9.1" font-weight="bold" text-anchor="start">M The Mind</text></a>
+<a xlink:href="#game-hanabi"><text x="3108" y="1521" fill="#245475" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="start">D Hanabi</text></a>
 </g>
 <g id="game-cozy">
 <rect x="3248" y="1484" width="136" height="40" rx="6" fill="#E8EFF0" stroke="#465F6C" stroke-width="1.3"/>
@@ -2086,7 +2082,7 @@
 <rect x="2452" y="1687.75" width="200.302734375" height="14" rx="3" fill="#EDEBF5" stroke="none" stroke-width="0"/>
 <a xlink:href="https://www.leacock.com/pandemic-legacy-season-0"><text x="2457" y="1699.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Pandemic Legacy: Season 0</text></a>
 <rect x="2677.302734375" y="1687.75" width="173.7451171875" height="14" rx="3" fill="#EDEBF5" stroke="none" stroke-width="0"/>
-<a xlink:href="https://www.riograndegames.com/games/moon-colony-bloodbath/"><text x="2682.302734375" y="1699.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Moon Colony Bloodbath</text></a>
+<a xlink:href="#game-mooncolony"><text x="2682.302734375" y="1699.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Moon Colony Bloodbath</text></a>
 <g id="panel-edge/p3/panlegacy0/mooncolony">
 <path d="M 2653.30 1694.75 L 2675.30 1694.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M 2669.80 1697.39 L 2675.30 1694.75 L 2669.80 1692.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
@@ -2229,24 +2225,17 @@
 <text x="699" y="1880.1382857142858" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">moves to Cold War espionage.</text>
 <path d="M 71.00 1882.86 L 1135.00 1882.86" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="1897.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TEAM COMMUNICATION</text>
-<rect x="212" y="1883.357142857143" width="73.4345703125" height="10.142857142857142" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-hanabi"><text x="217" y="1891.537142857143" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.142857142857142" font-weight="bold" text-anchor="start">Hanabi</text></a>
-<rect x="212" y="1894.5" width="73.4345703125" height="10.142857142857142" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-themind"><text x="217" y="1902.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.142857142857142" font-weight="bold" text-anchor="start">The Mind</text></a>
-<rect x="310.4345703125" y="1887.0" width="80.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-taketime"><text x="315.4345703125" y="1898.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Take Time</text></a>
+<rect x="212" y="1887.0" width="58.67578125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-hanabi"><text x="217" y="1898.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Hanabi</text></a>
+<rect x="295.67578125" y="1887.0" width="80.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-taketime"><text x="300.67578125" y="1898.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Take Time</text></a>
 <g id="panel-edge/p4/hanabi/taketime">
-<path d="M 286.43 1888.43 L 308.43 1890.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 302.71 1892.61 L 308.43 1890.50 L 303.21 1887.36" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/"><rect x="286.4345703125" y="1885.4285714285716" width="22.0" height="8.071428571428442" fill="transparent"/></a>
+<path d="M 271.68 1894.00 L 293.68 1894.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 288.18 1896.64 L 293.68 1894.00 L 288.18 1891.36" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/"><rect x="271.67578125" y="1891.0" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<g id="panel-edge/p4/themind/taketime">
-<path d="M 286.43 1899.57 L 308.43 1897.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 303.21 1900.64 L 308.43 1897.50 L 302.71 1895.39" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/"><rect x="286.4345703125" y="1894.5" width="22.0" height="8.071428571428669" fill="transparent"/></a>
-</g>
-<text x="699" y="1892.0745142857145" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">The Mind helped shape the silent ordering puzzle. Hanabi inspired how players</text>
-<text x="699" y="1902.424" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">invent signals during planning.</text>
+<text x="699" y="1892.0745142857145" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Hanabi’s player-devised conventions inspired Take Time’s planning phase.</text>
+<text x="699" y="1902.424" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Players then place cards in silence.</text>
 <path d="M 71.00 1905.14 L 1135.00 1905.14" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="1919.7857142857142" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">OPEN EXPLORATION</text>
 <rect x="212" y="1909.2857142857142" width="130.986328125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
