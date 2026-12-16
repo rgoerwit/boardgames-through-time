@@ -1,5 +1,9 @@
 # Changelog
 
+## [print-2026-12-16-r4](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r4)
+
+- Working proofs from the source ZIP show the proof code and base print tag, with a link to the base edition’s PDF.
+
 ## [print-2026-12-16-r3](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r3)
 
 - Builds from edited artwork automatically show a working-proof code, even when the project came from a source ZIP.
