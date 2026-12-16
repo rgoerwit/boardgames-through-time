@@ -10,7 +10,7 @@ ChatGPT-6.2 Sol Medium effort was used for most of the work. The project include
 
 ## Print an existing edition
 
-Download the print PDF and choose **Actual Size** or **100%** when ordering or printing at 48 × 32 inches. The bottom of the poster shows its edition and a link back to the original PDF. Revision 6 adds Moon Colony Bloodbath to the timeline and keeps it in the Cards & combinations close-up. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
+Download the print PDF and choose **Actual Size** or **100%** when ordering or printing at 48 × 32 inches. Look under the title for the edition tag and at the bottom for the link to its original PDF. Revision 7 adds Memoir ’44 and Orléans to the timeline and makes the edition easier to spot. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r2/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
@@ -24,7 +24,7 @@ xcode-select --install
 
 ### Build from the source ZIP
 
-1. Open the print release page. Under **Assets**, choose **Source code (zip)**. This downloads a compressed copy of the files used for that edition. Find it in **Downloads** in Finder and double-click it if your Mac hasn’t already opened it. The resulting folder contains this README and a file named `Makefile`. [Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16)
+1. Open the print release page. Under **Assets**, choose **Source code (zip)**. This downloads a compressed copy of the files used for that edition. Find it in **Downloads** in Finder and double-click it if your Mac hasn’t already opened it. The resulting folder contains this README and a file named `Makefile`. [Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r2)
 2. In Terminal, type `cd` and a space, then drag the folder from Finder into the Terminal window. Press **Return**. This tells Terminal which folder to work in.
 3. Enter the commands below one at a time. The first makes the poster. The second opens it in your PDF viewer. On the first run, `make` downloads the Python tools this project needs and can take a few minutes.
 
@@ -64,7 +64,7 @@ If you already use Codex from Terminal, run `codex` in the project folder. You c
 
 ## Update or extend the poster
 
-- **Tell us what you spotted.** A GitHub issue is a note the project can track and discuss. Sign in to GitHub, open an issue, and tell us which game, label, or arrow you mean. A page number in a rulebook, a designer interview, or an example of how a turn works can help us check it. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
+- **Tell us what you spotted.** A GitHub issue is a note the project can track and discuss. Include the edition tag or working-proof code under the title so others can find the same version. Sign in to GitHub, open an issue, and tell us which game, label, or arrow you mean. A page number in a rulebook, a designer interview, or an example of how a turn works can help us check it. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
 - **Try an edit on your Mac.** Clone the project and open the folder in Codex. For example, ask “Check this label against the publisher’s rules, update it on a new branch, and open the new PDF. Keep the changes on my Mac.” A **branch** gives the edit its own line of work so you can keep it separate from the shared version. You can build a private copy and stop there. [Edit and view the poster locally](CONTRIBUTING.md#edit-and-view-the-poster-locally)
 - **Offer your edit to the project.** A **pull request** is a proposal on GitHub that shows the changes and lets the project’s maintainers review and accept them. The contributing guide walks you through sharing your branch, what GitHub checks, and who can help if the process pauses. [Share a change on GitHub](CONTRIBUTING.md#share-a-change-on-github)
 
@@ -135,7 +135,7 @@ PIP_NO_INDEX=1 PIP_FIND_LINKS=/path/to/wheelhouse make
 Use a separate clone at the release tag, run the source build, and compare with the PDF committed at the tag. `cmp` exits successfully and prints nothing when the files match.
 
 ```sh
-git clone --branch print-2026-12-16 --single-branch \
+git clone --branch print-2026-12-16-r2 --single-branch \
   https://github.com/rgoerwit/boardgames-through-time.git boardgames-through-time-print
 cd boardgames-through-time-print
 make

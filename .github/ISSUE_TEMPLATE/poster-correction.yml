@@ -2,6 +2,11 @@ name: Poster addition or correction
 description: Suggest a game, removal, relationship, category or wording change.
 title: "Poster: "
 body:
+  - type: input
+    id: poster-version
+    attributes:
+      label: Poster version
+      description: If you have the poster, copy the edition tag or working-proof code printed under the title.
   - type: textarea
     id: change
     attributes:

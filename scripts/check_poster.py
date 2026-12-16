@@ -1,5 +1,6 @@
 """Check source tables and the committed print files without rendering fonts."""
 import csv
+import re
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -138,7 +139,25 @@ def check_artwork(stations, routes):
     pdf = PdfReader(ART / f'{STEM}.pdf')
     require(len(pdf.pages) == 1 and tuple(pdf.pages[0].mediabox) == (0, 0, 3456, 2304),
             'PDF must be one 48 × 32 inch page')
-    require(pdf.pages[0].get('/Annots'), 'The PDF is missing its navigation and source annotations')
+    page = pdf.pages[0]
+    annotations = page.get('/Annots', [])
+    require(annotations, 'The PDF is missing its navigation and source annotations')
+
+    require({'version-label', 'print-provenance'} <= groups.keys(),
+            'The SVG is missing the version near the title or in the footer')
+    version = groups['version-label'][0].text
+    footer = groups['print-provenance']
+    require(footer[0].text == version and page.extract_text().count(version) == 2,
+            'The poster title and footer must show the same version in the PDF and SVG')
+    tagged = re.fullmatch(r'Print edition (print-\d{4}-\d{2}-\d{2}(?:-r\d+)?)', version)
+    require(tagged or re.fullmatch(r'Working proof [a-f0-9]{12}', version),
+            'The poster needs a print tag or a working-proof code')
+    release_path = f'download/{tagged[1]}' if tagged else 'latest/download'
+    link = footer[1].get(XLINK)
+    require(link and link.endswith(f'/releases/{release_path}/{STEM}.pdf'),
+            'The SVG footer must link to the corresponding print download')
+    require(any(annot.get_object().get('/A', {}).get('/URI') == link for annot in annotations),
+            'The PDF footer must link to the same print download as the SVG')
 
 
 if __name__ == '__main__':
