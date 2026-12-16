@@ -6,7 +6,7 @@ body:
     id: poster-version
     attributes:
       label: Poster version
-      description: If you have the poster, copy the edition tag or working-proof code printed under the title.
+      description: Copy the version line under the title. For a working proof, include both the proof code and the “Based on” tag if shown.
   - type: textarea
     id: change
     attributes:

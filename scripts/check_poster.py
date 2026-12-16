@@ -149,10 +149,12 @@ def check_artwork(stations, routes):
     footer = groups['print-provenance']
     require(footer[0].text == version and page.extract_text().count(version) == 2,
             'The poster title and footer must show the same version in the PDF and SVG')
-    tagged = re.fullmatch(r'Print edition (print-\d{4}-\d{2}-\d{2}(?:-r\d+)?)', version)
-    require(tagged or re.fullmatch(r'Working proof [a-f0-9]{12}', version),
-            'The poster needs a print tag or a working-proof code')
-    release_path = f'download/{tagged[1]}' if tagged else 'latest/download'
+    tag_pattern = r'print-\d{4}-\d{2}-\d{2}(?:-r\d+)?'
+    tagged = re.fullmatch(rf'Print edition ({tag_pattern})', version)
+    proof = re.fullmatch(rf'Working proof [a-f0-9]{{12}}(?: · Based on ({tag_pattern}))?', version)
+    require(tagged or proof, 'The poster needs a print tag or a working-proof code')
+    base_tag = (tagged or proof)[1]
+    release_path = f'download/{base_tag}' if base_tag else 'latest/download'
     link = footer[1].get(XLINK)
     require(link and link.endswith(f'/releases/{release_path}/{STEM}.pdf'),
             'The SVG footer must link to the corresponding print download')

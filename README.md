@@ -33,7 +33,7 @@ make
 open build/board-games-through-time.pdf
 ```
 
-You can also open the project folder in Finder, open `build`, and double-click `board-games-through-time.pdf`. The ZIP steps work without Git commands or a GitHub account. If you edit the chart and build again, the new PDF shows a working-proof code under the title. The published tag appears when the chart matches the released artwork.
+You can also open the project folder in Finder, open `build`, and double-click `board-games-through-time.pdf`. The ZIP steps work without Git commands or a GitHub account. If you edit the chart and build again, the new PDF shows a working-proof code under the title. The published tag appears when the chart matches the released artwork. To get the newest build tools without Git, download the current project ZIP and follow the same steps. [Current project ZIP](https://github.com/rgoerwit/boardgames-through-time/archive/refs/heads/main.zip)
 
 ### Build from a Git copy
 
@@ -64,7 +64,7 @@ If you already use Codex from Terminal, run `codex` in the project folder. You c
 
 ## Update or extend the poster
 
-- **Tell us what you spotted.** A GitHub issue is a note the project can track and discuss. Include the edition tag or working-proof code under the title so others can find the same version. Sign in to GitHub, open an issue, and tell us which game, label, or arrow you mean. A page number in a rulebook, a designer interview, or an example of how a turn works can help us check it. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
+- **Tell us what you spotted.** A GitHub issue is a note the project can track and discuss. Copy the version line under the title so others can identify the same chart. If it says “Working proof,” include the code and the “Based on” tag if shown. Sign in to GitHub, open an issue, and tell us which game, label, or arrow you mean. A page number in a rulebook, a designer interview, or an example of how a turn works can help us check it. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
 - **Try an edit on your Mac.** Clone the project and open the folder in Codex. For example, ask “Check this label against the publisher’s rules, update it on a new branch, and open the new PDF. Keep the changes on my Mac.” A **branch** gives the edit its own line of work so you can keep it separate from the shared version. You can build a private copy and stop there. [Edit and view the poster locally](CONTRIBUTING.md#edit-and-view-the-poster-locally)
 - **Offer your edit to the project.** A **pull request** is a proposal on GitHub that shows the changes and lets the project’s maintainers review and accept them. The contributing guide walks you through sharing your branch, what GitHub checks, and who can help if the process pauses. [Share a change on GitHub](CONTRIBUTING.md#share-a-change-on-github)
 

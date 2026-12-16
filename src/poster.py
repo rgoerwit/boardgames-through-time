@@ -948,14 +948,17 @@ def legend(d):
     # Exclude the version label itself so an unchanged chart can reproduce the release.
     fingerprint = sha256('\n'.join(d.svg).encode('utf-8')).hexdigest()
     print(f'Artwork SHA-256: {fingerprint}')
+    release_path = f'download/{PRINT_RELEASE_TAG}' if PRINT_RELEASE_TAG else 'latest/download'
+    pdf_url = f'{REPOSITORY_URL}/releases/{release_path}/{STEM}.pdf'
     if PRINT_RELEASE_TAG and fingerprint == PRINT_RELEASE_ARTWORK_SHA256:
         edition = f'Print edition {PRINT_RELEASE_TAG}'
-        pdf_url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf'
         label = 'Original PDF'
     else:
         edition = f'Working proof {fingerprint[:12]}'
-        pdf_url = f'{REPOSITORY_URL}/releases/latest/download/{STEM}.pdf'
         label = 'Latest published PDF'
+        if PRINT_RELEASE_TAG:
+            edition += f' · Based on {PRINT_RELEASE_TAG}'
+            label = 'Base edition PDF'
     d.group('version-label')
     d.text(99,205,edition,'strong',17,NAVY)
     d.end()
