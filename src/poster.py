@@ -265,8 +265,8 @@ STORY = {
     **dict.fromkeys('magic dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak mooncolony'.split(),3),
     **dict.fromkeys('pandemic knizialotr panlegacy hanabi taketime fate gloom frost spirit colossus leviathan marvelchamp'.split(),4),
     **dict.fromkeys('carcassonne azul cascadia qwixx carto railink'.split(),5),
-    **dict.fromkeys('puertorico racegalaxy rollgalaxy caylus agricola caverna terramystica scythe ark sanctuary terraform wingspan everdell emerland gaia innovationage whitecastle'.split(),6),
-    **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched ti4'.split(),7),
+    **dict.fromkeys('puertorico racegalaxy rollgalaxy caylus agricola caverna terramystica scythe ark sanctuary terraform wingspan everdell emerland gaia innovationage whitecastle orleans'.split(),6),
+    **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched ti4 memoir44'.split(),7),
     **dict.fromkeys('clue scrabble pictionary cranium codenames cn_duet mysterium turing'.split(),8),
     **dict.fromkeys('yahtzee kingtokyo life cantstop quacks flamme heat hotstreak'.split(),9),
 }
@@ -275,6 +275,7 @@ NOTE = {
     'battleship':'From paper grids', 'ti4':'From 1997 edition',
     'rebirth': '2026 Kennerspiel winner',
     'mahjong': 'Draw, discard, make sets', 'telestrations': 'Draw, pass, guess',
+    'memoir44': 'Orders by sector', 'orleans': 'Draw your workers',
     'sky': '2 players only', 'toy': '2 players only', 'patchwork': '2 players only',
     'ark': '1–4 players · BGA most hours [a]', 'brumb': 'Sequel to Brass', 'brass': 'Reissued as Brass: Lancashire',
     'wingspan': '1–5 players', 'carto': '1–100 players',
@@ -345,12 +346,12 @@ ROW_PLANS = {
     ('Trade & networks',8): [['brpitt']],
     ('Hidden roles', 4): [['avalon']],
     ('Conflict',2): [['people'], ['elgrande'], ['hannibal']],
-    ('Conflict',3): [['epicduels'], ['twilight'], ['war2004']],
+    ('Conflict',3): [['epicduels'], ['twilight'], ['memoir44', 'war2004']],
     ('Conflict',4): [['coin'], ['risklegacy']],
     ('Conflict',5): [['vast','root'], ['unmatched'], ['rebellion','ti4']],
     ('Conflict',7): [['arcs'], ['arrakis']],
     ('Engine & actions',3): [['puertorico'], ['caylus'], ['agricola']],
-    ('Engine & actions',4): [['terramystica','concordia'], ['waterdeep','viticulture'], ['caverna']],
+    ('Engine & actions',4): [['terramystica','concordia'], ['waterdeep','viticulture'], ['caverna','orleans']],
     ('Engine & actions',5): [['gaia','terraform'], ['scythe','everdell'], ['feastodin','gwt']],
     ('Engine & actions',8): [['sanctuary'], ['emerland']],
     ('Cards & combinations',3): [['racegalaxy'], ['spiritwarriors2'], ['dominion']],
@@ -908,9 +909,15 @@ def genre_panels(d):
         d.text(x+34.5,y+28,f'P{no}','strong',13,WHITE,'center')
         d.text(x+62,y+32,name,'headline',24,INK)
         d.text(x+1083,y+30,subtitle,'body',14,MUTED,'right')
-        stride = 156 / len(rows)
-        for j,(strand,games,note) in enumerate(rows):
-            draw_strand(d,panel_id,x,y+44+j*stride,stride,strand,games,note,lane[4])
+        # Keep paired inputs legible when a close-up has nine rows.
+        stacked = [any(isinstance(column, list) for column in games) for _,games,_ in rows]
+        stack_bonus = 3 if len(rows) >= 9 else 0
+        base_stride = (156 - stack_bonus * sum(stacked)) / len(rows)
+        row_y = y+44
+        for (strand,games,note), has_stack in zip(rows, stacked):
+            stride = base_stride + stack_bonus * has_stack
+            draw_strand(d,panel_id,x,row_y,stride,strand,games,note,lane[4])
+            row_y += stride
         d.end()
     d.end()
 

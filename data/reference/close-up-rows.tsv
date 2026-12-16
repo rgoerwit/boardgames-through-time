@@ -2,6 +2,7 @@ panel	row	strand	sequence	caption
 P1	1	SECRET TEAMS	mafia → werewolf:Werewolf → resistance → avalon:Avalon	Night kills and votes gave way to mission outcomes and voting records. Avalon adds Merlin’s inside knowledge.
 P1	2	POLICY EVIDENCE	werewolf:Werewolf, avalon:Avalon → secrethitler	Maranges names both earlier games. Policy cards and government votes leave evidence to test accusations.
 P1	3	AFTER DEATH	werewolf:Werewolf → blood:Blood on the Clocktower	Medway keeps day–night voting. The dead continue to speak and retain one vote.
+P1	4	SECRET SABOTAGE	battlestar:Battlestar Galactica → unfathomable	Hidden enemies can secretly sabotage crisis checks. Unfathomable moves the system to a steamship.
 P2	1	OWN PROPERTY	landlord → folkmonopoly:Folk versions → monopoly	Magie’s patented design passed through player-made variants before commercial Monopoly.
 P2	2	SHARES TO PC	1829 → 1830 → pcrail:Railroad Tycoon (PC)	Tresham designed 1830. Bruce Shelley developed it at Avalon Hill. The Railroad Tycoon team cites 1830.
 P2	3	BACK TO THE TABLE	aos, pcrail:Railroad Tycoon (PC) → rrt:Railroad Tycoon (board)	Age of Steam supplies track and freight. The PC series supplies the name and license.
@@ -10,6 +11,7 @@ P2	5	STANDALONE SEQUELS	brass:Brass (2007) → brumb → brpitt:Brass: Pittsburg
 P2	6	ROUTES & DELIVERY	1830 → gwt	Pfister names 1830 as broad economic inspiration. Compare moving cattle along a trail with moving freight.
 P2	7	TRADE & POLLUTION	catan:Catan (1995) → catanenergy:Catan: New Energies (2024)	Familiar trading and building meet a shared pollution cost for cheap power.
 P2	8	GATEWAY ROUTES	ttr → ttrlegacy:Ticket to Ride Legacy	Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original Funkenschlag.
+P2	9	BORROWED ROUTES	ttr → ttreurope	Europe adds tunnels with uncertain costs and stations that borrow a rival’s route for a ticket.
 P3	1	PASS A HAND	magic:Magic → kingdom → duel → middleduel:Middle-earth Duel	Bauza retrospectively credits Magic for drafting and reusable resources. Duel uses a shared card display.
 P3	2	DRAFT FOR SETS	kingdom → sushigo	Walker-Harding credits 7 Wonders as an input. Its pass-the-hand draft becomes a set-collection game.
 P3	3	DECKBUILDING BEGINS	spiritwarriors2:Spirit Warriors II, magic:Magic → dominion	The unpublished prototype gave Vaccarino in-play deckbuilding. Magic suggested interacting rules and personal decks.
@@ -33,19 +35,21 @@ P5	5	TERRAIN ON PAPER	carto → cartoheroes:Cartographers Heroes	Draw from share
 P6	1	ROLES TO TABLEAUX	puertorico → racegalaxy:Race for the Galaxy → rollgalaxy:Roll for the Galaxy	Puerto Rico led to San Juan and a prototype that shaped Race. Roll reworks role selection using dice.
 P6	2	IMPROVE ACTIONS	racegalaxy:Race for the Galaxy, terraform → wingspan	Hargrave credits Race for persistent bonuses to actions. Stegmaier credits Terraforming Mars for the habitat-mat progression.
 P6	3	SCARCE ACTIONS	caylus → agricola → caverna	Rosenberg modified Caylus before sketching Agricola. Caverna revisits the worker-placement system.
-P6	4	WORKERS MEET CARDS	agricola, racegalaxy:Race for the Galaxy → everdell → emerland:Emerland	Wilson foregrounded Agricola’s occupation and improvement cards and used Race as a tableau model. Emerland reworks Everdell.
-P6	5	WHEN TO REPEAT	antike → concordia	Gerdts uses a physical rondel in Antike. Concordia spends cards from hand and retrieves them with the Tribune.
-P6	6	COMPACT DICE GAMES	redcathedral → whitecastle	Same designers and a dice-driven brief. The White Castle’s drafted dice and worker placement are its own design.
-P6	7	UNLOCK CAPABILITIES	endeavor_sail:Endeavor: Age of Sail → endeavor_deep:Endeavor: Deep Sea	Deep Sea reworks developing capabilities and action disks for cooperative or competitive ocean exploration.
-P6	8	CHARGE FIVE ACTIONS	civnewdawn:Civ: A New Dawn → ark → sanctuary	In both earlier games, slot position governs the strength of an action and use resets it. Sanctuary adapts Ark Nova.
+P6	4	DRAW YOUR WORKERS	orleans → orleansstories	Draw followers from a bag and assign sets to actions. Stories adapts the system to changing era goals.
+P6	5	WORKERS MEET CARDS	agricola, racegalaxy:Race for the Galaxy → everdell → emerland:Emerland	Wilson foregrounded Agricola’s occupation and improvement cards and used Race as a tableau model. Emerland reworks Everdell.
+P6	6	WHEN TO REPEAT	antike → concordia	Gerdts uses a physical rondel in Antike. Concordia spends cards from hand and retrieves them with the Tribune.
+P6	7	COMPACT DICE GAMES	redcathedral → whitecastle	Same designers and a dice-driven brief. The White Castle’s drafted dice and worker placement are its own design.
+P6	8	UNLOCK CAPABILITIES	endeavor_sail:Endeavor: Age of Sail → endeavor_deep:Endeavor: Deep Sea	Deep Sea reworks developing capabilities and action disks for cooperative or competitive ocean exploration.
+P6	9	CHARGE FIVE ACTIONS	civnewdawn:Civ: A New Dawn → ark → sanctuary	In both earlier games, slot position governs the strength of an action and use resets it. Sanctuary adapts Ark Nova.
 P7	1	ORDERS & EVENTS	people:We the People, hannibal:Hannibal → twilight → labyrinth:Labyrinth	Two card-driven wars shaped Twilight Struggle. Ruhnke took it as the strategic-scale model for Labyrinth.
-P7	2	FACTION GOALS	labyrinth:Labyrinth → andean → coin:Cuba Libre → root	From two opposing sides to four factions in COIN. Wehrle names the tension among factions as an input to Root.
-P7	3	ASYMMETRY TO TRICKS	root, sticheln → arcs	Root and Sticheln supplied the action test. Oath shaped Arcs’ campaign questions and approach to player-driven stories.
-P7	4	CHARACTER DUELS	epicduels, tannhauser → unmatched	Epic Duels supplies the skirmish design. Tannhäuser’s Pathfinding System inspired the colored zones.
-P7	5	ORDERS & ALLIANCES	chess, hearts → diplomacy	Calhamer cites economical moves and checking the leader. Risk began as La Conquête du Monde.
-P7	6	FAST TILE DUELS	blitz:Blitzkrieg! → toy	Paolo Mori shares design credit. Both deploy tiles for effects. Toy Battle adds a chain of supplied bases.
-P7	7	ASYMMETRIC DUELS	war2004:War of the Ring, rebellion:Star Wars: Rebellion → arrakis	Arrakis carries over War of the Ring’s action dice. In Rebellion and Arrakis, insurgents fight for different goals.
-P7	8	SPACE EMPIRES	ti1:Twilight Imperium (1997) → ti4:Twilight Imperium IV	The fourth edition revisits fleets, negotiation and politics from the long-running series.
+P7	2	ORDERS BY SECTOR	battlecry → memoir44	Borg adapts sector command cards from Civil War battles to modular World War II scenarios.
+P7	3	FACTION GOALS	labyrinth:Labyrinth → andean → coin:Cuba Libre → root	From two opposing sides to four factions in COIN. Wehrle names the tension among factions as an input to Root.
+P7	4	ASYMMETRY TO TRICKS	root, sticheln → arcs	Root and Sticheln supplied the action test. Oath shaped Arcs’ campaign questions and approach to player-driven stories.
+P7	5	CHARACTER DUELS	epicduels, tannhauser → unmatched	Epic Duels supplies the skirmish design. Tannhäuser’s Pathfinding System inspired the colored zones.
+P7	6	ORDERS & ALLIANCES	chess, hearts → diplomacy	Calhamer cites economical moves and checking the leader. Risk began as La Conquête du Monde.
+P7	7	FAST TILE DUELS	blitz:Blitzkrieg! → toy	Paolo Mori shares design credit. Both deploy tiles for effects. Toy Battle adds a chain of supplied bases.
+P7	8	ASYMMETRIC DUELS	war2004:War of the Ring, rebellion:Star Wars: Rebellion → arrakis	Arrakis carries over War of the Ring’s action dice. In Rebellion and Arrakis, insurgents fight for different goals.
+P7	9	SPACE EMPIRES	ti1:Twilight Imperium (1997) → ti4:Twilight Imperium IV	The fourth edition revisits fleets, negotiation and politics from the long-running series.
 P8	1	MULTI-ACTIVITY	scrabble, pictionary → cranium	Two distinct party experiences prompted a game that alternates word play, drawing, trivia and performance.
 P8	2	WORD ASSOCIATION	codenames → cn_duet	Spymasters guide rival teams in Codenames. In Duet both players give clues toward a shared goal.
 P8	3	READ THE IMAGE	dixit → mysterium	The designers cite Dixit. Mysterium reverses the cue: a picture points to a suspect, place or object.
