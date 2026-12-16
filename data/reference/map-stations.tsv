@@ -24,7 +24,7 @@ agentavenue	Agent Avenue	2024 / Agent Avenue	Clues, words & cards	2023–24	2864
 clue	Clue / Cluedo	1949 / P8 / Clue / Cluedo	Clues, words & cards	1900–59	400	532	184	40	8		Standard
 pictionary	Pictionary	1985 / P8 / Pictionary	Clues, words & cards	1960–89	656	532	184	40	8		Standard
 cranium	Cranium	1998 / P8 / Cranium	Clues, words & cards	1990s	928	532	184	40	8		Standard
-telestrations	Telestrations	2009 / Telestrations	Clues, words & cards	2000s	1248	532	184	40			Standard
+telestrations	Telestrations	2009 / Telestrations / Draw, pass, guess	Clues, words & cards	2000s	1248	532	184	40			Standard
 mysterium	Mysterium	2015 / P8 / Mysterium / H from Dixit	Clues, words & cards	2015–19	1800	532	136	40	8		Standard
 cryptid	Cryptid	2018 / Cryptid	Clues, words & cards	2015–19	1960	532	136	40			Standard
 wavelength	Wavelength	2019 / Wavelength	Clues, words & cards	2015–19	2120	532	136	40			Standard
@@ -45,10 +45,8 @@ carcassonne	Carcassonne	2000 / P5 / Carcassonne	Spatial & write-in games	2000s	1
 qwixx	Qwixx	2012 / P5 / Qwixx / ≈ Railroad Ink	Spatial & write-in games	2010–14	1520	764	184	40	5		Standard
 sagrada	Sagrada	2017 / Sagrada / ≈ Azul	Spatial & write-in games	2015–19	1800	764	216	40			Standard
 railink	Railroad Ink	2018 / P5 / Railroad Ink	Spatial & write-in games	2015–19	2040	764	216	40	5		Standard
-railinkc	Railroad Ink Challenge	2021 / P5 / Railroad Ink / Challenge	Spatial & write-in games	2020–22	2384	764	184	40	5		Standard
 patchwork	Patchwork	2014 / Patchwork / 2 players only	Spatial & write-in games	2010–14	1584	804	184	40			Tinted · selected starting point
 carto	Cartographers	2019 / P5 / Cartographers / 1–100 players	Spatial & write-in games	2015–19	2072	804	184	40	5		Standard
-cartoheroes	Cartographers Heroes	2021 / P5 / Cartographers / Heroes	Spatial & write-in games	2020–22	2384	804	184	40	5		Standard
 rebirth	Rebirth	2024 / Rebirth / ≈ Carcassonne	Spatial & write-in games	2023–24	2864	804	184	40			Tinted · selected starting point
 diplomacy	Diplomacy	1959 / P7 / Diplomacy	Conflict & tactics	1900–59	416	852	184	40	7		Standard
 people	We the People	1994 / P7 / We the People	Conflict & tactics	1990s	888	852	184	40	7		Standard
@@ -71,8 +69,7 @@ rebellion	Star Wars: Rebellion	2016 / P7 / Star Wars: Rebellion / ≈ War of the
 ti4	Twilight Imperium: Fourth Edition	2017 / P7 / Twilight Imperium IV / From 1997 edition	Conflict & tactics	2015–19	2040	940	216	40	7		Standard
 arrakis	Dune: War for Arrakis	2024 / P7 / Dune: War for Arrakis / Z from War of the Ring	Conflict & tactics	2023–24	2816	940	184	40	7		Standard
 toy	Toy Battle	2025 / Toy Battle / ≈ Blitzkrieg! · P7	Conflict & tactics	2025–26	3080	940	184	40			Tinted · selected starting point
-acquire	Acquire	1964 edition / Acquire	Trade & networks	1960–89	632	988	96	40			Standard
-masterpiece	Masterpiece: The Art Auction Game	1970 / Masterpiece	Trade & networks	1960–89	752	988	96	40			Standard
+acquire	Acquire	1964 edition / Acquire	Trade & networks	1960–89	640	988	184	40			Standard
 lr	Lancashire Railways / Volldampf	1998 / P2 / Lancashire Railways / Also published as Volldampf	Trade & networks	1990s	928	988	184	40	2		Standard
 aos	Age of Steam	2002 / P2 / Age of Steam	Trade & networks	2000s	1152	988	128	40	2		Standard
 rrt	Railroad Tycoon: The Boardgame	2005 / P2 / Railroad Tycoon / The Boardgame	Trade & networks	2000s	1304	988	128	40	2		Tinted · selected starting point
@@ -133,8 +130,7 @@ ascension	Ascension	2010 / P3 / Ascension	Cards & combinations	2010–14	1464	13
 arnak	Lost Ruins of Arnak	2020 / P3 / Lost Ruins of Arnak / Q from Dominion	Cards & combinations	2020–22	2288	1348	168	40	3		Standard
 splduel	Splendor Duel	2022 / P3 / Splendor Duel / Also: Actions & engines	Cards & combinations	2020–22	2488	1348	168	40	3	Actions & engines	Standard
 dnd	Dungeons & Dragons	1974 · Gygax & Arneson / P4 / Dungeons & Dragons / X Gloomhaven / Y Waterdeep	Co-op & campaigns	1960–89	648	1396	184	40	4		Standard
-pathfinder	Pathfinder RPG	2009 / P4 / Pathfinder / From D&D 3.5	Co-op & campaigns	2000s	1152	1396	128	40	4		Standard
-pandemic	Pandemic	2008 / P4 / Pandemic / I to Fate (LOTR)	Co-op & campaigns	2000s	1304	1396	128	40	4		Standard
+pandemic	Pandemic	2008 / P4 / Pandemic / I to Fate (LOTR)	Co-op & campaigns	2000s	1248	1396	184	40	4		Standard
 panlegacy	Pandemic Legacy: Season 1	2015 / P4 / Pandemic Legacy Season 1 / O from Risk Legacy	Co-op & campaigns	2015–19	1800	1396	216	40	4		Tinted · selected starting point
 arkham	Arkham Horror: The Card Game	2016 / P4 / Arkham Horror / The Card Game	Co-op & campaigns	2015–19	2040	1396	216	40	4		Standard
 sky	Sky Team	2023 / Sky Team / 2 players only	Co-op & campaigns	2023–24	2688	1396	168	40			Tinted · selected starting point

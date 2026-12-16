@@ -76,7 +76,7 @@ SECOND_HOME = {
         'fellowtrick': 'Cooperative trick-taking chapters', 'twotowers': 'Cooperative trick-taking chapters',
         'gang': 'Cooperative inference using poker hands', 'colossus': 'Video-game input to Leviathan Wilds',
         'dnd': 'RPG input to tactical campaigns',
-        'chainmail': 'Wargame source for the RPG branch', 'pathfinder': 'RPG downstream of D&D', 'sherlock': 'Shared investigation across a case book',
+        'chainmail': 'Wargame source for the RPG branch', 'sherlock': 'Shared investigation across a case book',
     },
     'Conflict': {
         'toy': 'Tactical tiles directly contest territory', 'android': 'Asymmetric attacker–defender duel',
