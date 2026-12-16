@@ -1,5 +1,11 @@
 # Changelog
 
+## [print-2026-12-16](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16)
+
+- Added Moon Colony Bloodbath to the timeline and kept its P3 close-up.
+- Focused the poster on tabletop board-game lineages and corrected the evidence for Take Time.
+- Printed the edition tag and original PDF URL in the footer. Added a Git-free Mac quick start for the source ZIP.
+
 ## [print-2026-12-15-r5](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-15-r5)
 
 - Included the beginner-friendly Mac quick start in the source ZIP. This edition uses the revision 4 print artwork.
