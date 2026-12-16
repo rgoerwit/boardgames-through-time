@@ -18,7 +18,7 @@ Use the first relevant commercial edition unless the card explicitly identifies 
 | 2023–24 | Recent play and awards |
 | 2025–26 | New releases and current games |
 
-Start from the dated November 27, 2026 logged-play snapshot. Treat it as a sample of reported sessions. Use separately labeled market evidence, publisher sales, Board Game Arena activity, awards, retail rankings and historical evidence when weighting inclusion. Reserve space for foundational older designs and contextual stations. Apply the [selection rule for adjacent formats](architecture.md#include-standalone-card-games-and-video-games) to standalone card games and video games. Use the [chronology export](../data/reference/chronology.tsv) for exact band coordinates and station counts.
+Start from the dated November 27, 2026 logged-play snapshot. Treat it as a sample of reported sessions. Use separately labeled market evidence, publisher sales, Board Game Arena activity, awards, retail rankings and historical evidence when weighting inclusion. Apply the [selection criteria](architecture.md#decide-which-games-earn-a-place) to each proposed title. Require evidence of period prominence or a specific contribution to the poster’s story about design. Apply the [selection rule for adjacent formats](architecture.md#include-standalone-card-games-and-video-games) to standalone card games and video games. Use the [chronology export](../data/reference/chronology.tsv) for exact band coordinates and station counts.
 
 ## Taxonomy
 

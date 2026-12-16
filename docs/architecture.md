@@ -6,7 +6,18 @@ The poster is a curated map of how games people play today came to play the way 
 
 Give modern cohorts wider bands per year and more slots. An older design earns a station when it explains an important modern branch or provides exceptional historical orientation. Save minor precedents, side branches and historically interesting games with little modern impact for a close-up or the research register. The map's emphasis and print area stay fixed through routine updates. Exhaustive lists, new lanes, new page sizes and sweeping reroutes change the project's scope and merit a separate decision.
 
-For a proposed addition, identify the particular edition and what a reader gains by seeing it. A well-supported link to a prominent current game carries more weight than age, novelty or a matching theme. A highly recognizable current game can merit a station for its own play story. Before leaving a modern station isolated, check for a specific precedent, recognizable rules parallel or close-up handoff. Preserve an honest gap where the evidence is thin. For a proposed exclusion, identify what lineage would become unreadable and consider moving the title to a panel or the register. Record the decision when it would otherwise be easy to reverse in a later edit.
+## Decide which games earn a place
+
+Every proposed addition to the poster must meet at least one of these criteria. Identify the edition and cite the evidence before editing the artwork.
+
+1. **A leading board game of its decade or period.** Use roughly the top 30 of a meaningful cohort as a starting point. Name the period, measure, audience and source. Prefer comparable evidence of play, sales or reach. For older periods with sparse data, use credible historical evidence of prominence and explain its limits. A broader shortlist can make sense in a period with many more releases if the evidence supports it and the chart has room. Explain the wider cutoff for the cohort before applying it.
+2. **An important design landmark or connection.** Show which genre, lineage or play lane the game helps a reader understand and what it explains that existing entries leave out. A formative influence, influential revision or a clear example of how a major play pattern developed can qualify. For standalone card games and video games, also require a documented, substantial link to a named board game under the [adjacent-format criteria](#include-standalone-card-games-and-video-games).
+
+A personal favorite, novelty or a shared theme alone does not qualify. Eligibility earns consideration for limited print space. Compare candidates with nearby entries and preserve legible labels and traceable routes. Use a close-up when an eligible game is useful in a specific branch and would add clutter to the timeline. Preserve lower-priority research in the register. Before placing an isolated modern station, look for a specific precedent, rules comparison or close-up handoff. Preserve an honest gap where evidence is thin.
+
+Before approving a poster addition, reviewers should check the cited rationale against the applicable criterion and the proposed placement. Automated checks verify artwork and data consistency. The evidence and space decisions are part of editorial review.
+
+For a proposed exclusion, identify what lineage would become unclear and consider moving the title to a panel or the register. Record the decision when it would otherwise be easy to reverse in a later edit.
 
 ## Use game rules and calibrate evidence
 
