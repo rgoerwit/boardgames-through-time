@@ -46,6 +46,8 @@ GitHub requires a PR even for maintainers. The branch must be up to date with `m
 
 See the [reconstruction guide](docs/reconstruction.md) and [data dictionary](docs/data-dictionary.md) for the underlying decisions and table formats.
 
+For any game addition, explain which [inclusion criterion](docs/architecture.md#decide-which-games-earn-a-place) it meets. Give the period and evidence of prominence, or name the design gap the game fills. Show why the timeline or a close-up is the right place and what happens to nearby labels and routes.
+
 For a standalone card game or video game proposal, include the edition, the board-game endpoint and a source that traces the design or adaptation. Record the decision in the title-by-title review. [Inclusion criteria](docs/architecture.md#include-standalone-card-games-and-video-games) · [Format review](data/adjacent-format-review.tsv)
 
 ## Print releases
