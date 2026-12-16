@@ -33,7 +33,11 @@ make
 open build/board-games-through-time.pdf
 ```
 
-You can also open the project folder in Finder, open `build`, and double-click `board-games-through-time.pdf`. The ZIP steps work without Git commands or a GitHub account. If you edit the chart and build again, the new PDF shows a working-proof code under the title. The published tag appears when the chart matches the released artwork. To get the newest build tools without Git, download the current project ZIP and follow the same steps. [Current project ZIP](https://github.com/rgoerwit/boardgames-through-time/archive/refs/heads/main.zip)
+If Codex finishes the build but can’t open your PDF viewer, open the extracted project folder in Finder, open `build`, and double-click `board-games-through-time.pdf`. This opens the PDF you just made. The copy in `poster` is the original print edition.
+
+You can also try a private edit in the extracted folder. Ask Codex to change a label and rebuild the PDF in that folder. The rebuilt PDF shows a working-proof code and a “Based on” tag under the title. Copy that whole line if you report a problem.
+
+These ZIP steps work without Git commands or a GitHub account. To get the newest build tools, download the current project ZIP and follow the same steps. [Current project ZIP](https://github.com/rgoerwit/boardgames-through-time/archive/refs/heads/main.zip)
 
 ### Build from a Git copy
 
@@ -56,7 +60,7 @@ open build/board-games-through-time.pdf
 
 ## Set up Codex for this checkout
 
-1. Follow the Git steps above to get a copy you can edit, or use the ZIP download to build a published edition. [Build from a Git copy](#build-from-a-git-copy) · [Build from the source ZIP](#build-from-the-source-zip)
+1. Use the ZIP download to build a published edition or try a private edit. Follow the Git steps if you plan to share your edits with the project. [Build from a Git copy](#build-from-a-git-copy) · [Build from the source ZIP](#build-from-the-source-zip)
 2. Install the ChatGPT desktop app, sign in, and choose **Codex**. Open the folder that contains this README as a local project. Choose the same project in Codex next time you want to work on the poster. [Download the ChatGPT desktop app](https://chatgpt.com/download/)
 3. Try asking, “Build the poster, help me install anything missing, and show me where to open the PDF.” Codex reads the project’s instructions and runs the build in that folder. It may ask you to approve the Apple tools installation or let it download Python packages on the first build.
 
