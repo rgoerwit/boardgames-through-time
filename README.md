@@ -81,7 +81,8 @@ cmp build/board-games-through-time.pdf poster/board-games-through-time.pdf
 
 ## Set up Codex for this checkout
 
-Codex is optional for the build. If you want to edit or review the chart with Codex, install the [ChatGPT desktop app](https://chatgpt.com/download/), sign in, and choose Codex. Open the cloned folder as a local project and reuse that sidebar project for future chats. Codex can discover `AGENTS.md` and the repo-local `build-poster` and `update-poster` skills from the checkout. To invoke the skill directly, ask Codex to use `$build-poster`. [OpenAI's guide to projects and chats](https://learn.chatgpt.com/docs/projects)
+1. **Get the project files.** To update the poster, clone the repository using the Git steps in the Mac quick start. Cloning downloads the project files and their change history into a new folder named `boardgames-through-time`. To build a specific print edition, you can also use the extracted source ZIP. [Build from a Git copy](#build-from-a-git-copy) · [Build from the source ZIP](#build-from-the-source-zip)
+2. **Open that folder in Codex.** Install the ChatGPT desktop app, sign in, and choose Codex. Open the folder containing this README as a local project. Reuse that project for future chats. Codex can read `AGENTS.md` and use the repository’s build and update skills. Try “Build the poster and show me where to open the PDF.” [Download the ChatGPT desktop app](https://chatgpt.com/download/)
 
 If the Codex CLI is on your PATH, `make codex` opens the current checkout on macOS by passing its canonical folder path to `codex app`. The target can be rerun and does not provision any named project. If the app asks you to add the folder, do that once, then select the existing project for that folder. From the CLI, running `codex` in the checkout already uses it as the working project. [Codex CLI command reference](https://learn.chatgpt.com/docs/developer-commands?surface=cli#codex-app)
 
@@ -121,8 +122,11 @@ GitHub requires a pull request for everyone, passing poster-file and Git-history
 | [LICENSE](LICENSE), [LICENSES/](LICENSES/) | MIT for code and CC BY 4.0 for original poster and content, with attribution and scope. |
 | [.gitignore](.gitignore), [scratch/](scratch/) | Exclusions and a local area for proofs and notes. Git tracks only the placeholder in `scratch/`. |
 
-## Start a new AI conversation
+## Review the poster in a standalone AI chat
 
-Give the assistant this README, `AGENTS.md`, the reconstruction guide, the PDF or SVG, and the TSVs in `data/reference/`. For changes, give it the checkout and ask it to reason like an experienced player who can explain a turn in both games. Ask it to cite evidence, distinguish lineage from similarity and proof any new lines against the printed legend. The exact build comes from the source and input tables in this repo.
+Use this option for a second opinion on the poster in a chat that cannot see your local project folder. An ordinary ChatGPT chat or another AI assistant can review a label, a suspected omission, or a relationship using the files you share. You can do this directly from GitHub without cloning the repository.
 
-Open a [poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose) if you spot a missing game, a questionable relationship or a label that needs work. See [CONTRIBUTING.md](CONTRIBUTING.md) for the feature branch and pull request workflow.
+1. Share the PDF and explain what you want reviewed. If the chat cannot open GitHub links, download and attach the file. [Current poster PDF](poster/board-games-through-time.pdf)
+2. For questions about why a game or connection appears, also share the reconstruction guide and the relevant game or relationship table. Ask the assistant to cite its evidence and distinguish documented design influence from a similarity in rules. [Reconstruction guide](docs/reconstruction.md) · [Game roster](data/reference/game-roster.tsv) · [Relationship register](data/reference/relationships.tsv)
+
+To apply feedback and regenerate the PDF, work from the cloned project. You can also report a missing game, questionable relationship, or label without editing any files. [Update or extend the poster](#update-or-extend-the-poster) · [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
