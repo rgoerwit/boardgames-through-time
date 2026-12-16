@@ -1,12 +1,20 @@
 # Contributing
 
-Game corrections, source improvements and readable routes are welcome. A useful proposal identifies the editions involved, names the specific game decision or subsystem at issue and provides a link to the strongest available evidence.
+You can suggest a correction, try an edit on your Mac, or offer a change to the shared poster. If you have spotted a missing game, a hard-to-follow arrow, or a label that seems wrong, start by telling us where it is and what you would change.
+
+## Suggest a correction
+
+Open a GitHub issue, which gives the project one page to discuss and track your suggestion. Name the game and edition, point to the part of the poster you mean, and explain the change in everyday terms. If two games seem connected, describe one thing players do in both and link to the rulebook, a designer interview, or other evidence you found. A question is welcome even if you’re still looking for a source. [Open a poster correction issue](https://github.com/rgoerwit/boardgames-through-time/issues/new/choose)
 
 ## Edit and view the poster locally
 
-A feature branch is a line of work in your checkout. You can build the PDF and save commits there for your own use. A push copies your commits to GitHub. A pull request (PR) asks a maintainer to incorporate those commits into the shared `main` branch.
+1. **Get a copy of the project.** Git calls this a clone. It puts the files and their change history in a folder on your computer. If you plan to submit a change and only have read access to the project, start with a fork as described in the next section. [Mac quick start](README.md#mac-quick-start)
+2. **Start a branch for your edit.** `main` is the name of the project’s shared version. A feature branch is a separate line of work you can use to try a change and save it without changing `main`. Keep using the same branch if it already contains this edit. Ask Codex to make a branch when you start a new edit, or follow the Terminal steps below.
+3. **Make the change and open the PDF.** Try asking Codex, “Check this proposed change against the rulebook, edit the poster, and show me the new PDF. Keep the work on this computer.” If you’re editing the files yourself, the game lists are in `data/` and the drawing code is in `src/`. Run `make` from the project folder and open `build/board-games-through-time.pdf`. Zoom in on the change and the nearby labels and lines. [How the project files fit together](README.md#repository-map)
 
-Keep using your feature branch if it is for this edit. Starting a new edit from a clean checkout of the project's repository? Create a feature branch from the current `main`:
+### Start a branch in Terminal
+
+From a clean clone of the original project, run these commands one at a time. They switch to `main`, bring in the latest changes, and start a new branch. Replace `short-description` with a few words about your edit, separated by hyphens. If you already have edits in progress, keep them on their branch before starting another.
 
 ```sh
 git switch main
@@ -14,41 +22,48 @@ git pull --ff-only
 git switch -c feature/short-description
 ```
 
-If you cloned a fork, start from the original repository's current `main` and publish through your fork. Check which repository each Git remote points to before pushing. Preserve work in progress when switching branches or updating from `main`. [GitHub guide to working with forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks)
+If you cloned your fork, use the original project’s current `main` as your starting point. You can ask Codex to check where Git downloads from and where it will send changes before it creates the branch. [GitHub guide to working with forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks)
 
-Edit the relevant source TSVs or generator, run `make`, and open the generated PDF from the checkout. On a Mac:
+### Build and save your work
+
+From the project folder on a Mac, run these commands one at a time. You can also double-click the PDF in the `build` folder in Finder.
 
 ```sh
+make
 open build/board-games-through-time.pdf
 ```
 
-You can also open the `build` folder in Finder and double-click the PDF. Use actual size when printing. If you want to save the refreshed poster and reference tables in Git, run `make release` and `make check`. Review and commit the affected source and generated files together. A build for personal use is complete once you verify the local PDF.
+Once the PDF looks right, you can stop here for a private copy. To save a version of the edit in Git, run `make release` to refresh the files in `poster/` and `data/reference/`, then run `make check` to verify them. Review the changed files and save the source edits and updated artwork and tables in a **commit**, a snapshot Git records with a short message.
 
 ## Share a change on GitHub
 
-When you're ready to share, push your feature branch to a repository you can write to. Contributors without write access to this repository push to their own GitHub fork. Open the PR using the feature branch as the source and this repository's `main` as the target. The PR page shows the changed files, checks, and review conversations. For a proposed link, describe its relationship type, the connection players will recognize, and where it belongs on the poster. [GitHub guide to pull requests](https://docs.github.com/en/pull-requests/reference/pull-requests)
+1. **Choose where to send your branch.** If you have permission to update this project on GitHub, use its repository. Otherwise, sign in to GitHub and choose **Fork** on the project page. A fork is a copy of the project under your own GitHub account, where you have permission to send changes. Clone your fork for this workflow, or ask Codex to connect your existing local clone to your fork. [GitHub guide to forking](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)
+2. **Send your branch.** Once you’ve saved the commit, push the branch. A **push** copies your saved changes from your computer to GitHub. If Git asks for your author name or email, set those first. You can use the no-reply email address from your GitHub settings if you want to keep your personal address private. [Set your commit email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address)
+3. **Open a pull request.** This asks the maintainers to review and add your change to the shared poster. On GitHub, choose your feature branch as the source and this project’s `main` as the destination. Explain what changed, why it belongs on the poster, and what you checked. If Codex is helping, ask it to show you the pull request link and explain anything GitHub is waiting for. [GitHub guide to pull requests](https://docs.github.com/en/pull-requests/reference/pull-requests)
 
-GitHub requires a PR even for maintainers. The branch must be up to date with `main`, the poster validation and secret scan must pass, and open review conversations must be resolved. A separate approving review is optional. A maintainer can squash or rebase the PR once it is ready to merge. GitHub automatically deletes merged head branches in this repository. Your local branch stays in your checkout.
+### What happens after you open a pull request
 
-| Where work can pause | Who can move it forward |
+Everyone, including maintainers, uses a pull request to change `main`. Before a maintainer can merge it, your branch must include the latest changes from `main`, the automated poster and secret checks must pass, and any open review conversations must be resolved. A separate approving review is optional. When a maintainer accepts the change using GitHub’s squash or rebase merge, GitHub removes the merged branch from this repository. Your branch on your Mac is still there.
+
+| What you see | What to do |
 | --- | --- |
-| The first build needs packages and the Codex sandbox blocks internet access. | The user can approve network access for the install or use the Terminal build or offline cache described in the README. |
-| Git asks for an author identity or GitHub asks for sign-in. | The user supplies their preferred Git identity or completes sign-in. An account with permission to write to the destination is needed to push. |
-| A first-time fork contributor's checks show **Awaiting approval**. | A maintainer with write access inspects the changes and selects **Approve workflows to run** on the PR. This starts CI. [GitHub guide to fork approvals](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks) |
-| A check fails, the branch falls behind, or a review conversation is open. | The contributor or Codex can diagnose failures and update the feature branch. The contributor and reviewer address and resolve review comments. The maintainer merges when the PR is ready. |
+| Codex asks to use the internet on the first build. | You can allow it to download the Python packages, run the build in Terminal, or use the offline instructions. [Build details](README.md#build-details) |
+| Git asks for an author name or email, or GitHub asks you to sign in. | Set the name and email you want recorded with the commit, or sign in to the account that owns the fork or has permission to push to the destination. |
+| A first contribution from a fork shows **Awaiting approval**. | A maintainer inspects the changes and approves running GitHub’s automated checks. [GitHub guide to fork approvals](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks) |
+| A check fails, your branch falls behind, or a review comment is open. | Open the pull request page to see what needs attention. You or Codex can fix the problem and push again. Reply to review comments and work with the reviewer to resolve them. |
 
 ## Editorial and print review
 
-- Use a named edition and preserve stable game IDs. Check a rulebook, designer statement or publisher source before upgrading a comparison to a directional link.
-- Route the strongest links first. Use matching letters where a long line crosses crowded lanes. Check arrowheads, legend samples, secondary lanes and close-up tabs after every layout change.
-- Open the 48 × 32 inch PDF. Inspect the changed region and its legend at actual size. Confirm that the first ranked inputs and displayed routes agree with the generated tables.
-- Keep private notes, source photos, local credentials, tokens and exploratory exports in local storage. Git ignores `scratch/` and `build/`. Review the staged files and run a secret scan before pushing.
+Before adding a game, explain either how it stood out in its period or what part of tabletop design it helps a reader understand. Name the edition and give a source. A major game might belong on the timeline. A game that explains one particular branch can often do that job in a close-up and leave more room for labels and arrows. For a standalone card game or video game, name the board game it is connected to and show what carried over. [Inclusion criteria](docs/architecture.md#decide-which-games-earn-a-place) · [Card and video game criteria](docs/architecture.md#include-standalone-card-games-and-video-games) · [Title-by-title review](data/adjacent-format-review.tsv)
 
-See the [reconstruction guide](docs/reconstruction.md) and [data dictionary](docs/data-dictionary.md) for the underlying decisions and table formats.
+For contributors working in the source files:
 
-For any game addition, explain which [inclusion criterion](docs/architecture.md#decide-which-games-earn-a-place) it meets. Give the period and evidence of prominence, or name the design gap the game fills. Show why the timeline or a close-up is the right place and what happens to nearby labels and routes.
+- Preserve stable game IDs. Use a rulebook, designer statement, or publisher source before changing a comparison into an arrow that claims influence or adaptation.
+- Route the strongest links first. Use matching letters where a long line crosses crowded lanes. Check arrowheads, legend samples, secondary lanes, and close-up tabs after a layout change.
+- Inspect the changed region and legend of the 48 × 32 inch PDF at actual size. Confirm that the displayed links and their priorities agree with the generated tables.
+- Keep private notes, source photos, credentials, tokens, and exploratory exports local. Git ignores `scratch/` and `build/`. Review the files queued for your commit and run a secret scan before pushing.
 
-For a standalone card game or video game proposal, include the edition, the board-game endpoint and a source that traces the design or adaptation. Record the decision in the title-by-title review. [Inclusion criteria](docs/architecture.md#include-standalone-card-games-and-video-games) · [Format review](data/adjacent-format-review.tsv)
+Read the project instructions before editing the source files. [AI and project instructions](AGENTS.md) · [Editorial and technical architecture](docs/architecture.md) · [Table formats](docs/data-dictionary.md)
 
 ## Print releases
 
