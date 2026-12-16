@@ -43,13 +43,16 @@ Once the PDF looks right, you can stop here for a private copy. To save a versio
 
 ### What happens after you open a pull request
 
-Everyone, including maintainers, uses a pull request to change `main`. Before a maintainer can merge it, your branch must include the latest changes from `main`, the automated poster and secret checks must pass, and any open review conversations must be resolved. A separate approving review is optional. When a maintainer accepts the change using GitHub’s squash or rebase merge, GitHub removes the merged branch from this repository. Your branch on your Mac is still there.
+GitHub requires one approving review before a pull request can be merged into `main`. A reviewer with write access must approve the latest changes. The person who opened the pull request and the person who last pushed changes to it cannot supply that approval. If you push new changes after approval, the reviewer will need to approve again.
+
+Your branch must also include the latest changes from `main`, the automated poster and secret checks must pass, and all open review conversations must be resolved. When a maintainer merges the pull request, GitHub removes the merged branch from this repository. Your branch on your Mac is still there.
 
 | What you see | What to do |
 | --- | --- |
 | Codex asks to use the internet on the first build. | You can allow it to download the Python packages, run the build in Terminal, or use the offline instructions. [Build details](README.md#build-details) |
 | Git asks for an author name or email, or GitHub asks you to sign in. | Set the name and email you want recorded with the commit, or sign in to the account that owns the fork or has permission to push to the destination. |
 | A first contribution from a fork shows **Awaiting approval**. | A maintainer inspects the changes and approves running GitHub’s automated checks. [GitHub guide to fork approvals](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks) |
+| The pull request shows that a review is required. | Ask a reviewer with write access who did not open the request or last push changes to review it. GitHub can require a new approval after another push. |
 | A check fails, your branch falls behind, or a review comment is open. | Open the pull request page to see what needs attention. You or Codex can fix the problem and push again. Reply to review comments and work with the reviewer to resolve them. |
 
 ## Editorial and print review
