@@ -10,7 +10,7 @@ ChatGPT-6.2 Sol Medium effort was used for most of the work. The project include
 
 ## Print an existing edition
 
-Download the print PDF and choose **Actual Size** or **100%** when ordering or printing at 48 × 32 inches. Look under the title for the edition tag and at the bottom for the link to its original PDF. Revision 9 includes a source ZIP that shows both the working-proof code and the base print tag after a chart edit. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
+Download the print PDF and choose **Actual Size** or **100%** when ordering or printing at 48 × 32 inches. Look under the title for the edition tag and at the bottom for the link to its original PDF. Print revision 9 has the tag `print-2026-12-16-r4` on the poster and the source ZIP. Its build shows both the working-proof code and the base print tag after a chart edit. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
@@ -33,7 +33,7 @@ make
 open build/board-games-through-time.pdf
 ```
 
-If Codex finishes the build but can’t open your PDF viewer, open the extracted project folder in Finder, open `build`, and double-click `board-games-through-time.pdf`. This opens the PDF you just made. The copy in `poster` is the original print edition.
+If Codex finishes the build but can’t open your PDF viewer, open the extracted project folder in Finder, open `build`, and double-click `board-games-through-time.pdf`. If that still doesn’t open the file, start Preview and choose **File → Open**, then select the PDF in `build`. The copy in `poster` is the original print edition.
 
 You can also try a private edit in the extracted folder. Ask Codex to change a label and rebuild the PDF in that folder. The rebuilt PDF shows a working-proof code and a “Based on” tag under the title. Copy that whole line if you report a problem.
 
