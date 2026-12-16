@@ -23,7 +23,7 @@ OUTPUT.mkdir(parents=True, exist_ok=True)
 STEM = 'board-games-through-time'
 REPOSITORY_URL = 'https://github.com/rgoerwit/boardgames-through-time'
 # Set this to the planned tag when preparing the final artwork in a print release PR.
-PRINT_RELEASE_TAG = 'print-2026-12-16'
+PRINT_RELEASE_TAG = None
 W, H = 3456, 2304
 PAPER, WHITE = '#FAF6ED', '#FFFCF6'
 INK, MUTED, LINE = '#192B2B', '#4B605D', '#D5D9CB'
@@ -233,7 +233,7 @@ SHORT_TITLES = {
     'landlord': 'The Landlord’s Game', 'trivial': 'Trivial Pursuit', 'clue': 'Clue / Cluedo',
     'catan': 'Catan', 'aos': 'Age of Steam', '1830': '1830: Railways &\nRobber Barons',
     'rrt': 'Railroad Tycoon\nThe Boardgame', 'brumb': 'Brass: Birmingham', 'brass': 'Brass',
-    'masterpiece': 'Masterpiece', 'sherlock': 'Sherlock Holmes\nConsulting Detective',
+    'sherlock': 'Sherlock Holmes\nConsulting Detective',
     'ttr': 'Ticket to Ride', 'terraform': 'Terraforming Mars',
     'arkham': 'Arkham Horror\nThe Card Game', 'clank': 'Clank!', 'duneimp': 'Dune: Imperium',
     'uprising': 'Dune: Imperium\nUprising', 'middleduel': 'Duel for Middle-earth',
@@ -249,7 +249,6 @@ SHORT_TITLES = {
     'sanctuary': 'Sanctuary',
     'caverna':'Caverna',
     'folkmonopoly':'Folk Monopoly', 'lr':'Lancashire Railways', 'knizialotr':'Lord of the Rings',
-    'pathfinder':'Pathfinder',
     'micro':'MicroMacro', 'oath':'Oath', 'people':'We the People', 'hannibal':'Hannibal: Rome vs. Carthage',
     '1830':'1830', 'ti4':'Twilight Imperium IV', 'marvelchamp':'Marvel Champions', 'ttrlegacy':'Ticket to Ride Legacy', 'fate':'Fate of the Fellowship', 'epicduels':'Star Wars: Epic Duels',
     'vast':'Vast: The Crystal Caverns', 'colossus':'Shadow of the Colossus',
@@ -265,7 +264,7 @@ STORY = {
     **dict.fromkeys('monopoly landlord folkmonopoly catan aos 1829 1830 lr rrt brass brumb powergrid ttr ttrlegacy gwt'.split(),2),
     **dict.fromkeys('magic dominion spiritwarriors2 kingdom duel middleduel clank duneimp uprising sushigo ascension arnak mooncolony'.split(),3),
     **dict.fromkeys('pandemic knizialotr panlegacy hanabi taketime fate gloom frost spirit colossus leviathan marvelchamp'.split(),4),
-    **dict.fromkeys('carcassonne azul cascadia qwixx carto cartoheroes railink railinkc'.split(),5),
+    **dict.fromkeys('carcassonne azul cascadia qwixx carto railink'.split(),5),
     **dict.fromkeys('puertorico racegalaxy rollgalaxy caylus agricola caverna terramystica scythe ark sanctuary terraform wingspan everdell emerland gaia innovationage whitecastle'.split(),6),
     **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched ti4'.split(),7),
     **dict.fromkeys('clue scrabble pictionary cranium codenames cn_duet mysterium turing'.split(),8),
@@ -275,7 +274,7 @@ NOTE = {
     'dorftable': 'From Dorfromantik (PC)', 'slay': 'From PC original',
     'battleship':'From paper grids', 'ti4':'From 1997 edition',
     'rebirth': '2026 Kennerspiel winner',
-    'mahjong': 'Draw, discard, make sets',
+    'mahjong': 'Draw, discard, make sets', 'telestrations': 'Draw, pass, guess',
     'sky': '2 players only', 'toy': '2 players only', 'patchwork': '2 players only',
     'ark': '1–4 players · BGA most hours [a]', 'brumb': 'Sequel to Brass', 'brass': 'Reissued as Brass: Lancashire',
     'wingspan': '1–5 players', 'carto': '1–100 players',
@@ -287,7 +286,7 @@ NOTE = {
     'middleduel':'Drafting + map control', 'gwt':'Deckbuilding + route timing',
     'duneimp':'Deckbuilding + worker placement', 'arnak':'Deckbuilding + worker placement',
     'leviathan':'From Shadow of the Colossus', 'unmatched':'Epic Duels · zones in P7',
-    'pathfinder':'From D&D 3.5', 'brpitt':'Expected 2027 fulfillment',
+    'brpitt':'Expected 2027 fulfillment',
     'colossus':'Video game · giant climbing',
     'knizialotr':'Shared goals, scarce resources',
     'lr':'Also published as Volldampf',
@@ -307,7 +306,7 @@ def year(id):
     if id in ('mafia','werewolf'):
         return {'mafia':1988,'werewolf':1997}[id]
     return int(re.search(r'\b(?:18|19|20)\d{2}\b', GAMES[id][2]).group())
-STORY.update(vantage=4, endeavor_deep=6, arkham=4, chainmail=4, dnd=4, pathfinder=4,
+STORY.update(vantage=4, endeavor_deep=6, arkham=4, chainmail=4, dnd=4,
              waterdeep=6, arrakis=7, brlanc=2, brpitt=2, war2004=7, rebellion=7,
              splendor=3, splduel=3)
 
@@ -337,9 +336,9 @@ ROW_PLANS = {
     ('Words & party', 2): [['sticheln'], ['cranium']],
     ('Words & party', 5): [['codenames', 'cn_duet'], ['mysterium', 'cryptid', 'wavelength']],
     ('Words & party', 6): [['hues'], ['micro'], ['turing']],
-    ('Abstract',6): [['cascadia'], ['railinkc'], ['cartoheroes']],
+    ('Abstract',6): [['cascadia']],
     ('Trade & networks', 0): [['landlord'], ['folkmonopoly', 'monopoly']],
-    ('Trade & networks',1): [['acquire','masterpiece'], ['1829'], ['1830']],
+    ('Trade & networks',1): [['acquire'], ['1829'], ['1830']],
     ('Trade & networks',2): [['lr'], ['catan']],
     ('Trade & networks',3): [['aos','rrt'], ['brass'], ['powergrid','ttr']],
     ('Trade & networks',5): [['brlanc'], ['brumb']],
@@ -361,7 +360,7 @@ ROW_PLANS = {
     ('Cards & combinations', 7): [['uprising', 'middleduel'], ['wyrmspan', 'castlecombo']],
     ('Cards & combinations', 8): [['finspan', 'wingspocket'], ['mooncolony']],
     ('Co-op & campaign',1): [['dnd'], ['chainmail'], ['sherlock']],
-    ('Co-op & campaign',3): [['pathfinder','pandemic'], ['knizialotr'], ['colossus']],
+    ('Co-op & campaign',3): [['pandemic'], ['knizialotr'], ['colossus']],
     ('Co-op & campaign', 5): [['panlegacy', 'arkham'], ['gloom'], ['spirit', 'marvelchamp']],
     ('Co-op & campaign', 6): [['dorftable', 'frost']],
     ('Co-op & campaign', 7): [['sky', 'bomb'], ['daybreak', 'slay'], ['leviathan']],
@@ -369,6 +368,7 @@ ROW_PLANS = {
 }
 
 ROW_SLOTS = {
+    ('Abstract',6):[0],
     ('Words & party', 2): [0, 2],
     ('Words & party', 5): [0, 2],
     ('Trade & networks', 0): [1, 2],
@@ -388,7 +388,7 @@ ROW_SLOTS = {
 X_BIAS = {'aos':.08, 'rrt':.92, 'ttr':.24,'brass':.94,'panlegacy':.13,'fate':.11,
           'taketime':.08,'cozy':.94,'vantage':.92,
           'wingspan':.74,'wingspocket':.68,'heat':.70,'flamme':.45,'kingdom':.06,
-          'duneimp':.10,'uprising':.08,'root':.81,'arcs':.68,'leviathan':.04,'folkmonopoly':.48,'people':.10,'hannibal':.10,'coin':.50,'oath':.17,'brlanc':.74,'chainmail':.21,'pathfinder':.04,'pandemic':.96,'arrakis':.72}
+          'duneimp':.10,'uprising':.08,'root':.81,'arcs':.68,'leviathan':.04,'folkmonopoly':.48,'people':.10,'hannibal':.10,'coin':.50,'oath':.17,'brlanc':.74,'chainmail':.21,'pandemic':.96,'arrakis':.72}
 
 
 def plan_cards():

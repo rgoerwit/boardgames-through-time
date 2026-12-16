@@ -17,8 +17,6 @@ mafia	werewolf	Arrow
 werewolf	blood	Arrow
 resistance	avalon	Arrow
 coin	root	Arrow
-railink	railinkc	Arrow
-carto	cartoheroes	Arrow
 duel	middleduel	Continuation L
 ark	sanctuary	Arrow
 wingspan	wyrmspan	Arrow
@@ -66,7 +64,6 @@ oath	arcs	Arrow
 dnd	gloom	Continuation X
 brass	brlanc	Arrow
 chainmail	dnd	Arrow
-dnd	pathfinder	Arrow
 dnd	waterdeep	Continuation Y
 war2004	arrakis	Continuation Z
 dixit	mysterium	Continuation H
