@@ -1,5 +1,9 @@
 # Changelog
 
+## [print-2026-12-16-r3](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r3)
+
+- Builds from edited artwork automatically show a working-proof code, even when the project came from a source ZIP.
+
 ## [print-2026-12-16-r2](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r2)
 
 - Added Memoir ’44 and Orléans to the timeline, with new close-ups on scenario tactics, bag-building, rail routes, and hidden loyalties.
