@@ -987,7 +987,7 @@
 <rect x="3081" y="947" width="3" height="26" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="3089" y="951" fill="#8D424E" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2025</text>
 <text x="3089" y="965" fill="#192B2B" font-family="Arial, sans-serif" font-size="17.7" font-weight="bold" text-anchor="start">Toy Battle</text>
-<a xlink:href="#p7"><text x="3089" y="977" fill="#80551F" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start">≈ Blitzkrieg! · P7</text></a>
+<a xlink:href="https://www.pscgames.co.uk/product/blitzkrieg-world-war-two-in-20-minutes/"><text x="3089" y="977" fill="#80551F" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start">≈ Blitzkrieg!</text></a>
 </g>
 <g id="game-landlord">
 <rect x="328" y="1036" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
@@ -2584,76 +2584,77 @@
 </g>
 <text x="699" y="2069.450866666667" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.46" font-weight="normal" text-anchor="start">From two opposing sides to four factions in COIN. Wehrle names the tension among factions as an input to Root.</text>
 <path d="M 71.00 2075.00 L 1135.00 2075.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="2087.8333333333335" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ASYMMETRY TO TRICKS</text>
-<rect x="212" y="2075.5" width="66.455078125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-root"><text x="217" y="2082.16" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Root</text></a>
-<rect x="212" y="2084.8333333333335" width="66.455078125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-sticheln"><text x="217" y="2091.4933333333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Sticheln</text></a>
-<rect x="303.455078125" y="2077.3333333333335" width="43.130859375" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-arcs"><text x="308.455078125" y="2089.0933333333337" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Arcs</text></a>
+<text x="71" y="2086.3333333333335" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">FACTION TRADE-OFFS</text>
+<rect x="212" y="2075.8333333333335" width="91.3583984375" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://boardgamegeek.com/blogpost/3419/interview-peter-olotka-on-cosmic-encounter-and-dne"><text x="217" y="2087.5933333333337" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Dune (1979)</text></a>
+<rect x="328.3583984375" y="2075.8333333333335" width="157.482421875" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.ospreypublishing.com/ca/osprey-blog/2022/crescent-moon-design-diary-1-the-idea/"><text x="333.3583984375" y="2087.5933333333337" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Crescent Moon (2022)</text></a>
+<g id="panel-edge/p7/dune/crescentmoon">
+<path d="M 304.36 2082.83 L 326.36 2082.83" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 320.86 2085.47 L 326.36 2082.83 L 320.86 2080.19" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.ospreypublishing.com/ca/osprey-blog/2022/crescent-moon-design-diary-1-the-idea/"><rect x="304.3583984375" y="2079.8333333333335" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<text x="699" y="2085.1175333333335" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.46" font-weight="normal" text-anchor="start">Mathers credits Dune and its reworking Rex for actions that help your faction and benefit rivals.</text>
+<path d="M 71.00 2090.67 L 1135.00 2090.67" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="2103.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ASYMMETRY TO TRICKS</text>
+<rect x="212" y="2091.1666666666665" width="66.455078125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-root"><text x="217" y="2097.8266666666664" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Root</text></a>
+<rect x="212" y="2100.5" width="66.455078125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-sticheln"><text x="217" y="2107.16" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Sticheln</text></a>
+<rect x="303.455078125" y="2093.0" width="43.130859375" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-arcs"><text x="308.455078125" y="2104.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Arcs</text></a>
 <g id="panel-edge/p7/root/arcs">
-<path d="M 279.46 2079.67 L 301.46 2080.83" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 295.82 2083.18 L 301.46 2080.83 L 296.10 2077.91" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing"><rect x="279.455078125" y="2076.6666666666665" width="22.0" height="7.16666666666697" fill="transparent"/></a>
+<path d="M 279.46 2095.33 L 301.46 2096.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 295.82 2098.85 L 301.46 2096.50 L 296.10 2093.57" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing"><rect x="279.455078125" y="2092.333333333333" width="22.0" height="7.16666666666697" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p7/sticheln/arcs">
-<path d="M 279.46 2089.00 L 301.46 2087.83" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 296.10 2090.76 L 301.46 2087.83 L 295.82 2085.49" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing"><rect x="279.455078125" y="2084.8333333333335" width="22.0" height="7.166666666666515" fill="transparent"/></a>
+<path d="M 279.46 2104.67 L 301.46 2103.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 296.10 2106.43 L 301.46 2103.50 L 295.82 2101.15" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://ledergames.com/blogs/news/arcs-designer-diary-3-the-trick-s-the-thing"><rect x="279.455078125" y="2100.5" width="22.0" height="7.166666666666515" fill="transparent"/></a>
 </g>
-<text x="699" y="2082.720533333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Root and Sticheln supplied the action test. Oath shaped Arcs’ campaign questions and approach</text>
-<text x="699" y="2091.3893333333335" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">to player-driven stories.</text>
-<path d="M 71.00 2093.67 L 1135.00 2093.67" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="2106.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CHARACTER DUELS</text>
-<rect x="212" y="2094.1666666666665" width="157.4892578125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-epicduels"><text x="217" y="2100.8266666666664" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Star Wars: Epic Duels</text></a>
-<rect x="212" y="2103.5" width="157.4892578125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="https://restorationgames.com/wp-content/uploads/2025/01/UM-SO-Set-Rules.pdf#page=6"><text x="217" y="2110.16" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Tannhäuser</text></a>
-<rect x="394.4892578125" y="2096.0" width="88.234375" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-unmatched"><text x="399.4892578125" y="2107.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Unmatched</text></a>
+<text x="699" y="2098.3871999999997" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Root and Sticheln supplied the action test. Oath shaped Arcs’ campaign questions and approach</text>
+<text x="699" y="2107.056" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">to player-driven stories.</text>
+<path d="M 71.00 2109.33 L 1135.00 2109.33" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="2122.1666666666665" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CHARACTER DUELS</text>
+<rect x="212" y="2109.833333333333" width="157.4892578125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-epicduels"><text x="217" y="2116.493333333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Star Wars: Epic Duels</text></a>
+<rect x="212" y="2119.1666666666665" width="157.4892578125" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://restorationgames.com/wp-content/uploads/2025/01/UM-SO-Set-Rules.pdf#page=6"><text x="217" y="2125.8266666666664" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Tannhäuser</text></a>
+<rect x="394.4892578125" y="2111.6666666666665" width="88.234375" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-unmatched"><text x="399.4892578125" y="2123.4266666666667" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Unmatched</text></a>
 <g id="panel-edge/p7/epicduels/unmatched">
-<path d="M 370.49 2098.33 L 392.49 2099.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 386.86 2101.85 L 392.49 2099.50 L 387.14 2096.57 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://restorationgames.com/wp-content/uploads/2019/07/UM-Battle_of_Legends_vol1_Rules-two-page.pdf#page=9"><rect x="370.4892578125" y="2095.333333333333" width="22.0" height="7.16666666666697" fill="transparent"/></a>
+<path d="M 370.49 2114.00 L 392.49 2115.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 386.86 2117.51 L 392.49 2115.17 L 387.14 2112.24 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://restorationgames.com/wp-content/uploads/2019/07/UM-Battle_of_Legends_vol1_Rules-two-page.pdf#page=9"><rect x="370.4892578125" y="2110.9999999999995" width="22.0" height="7.16666666666697" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p7/tannhauser/unmatched">
-<path d="M 370.49 2107.67 L 392.49 2106.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 387.14 2109.43 L 392.49 2106.50 L 386.86 2104.15" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://restorationgames.com/wp-content/uploads/2025/01/UM-SO-Set-Rules.pdf#page=6"><rect x="370.4892578125" y="2103.5" width="22.0" height="7.166666666666515" fill="transparent"/></a>
+<path d="M 370.49 2123.33 L 392.49 2122.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 387.14 2125.09 L 392.49 2122.17 L 386.86 2119.82" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://restorationgames.com/wp-content/uploads/2025/01/UM-SO-Set-Rules.pdf#page=6"><rect x="370.4892578125" y="2119.1666666666665" width="22.0" height="7.166666666666515" fill="transparent"/></a>
 </g>
-<text x="699" y="2101.3871999999997" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Epic Duels supplies the skirmish design. Tannhäuser’s Pathfinding System inspired the colored</text>
-<text x="699" y="2110.056" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">zones.</text>
-<path d="M 71.00 2112.33 L 1135.00 2112.33" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="2125.1666666666665" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ORDERS &amp; ALLIANCES</text>
-<rect x="212" y="2112.833333333333" width="55.5791015625" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><text x="217" y="2119.493333333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Chess</text></a>
-<rect x="212" y="2122.1666666666665" width="55.5791015625" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><text x="217" y="2128.8266666666664" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Hearts</text></a>
-<rect x="292.5791015625" y="2114.6666666666665" width="82.7998046875" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-diplomacy"><text x="297.5791015625" y="2126.4266666666667" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Diplomacy</text></a>
+<text x="699" y="2117.053866666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Epic Duels supplies the skirmish design. Tannhäuser’s Pathfinding System inspired the colored</text>
+<text x="699" y="2125.7226666666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">zones.</text>
+<path d="M 71.00 2128.00 L 1135.00 2128.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="2140.833333333333" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ORDERS &amp; ALLIANCES</text>
+<rect x="212" y="2128.4999999999995" width="55.5791015625" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><text x="217" y="2135.1599999999994" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Chess</text></a>
+<rect x="212" y="2137.833333333333" width="55.5791015625" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><text x="217" y="2144.493333333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.333333333333332" font-weight="bold" text-anchor="start">Hearts</text></a>
+<rect x="292.5791015625" y="2130.333333333333" width="82.7998046875" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-diplomacy"><text x="297.5791015625" y="2142.0933333333332" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Diplomacy</text></a>
 <g id="panel-edge/p7/chess/diplomacy">
-<path d="M 268.58 2117.00 L 290.58 2118.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 284.95 2120.51 L 290.58 2118.17 L 285.23 2115.24" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><rect x="268.5791015625" y="2113.9999999999995" width="22.0" height="7.16666666666697" fill="transparent"/></a>
+<path d="M 268.58 2132.67 L 290.58 2133.83" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 284.95 2136.18 L 290.58 2133.83 L 285.23 2130.91" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><rect x="268.5791015625" y="2129.666666666666" width="22.0" height="7.16666666666697" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p7/hearts/diplomacy">
-<path d="M 268.58 2126.33 L 290.58 2125.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 285.23 2128.09 L 290.58 2125.17 L 284.95 2122.82" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><rect x="268.5791015625" y="2122.1666666666665" width="22.0" height="7.166666666666515" fill="transparent"/></a>
+<path d="M 268.58 2142.00 L 290.58 2140.83" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 285.23 2143.76 L 290.58 2140.83 L 284.95 2138.49" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://diplom.org/~diparch/resources/calhamer/invention.htm"><rect x="268.5791015625" y="2137.833333333333" width="22.0" height="7.166666666666515" fill="transparent"/></a>
 </g>
-<text x="699" y="2120.053866666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Calhamer cites economical moves and checking the leader. Risk began as La Conquête du</text>
-<text x="699" y="2128.7226666666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Monde.</text>
-<path d="M 71.00 2131.00 L 1135.00 2131.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="2142.333333333333" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">FAST TILE DUELS</text>
-<rect x="212" y="2131.833333333333" width="79.67578125" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="https://www.pscgames.co.uk/product/blitzkrieg-world-war-two-in-20-minutes/"><text x="217" y="2143.5933333333332" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Blitzkrieg!</text></a>
-<rect x="316.67578125" y="2131.833333333333" width="79.67578125" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-toy"><text x="321.67578125" y="2143.5933333333332" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Toy Battle</text></a>
-<g id="panel-edge/p7/blitz/toy">
-<path d="M 292.68 2138.83 L 314.68 2138.83" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<a xlink:href="https://www.rprod.com/index.php/en/games/toy-battle"><rect x="292.67578125" y="2135.833333333333" width="22.0" height="6.0" fill="transparent"/></a>
-</g>
-<text x="699" y="2141.117533333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.46" font-weight="normal" text-anchor="start">Paolo Mori shares design credit. Both deploy tiles for effects. Toy Battle adds a chain of supplied bases.</text>
+<text x="699" y="2135.7205333333327" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Calhamer cites economical moves and checking the leader. Risk began as La Conquête du</text>
+<text x="699" y="2144.389333333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Monde.</text>
 <path d="M 71.00 2146.67 L 1135.00 2146.67" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="2159.4999999999995" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">ASYMMETRIC DUELS</text>
 <rect x="212" y="2147.166666666666" width="148.9169921875" height="8.333333333333332" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
@@ -2854,11 +2855,11 @@
 <a xlink:href="https://bgmanual.com/lists/most-played-boardgames"><text x="1640" y="2250" fill="#245A55" font-family="Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="start">[b] BGG logged plays · 30 days to Nov 27, 2026</text></a>
 <a xlink:href="https://github.com/rgoerwit/boardgames-through-time/blob/main/docs/reconstruction.md"><text x="3399" y="2250" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="end">Source register and poster notes</text></a>
 <g id="version-label">
-<text x="99" y="205" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Print edition print-2026-12-16-r4</text>
+<text x="99" y="205" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 855df9e95509 · Based on print-2026-12-16-r4</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2278" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Print edition print-2026-12-16-r4</text>
-<a xlink:href="https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf"><text x="317.9453125" y="2278" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Original PDF · https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf</text></a>
+<text x="55" y="2278" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 855df9e95509 · Based on print-2026-12-16-r4</text>
+<a xlink:href="https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf"><text x="528.6953125" y="2278" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf</text></a>
 </g>
 </g>
 </svg>

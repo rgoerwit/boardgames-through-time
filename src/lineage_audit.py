@@ -33,7 +33,8 @@ OTHER_FAMILIES = {
     'Deduction & logic': 'ships clue battleship scotland sherlock',
     'Party clues & social play': 'scrabble twister trivial pictionary cranium dixit ungame telestrations weareword timeline apples',
     'Asymmetric conflict & map control': ('tactics conquete stratego risk diplomacy cosmic dune elgrande war1977 '
-                                         'people hannibal twilight epicduels labyrinth andean tannhauser ti1 blitz war2004 chainmail'),
+                                         'people hannibal twilight epicduels labyrinth andean tannhauser ti1 blitz war2004 '
+                                         'chainmail crescentmoon wizwar'),
     'Scenario tactics & sector orders': 'battlecry memoir44',
     'Tabletop role-playing (adjacent format)': 'dnd daggerheart dnd5e pathfinder',
     'Video game (adjacent format)': 'pcrail dorfpc slaypc colossus',
@@ -42,7 +43,7 @@ OTHER_FAMILIES = {
     'Deckbuilding & bag building': 'dominion spiritwarriors2',
     'Worker placement & hybrid strategy': 'caylus agricola orleans orleansstories',
     'Tableau & economic engines': 'racegalaxy civnewdawn endeavor endeavor_sail puertorico sanjuan antike redcathedral',
-    'Hidden roles & bluffing': 'mafia werewolf resistance battlestar unfathomable',
+    'Hidden roles & bluffing': 'mafia werewolf resistance battlestar unfathomable hoax',
     'Actual play (adjacent format)': 'critshow',
 }
 # One best-fit home plus a stated, play-based justification for supported
