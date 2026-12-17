@@ -1,7 +1,7 @@
 role	game_ids
 Archive	chutes,candy,connect4,chinese,wiggily,sorry,checkered,snakes,stern,ships,twister,magicath,magicathorig,mensch
-Inset	1829,pcrail,stratego
-Reserve	tokyo
+Inset	1829,pcrail,stratego,dune
+Reserve	tokyo,blitz
 Map	duneimp,cascadia,wyrmspan,bomb,finspan,frost,mafia,werewolf,resistance,avalon,sanctuary,rebirth,ttrlegacy,castlecombo,dixit,coin
 Map	terramystica,scythe
 Map	cantstop,yahtzee
