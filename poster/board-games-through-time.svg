@@ -821,6 +821,15 @@
 <path d="M 425.00 974.00 L 434.00 974.00" fill="none" stroke="#245475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <a xlink:href="#game-risklegacy"><text x="436" y="977" fill="#245475" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="start">C to Risk Legacy</text></a>
 </g>
+<g id="game-treshamciv">
+<rect x="656" y="852" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
+<rect x="657" y="859" width="3" height="26" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="665" y="863" fill="#8D424E" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">1980</text>
+<rect x="807" y="854" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
+<a xlink:href="#p7"><text x="821.5" y="864" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P7</text></a>
+<text x="665" y="878" fill="#192B2B" font-family="Arial, sans-serif" font-size="16.8" font-weight="bold" text-anchor="start">Civilization</text>
+<text x="665" y="889" fill="#4B605D" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start">Trade sets fund advances</text>
+</g>
 <g id="game-cosmic">
 <rect x="648" y="900" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
 <rect x="649" y="907" width="3" height="26" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
@@ -943,10 +952,8 @@
 <rect x="2040" y="940" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
 <rect x="2041" y="947" width="3" height="26" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="2049" y="951" fill="#8D424E" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2017</text>
-<rect x="2223" y="942" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
-<a xlink:href="#p7"><text x="2237.5" y="952" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P7</text></a>
 <text x="2049" y="966" fill="#192B2B" font-family="Arial, sans-serif" font-size="16.8" font-weight="bold" text-anchor="start">Twilight Imperium IV</text>
-<text x="2049" y="977" fill="#4B605D" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start">From 1997 edition</text>
+<text x="2049" y="977" fill="#4B605D" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start">Series began in 1997</text>
 </g>
 <g id="game-oath">
 <rect x="2320" y="900" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
@@ -1124,15 +1131,6 @@
 <a xlink:href="#p2"><text x="2853.5" y="1088" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P2</text></a>
 <text x="2697" y="1099" fill="#192B2B" font-family="Arial, sans-serif" font-size="17.7" font-weight="bold" text-anchor="start">Ticket to Ride</text>
 <text x="2697" y="1112" fill="#192B2B" font-family="Arial, sans-serif" font-size="17.7" font-weight="bold" text-anchor="start">Legacy</text>
-</g>
-<g id="game-brpitt">
-<rect x="3200" y="1076" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
-<rect x="3201" y="1083" width="3" height="26" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
-<text x="3209" y="1087" fill="#325D83" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="start">2026 campaign</text>
-<rect x="3351" y="1078" width="29" height="14" rx="3" fill="#245475" stroke="none" stroke-width="0"/>
-<a xlink:href="#p2"><text x="3365.5" y="1088" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" text-anchor="middle">P2</text></a>
-<text x="3209" y="1102" fill="#192B2B" font-family="Arial, sans-serif" font-size="16.8" font-weight="bold" text-anchor="start">Brass: Pittsburgh</text>
-<text x="3209" y="1113" fill="#4B605D" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start">Expected 2027 fulfillment</text>
 </g>
 <g id="game-puertorico">
 <rect x="1176" y="1124" width="184" height="40" rx="6" fill="#FFFCF6" stroke="#D3D8CA" stroke-width="0.85"/>
@@ -1913,7 +1911,7 @@
 <rect x="1452.275390625" y="1679.5" width="141.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
 <a xlink:href="#game-brumb"><text x="1457.275390625" y="1691.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Birmingham</text></a>
 <rect x="1618.419921875" y="1679.5" width="129.4619140625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-brpitt"><text x="1623.419921875" y="1691.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Pittsburgh</text></a>
+<a xlink:href="https://roxley.com/products/brass-pittsburgh"><text x="1623.419921875" y="1691.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Brass: Pittsburgh</text></a>
 <g id="panel-edge/p2/brass/brumb">
 <path d="M 1428.28 1686.50 L 1450.28 1686.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1444.78 1689.14 L 1450.28 1686.50 L 1444.78 1683.86 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1962,17 +1960,16 @@
 </g>
 <text x="1819" y="1739.9786" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.18" font-weight="normal" text-anchor="start">Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original Funkenschlag.</text>
 <path d="M 1191.00 1746.00 L 2255.00 1746.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1758.0" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">BORROWED ROUTES</text>
-<rect x="1332" y="1747.5" width="103.79296875" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-ttr"><text x="1337" y="1759.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ticket to Ride</text></a>
-<rect x="1460.79296875" y="1747.5" width="160.572265625" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
-<a xlink:href="https://www.daysofwonder.com/game/ticket-to-ride-europe/"><text x="1465.79296875" y="1759.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ticket to Ride: Europe</text></a>
-<g id="panel-edge/p2/ttr/ttreurope">
-<path d="M 1436.79 1754.50 L 1458.79 1754.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1453.29 1757.14 L 1458.79 1754.50 L 1453.29 1751.86 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.daysofwonder.com/game/ticket-to-ride-europe/"><rect x="1436.79296875" y="1751.5" width="22.0" height="6.0" fill="transparent"/></a>
+<text x="1191" y="1758.0" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">18XX CONTINUES</text>
+<rect x="1332" y="1747.5" width="43.14453125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-1830"><text x="1337" y="1759.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">1830</text></a>
+<rect x="1400.14453125" y="1747.5" width="101.4892578125" height="14" rx="3" fill="#E8EFF4" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.tckroleplaying.com/bg/1889/1889-Rules.pdf#page=2"><text x="1405.14453125" y="1759.26" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Shikoku 1889</text></a>
+<g id="panel-edge/p2/1830/shikoku1889">
+<path d="M 1376.14 1754.50 L 1398.14 1754.50" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<a xlink:href="https://www.tckroleplaying.com/bg/1889/1889-Rules.pdf#page=2"><rect x="1376.14453125" y="1751.5" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1756.9786" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.18" font-weight="normal" text-anchor="start">Europe adds tunnels with uncertain costs and stations that borrow a rival’s route for a ticket.</text>
+<text x="1819" y="1756.9786" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.18" font-weight="normal" text-anchor="start">The 2023 reissue keeps 1830-style stock trading and company control on a smaller map.</text>
 </g>
 <g id="p3">
 <rect x="2294" y="1563" width="1106" height="204" rx="9" fill="#FFFCF6" stroke="#D5D9CB" stroke-width="1.1"/>
@@ -2141,145 +2138,171 @@
 <text x="116" y="1804" fill="#192B2B" font-family="Georgia, sans-serif" font-size="24" font-weight="normal" text-anchor="start">Co-op &amp; campaigns</text>
 <text x="1137" y="1802" fill="#4B605D" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end">Fight a shared crisis, solve a mission or carry changes forward</text>
 <path d="M 71.00 1816.00 L 1135.00 1816.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1830.642857142857" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CRISIS ON A MAP</text>
-<rect x="212" y="1820.142857142857" width="95.30221039221243" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-knizialotr"><text x="217" y="1831.4820303263173" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">LOTR (Knizia)</text></a>
-<rect x="332.30221039221243" y="1820.142857142857" width="71.22962019272603" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-pandemic"><text x="337.30221039221243" y="1831.4820303263173" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">Pandemic</text></a>
-<rect x="428.53183058493846" y="1820.142857142857" width="87.51896805228012" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><text x="433.53183058493846" y="1831.4820303263173" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">Fall of Rome</text></a>
-<rect x="541.0507986372186" y="1820.142857142857" width="144.94920136278145" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-fate"><text x="546.0507986372186" y="1831.4820303263173" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">Fate of the Fellowship</text></a>
+<text x="71" y="1829.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CRISIS ON A MAP</text>
+<rect x="212" y="1818.75" width="95.30221039221243" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-knizialotr"><text x="217" y="1830.0891731834602" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">LOTR (Knizia)</text></a>
+<rect x="332.30221039221243" y="1818.75" width="71.22962019272603" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-pandemic"><text x="337.30221039221243" y="1830.0891731834602" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">Pandemic</text></a>
+<rect x="428.53183058493846" y="1818.75" width="87.51896805228012" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><text x="433.53183058493846" y="1830.0891731834602" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">Fall of Rome</text></a>
+<rect x="541.0507986372186" y="1818.75" width="144.94920136278145" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-fate"><text x="546.0507986372186" y="1830.0891731834602" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.762274069000293" font-weight="bold" text-anchor="start">Fate of the Fellowship</text></a>
 <g id="panel-edge/p4/knizialotr/pandemic">
-<path d="M 308.30 1827.14 L 330.30 1827.14" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 324.80 1829.78 L 330.30 1827.14 L 324.80 1824.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><rect x="308.30221039221243" y="1824.142857142857" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 308.30 1825.75 L 330.30 1825.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 324.80 1828.39 L 330.30 1825.75 L 324.80 1823.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><rect x="308.30221039221243" y="1822.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/pandemic/fallrome">
-<path d="M 404.53 1827.14 L 426.53 1827.14" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 421.03 1829.78 L 426.53 1827.14 L 421.03 1824.50 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><rect x="404.53183058493846" y="1824.142857142857" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 404.53 1825.75 L 426.53 1825.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 421.03 1828.39 L 426.53 1825.75 L 421.03 1823.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><rect x="404.53183058493846" y="1822.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/fallrome/fate">
-<path d="M 517.05 1827.14 L 539.05 1827.14" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 533.55 1829.78 L 539.05 1827.14 L 533.55 1824.50" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><rect x="517.0507986372186" y="1824.142857142857" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 517.05 1825.75 L 539.05 1825.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 533.55 1828.39 L 539.05 1825.75 L 533.55 1823.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal"><rect x="517.0507986372186" y="1822.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1825.2173714285716" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Fall of Rome’s marching threats and dice battles helped bring the Pandemic</text>
-<text x="699" y="1835.566857142857" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">system back to Tolkien.</text>
-<path d="M 71.00 1838.29 L 1135.00 1838.29" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1852.9285714285713" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CARDS AS RESOURCES</text>
-<rect x="212" y="1842.4285714285713" width="145.0205078125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-arkham"><text x="217" y="1854.1885714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Arkham Horror LCG</text></a>
-<rect x="382.0205078125" y="1842.4285714285713" width="136.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-marvelchamp"><text x="387.0205078125" y="1854.1885714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Marvel Champions</text></a>
-<rect x="543.49609375" y="1842.4285714285713" width="118.572265625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-leviathan"><text x="548.49609375" y="1854.1885714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Leviathan Wilds</text></a>
+<text x="699" y="1824.0652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Fall of Rome’s marching threats and dice battles helped bring the Pandemic system back to</text>
+<text x="699" y="1833.121" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Tolkien.</text>
+<path d="M 71.00 1835.50 L 1135.00 1835.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1848.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CO-OP HORROR</text>
+<rect x="212" y="1838.25" width="111.47027027027028" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.chaosium.com/blogout-of-the-suitcase-15-the-curse-of-the-cthulhu-completists/"><text x="217" y="1848.890079658606" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.706116642958749" font-weight="bold" text-anchor="start">Call of Cthulhu RPG</text></a>
+<rect x="348.47027027027025" y="1838.25" width="119.24893314366999" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.fantasyflightgames.com/en/news/2010/9/29/the-keeper-speaks/"><text x="353.47027027027025" y="1848.890079658606" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.706116642958749" font-weight="bold" text-anchor="start">Arkham Horror (1987)</text></a>
+<rect x="492.71920341394025" y="1838.25" width="82.9641891891892" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.fantasyflightgames.com/en/news/2010/9/29/the-keeper-speaks/"><text x="497.71920341394025" y="1848.890079658606" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.706116642958749" font-weight="bold" text-anchor="start">Arkham (2005)</text></a>
+<rect x="600.6833926031295" y="1838.25" width="85.31660739687055" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.fantasyflightgames.com/en/news/2023/11/27/eldritch-horror-10-year-retrospective/"><text x="605.6833926031295" y="1848.890079658606" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.706116642958749" font-weight="bold" text-anchor="start">Eldritch Horror</text></a>
+<g id="panel-edge/p4/callcthulhu/arkham1987">
+<path d="M 324.47 1845.25 L 346.47 1845.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 340.97 1847.89 L 346.47 1845.25 L 340.97 1842.61" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.fantasyflightgames.com/en/news/2010/9/29/the-keeper-speaks/"><rect x="324.47027027027025" y="1842.25" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<g id="panel-edge/p4/arkham1987/arkham2005">
+<path d="M 468.72 1845.25 L 490.72 1845.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 485.22 1847.89 L 490.72 1845.25 L 485.22 1842.61 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.fantasyflightgames.com/en/news/2010/9/29/the-keeper-speaks/"><rect x="468.71920341394025" y="1842.25" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<g id="panel-edge/p4/arkham2005/eldritch">
+<path d="M 576.68 1845.25 L 598.68 1845.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 593.18 1847.89 L 598.68 1845.25 L 593.18 1842.61" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.fantasyflightgames.com/en/news/2023/11/27/eldritch-horror-10-year-retrospective/"><rect x="576.6833926031295" y="1842.25" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<text x="699" y="1848.0931" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Launius brought RPG investigation to co-op play. Eldritch takes the threat worldwide.</text>
+<path d="M 71.00 1855.00 L 1135.00 1855.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1868.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">CARDS AS RESOURCES</text>
+<rect x="212" y="1857.75" width="145.0205078125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-arkham"><text x="217" y="1869.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Arkham Horror LCG</text></a>
+<rect x="382.0205078125" y="1857.75" width="136.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-marvelchamp"><text x="387.0205078125" y="1869.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Marvel Champions</text></a>
+<rect x="543.49609375" y="1857.75" width="118.572265625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-leviathan"><text x="548.49609375" y="1869.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Leviathan Wilds</text></a>
 <g id="panel-edge/p4/arkham/marvelchamp">
-<path d="M 358.02 1849.43 L 380.02 1849.43" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 374.52 1852.07 L 380.02 1849.43 L 374.52 1846.79" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.tabletopgaming.co.uk/features/marvel-champions-marvels-comic-book-superheroes-are-assembling-in-fantasy-flights-latest-living-card-game-but-its-not-just-about-wearing-the-suit/"><rect x="358.0205078125" y="1846.4285714285713" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 358.02 1864.75 L 380.02 1864.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 374.52 1867.39 L 380.02 1864.75 L 374.52 1862.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.tabletopgaming.co.uk/features/marvel-champions-marvels-comic-book-superheroes-are-assembling-in-fantasy-flights-latest-living-card-game-but-its-not-just-about-wearing-the-suit/"><rect x="358.0205078125" y="1861.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/marvelchamp/leviathan">
-<path d="M 519.50 1849.43 L 541.50 1849.43" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 536.00 1852.07 L 541.50 1849.43 L 536.00 1846.79" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.reddit.com/r/boardgames/comments/vy51hp/we_are_moon_crab_games_exffgzman_designersartists/"><rect x="519.49609375" y="1846.4285714285713" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 519.50 1864.75 L 541.50 1864.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 536.00 1867.39 L 541.50 1864.75 L 536.00 1862.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.reddit.com/r/boardgames/comments/vy51hp/we_are_moon_crab_games_exffgzman_designersartists/"><rect x="519.49609375" y="1861.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1847.5030857142858" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Marvel drew on Arkham’s scenario design. Leviathan Wilds took Marvel’s option</text>
-<text x="699" y="1857.8525714285713" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">to spend cards as resources.</text>
-<path d="M 71.00 1860.57 L 1135.00 1860.57" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1875.2142857142856" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">PERSISTENT WORLD</text>
-<rect x="212" y="1861.0714285714284" width="93.7099609375" height="10.142857142857142" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-pandemic"><text x="217" y="1869.2514285714285" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.142857142857142" font-weight="bold" text-anchor="start">Pandemic</text></a>
-<rect x="212" y="1872.2142857142856" width="93.7099609375" height="10.142857142857142" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-risklegacy"><text x="217" y="1880.3942857142856" fill="#192B2B" font-family="Arial, sans-serif" font-size="9.142857142857142" font-weight="bold" text-anchor="start">Risk Legacy</text></a>
-<rect x="330.7099609375" y="1864.7142857142856" width="151.2890625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-panlegacy"><text x="335.7099609375" y="1876.4742857142855" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Pandemic Legacy S1</text></a>
-<rect x="506.9990234375" y="1864.7142857142856" width="73.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="https://www.leacock.com/pandemic-legacy-season-0"><text x="511.9990234375" y="1876.4742857142855" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Season 0</text></a>
+<text x="699" y="1863.0652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Marvel drew on Arkham’s scenario design. Leviathan Wilds took Marvel’s option to spend</text>
+<text x="699" y="1872.121" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">cards as resources.</text>
+<path d="M 71.00 1874.50 L 1135.00 1874.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1887.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">PERSISTENT WORLD</text>
+<rect x="212" y="1875.0" width="93.7099609375" height="8.75" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-pandemic"><text x="217" y="1882.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.75" font-weight="bold" text-anchor="start">Pandemic</text></a>
+<rect x="212" y="1884.75" width="93.7099609375" height="8.75" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-risklegacy"><text x="217" y="1891.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="7.75" font-weight="bold" text-anchor="start">Risk Legacy</text></a>
+<rect x="330.7099609375" y="1877.25" width="151.2890625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-panlegacy"><text x="335.7099609375" y="1889.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Pandemic Legacy S1</text></a>
+<rect x="506.9990234375" y="1877.25" width="73.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.leacock.com/pandemic-legacy-season-0"><text x="511.9990234375" y="1889.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Season 0</text></a>
 <g id="panel-edge/p4/pandemic/panlegacy">
-<path d="M 306.71 1866.14 L 328.71 1868.21" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 322.99 1870.33 L 328.71 1868.21 L 323.48 1865.07 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.zmangames.com/game/pandemic-legacy-season-1/"><rect x="306.7099609375" y="1863.142857142857" width="22.0" height="8.071428571428442" fill="transparent"/></a>
+<path d="M 306.71 1879.38 L 328.71 1880.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 323.06 1883.04 L 328.71 1880.75 L 323.39 1877.77 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.zmangames.com/game/pandemic-legacy-season-1/"><rect x="306.7099609375" y="1876.375" width="22.0" height="7.375" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/risklegacy/panlegacy">
-<path d="M 306.71 1877.29 L 328.71 1875.21" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 323.48 1878.36 L 328.71 1875.21 L 322.99 1873.10" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.pcgamer.com/the-making-of-pandemic-legacy/"><rect x="306.7099609375" y="1872.2142857142856" width="22.0" height="8.071428571428669" fill="transparent"/></a>
+<path d="M 306.71 1889.12 L 328.71 1887.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 323.39 1890.73 L 328.71 1887.75 L 323.06 1885.46" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.pcgamer.com/the-making-of-pandemic-legacy/"><rect x="306.7099609375" y="1884.75" width="22.0" height="7.375" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/panlegacy/panlegacy0">
-<path d="M 483.00 1871.71 L 505.00 1871.71" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 499.50 1874.35 L 505.00 1871.71 L 499.50 1869.07 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.leacock.com/pandemic-legacy-season-0"><rect x="482.9990234375" y="1868.7142857142856" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 483.00 1884.25 L 505.00 1884.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 499.50 1886.89 L 505.00 1884.25 L 499.50 1881.61 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.leacock.com/pandemic-legacy-season-0"><rect x="482.9990234375" y="1881.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1869.7888" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Pandemic supplies outbreak play. Risk Legacy adds lasting changes. Season 0</text>
-<text x="699" y="1880.1382857142855" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">moves to Cold War espionage.</text>
-<path d="M 71.00 1882.86 L 1135.00 1882.86" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1897.4999999999998" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TEAM COMMUNICATION</text>
-<rect x="212" y="1886.9999999999998" width="58.67578125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-hanabi"><text x="217" y="1898.7599999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Hanabi</text></a>
-<rect x="295.67578125" y="1886.9999999999998" width="80.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-taketime"><text x="300.67578125" y="1898.7599999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Take Time</text></a>
+<text x="699" y="1882.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Pandemic supplies outbreak play. Risk Legacy adds lasting changes. Season 0 moves to</text>
+<text x="699" y="1891.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Cold War espionage.</text>
+<path d="M 71.00 1894.00 L 1135.00 1894.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1907.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TEAM COMMUNICATION</text>
+<rect x="212" y="1896.75" width="58.67578125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-hanabi"><text x="217" y="1908.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Hanabi</text></a>
+<rect x="295.67578125" y="1896.75" width="80.4755859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-taketime"><text x="300.67578125" y="1908.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Take Time</text></a>
 <g id="panel-edge/p4/hanabi/taketime">
-<path d="M 271.68 1894.00 L 293.68 1894.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 288.18 1896.64 L 293.68 1894.00 L 288.18 1891.36" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/"><rect x="271.67578125" y="1890.9999999999998" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 271.68 1903.75 L 293.68 1903.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 288.18 1906.39 L 293.68 1903.75 L 288.18 1901.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://ludovox.fr/take-time-la-genese-du-proto-a-ledition/"><rect x="271.67578125" y="1900.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1892.0745142857143" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Hanabi’s player-devised conventions inspired Take Time’s planning phase.</text>
-<text x="699" y="1902.4239999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Players then place cards in silence.</text>
-<path d="M 71.00 1905.14 L 1135.00 1905.14" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1919.785714285714" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">OPEN EXPLORATION</text>
-<rect x="212" y="1909.285714285714" width="130.986328125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="https://the7thcontinent.seriouspoulp.com/en/"><text x="217" y="1921.045714285714" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">The 7th Continent</text></a>
-<rect x="367.986328125" y="1909.285714285714" width="66.4619140625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-vantage"><text x="372.986328125" y="1921.045714285714" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Vantage</text></a>
+<text x="699" y="1902.0652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Hanabi’s player-devised conventions inspired Take Time’s planning phase. Players then</text>
+<text x="699" y="1911.121" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">place cards in silence.</text>
+<path d="M 71.00 1913.50 L 1135.00 1913.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1926.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">OPEN EXPLORATION</text>
+<rect x="212" y="1916.25" width="130.986328125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://the7thcontinent.seriouspoulp.com/en/"><text x="217" y="1928.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">The 7th Continent</text></a>
+<rect x="367.986328125" y="1916.25" width="66.4619140625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-vantage"><text x="372.986328125" y="1928.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Vantage</text></a>
 <g id="panel-edge/p4/seventh/vantage">
-<path d="M 343.99 1916.29 L 365.99 1916.29" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 360.49 1918.93 L 365.99 1916.29 L 360.49 1913.65" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.xolopo.de/vantage/Vantage_Regel_DE_web.pdf#page=15"><rect x="343.986328125" y="1913.285714285714" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 343.99 1923.25 L 365.99 1923.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 360.49 1925.89 L 365.99 1923.25 L 360.49 1920.61" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.xolopo.de/vantage/Vantage_Regel_DE_web.pdf#page=15"><rect x="343.986328125" y="1920.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1914.3602285714285" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Stegmaier credits The 7th Continent. Vantage gives each player a first-person</text>
-<text x="699" y="1924.709714285714" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">view and a one-session adventure.</text>
-<path d="M 71.00 1927.43 L 1135.00 1927.43" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1942.0714285714282" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">WARGAMES TO RPGS</text>
-<rect x="212" y="1931.5714285714282" width="78.9033203125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-chainmail"><text x="217" y="1943.3314285714282" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Chainmail</text></a>
-<rect x="315.9033203125" y="1931.5714285714282" width="42.3310546875" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-dnd"><text x="320.9033203125" y="1943.3314285714282" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">D&amp;D</text></a>
-<rect x="383.234375" y="1931.5714285714282" width="125.5859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="https://paizo.com/blog/paizo-publishing-reg-announces-the-em-pathfinder-rpg-em-trade"><text x="388.234375" y="1943.3314285714282" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Pathfinder (2009)</text></a>
+<text x="699" y="1921.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Stegmaier credits The 7th Continent. Vantage gives each player a first-person view and a</text>
+<text x="699" y="1930.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">one-session adventure.</text>
+<path d="M 71.00 1933.00 L 1135.00 1933.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1946.25" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">WARGAMES TO RPGS</text>
+<rect x="212" y="1935.75" width="78.9033203125" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-chainmail"><text x="217" y="1947.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Chainmail</text></a>
+<rect x="315.9033203125" y="1935.75" width="42.3310546875" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-dnd"><text x="320.9033203125" y="1947.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">D&amp;D</text></a>
+<rect x="383.234375" y="1935.75" width="125.5859375" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://paizo.com/blog/paizo-publishing-reg-announces-the-em-pathfinder-rpg-em-trade"><text x="388.234375" y="1947.51" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Pathfinder (2009)</text></a>
 <g id="panel-edge/p4/chainmail/dnd">
-<path d="M 291.90 1938.57 L 313.90 1938.57" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 308.40 1941.21 L 313.90 1938.57 L 308.40 1935.93" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.dndbeyond.com/posts/281-happy-founders-day-gary-gygax-dave-arneson-and-the?page=2"><rect x="291.9033203125" y="1935.5714285714282" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 291.90 1942.75 L 313.90 1942.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 308.40 1945.39 L 313.90 1942.75 L 308.40 1940.11" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.dndbeyond.com/posts/281-happy-founders-day-gary-gygax-dave-arneson-and-the?page=2"><rect x="291.9033203125" y="1939.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/dnd/pathfinder">
-<path d="M 359.23 1938.57 L 381.23 1938.57" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 375.73 1941.21 L 381.23 1938.57 L 375.73 1935.93 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://paizo.com/blog/paizo-publishing-reg-announces-the-em-pathfinder-rpg-em-trade"><rect x="359.234375" y="1935.5714285714282" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 359.23 1942.75 L 381.23 1942.75" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 375.73 1945.39 L 381.23 1942.75 L 375.73 1940.11 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://paizo.com/blog/paizo-publishing-reg-announces-the-em-pathfinder-rpg-em-trade"><rect x="359.234375" y="1939.75" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1936.6459428571427" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">Chainmail informed early D&amp;D. Pathfinder revises D&amp;D 3.5’s open rules. D&amp;D</text>
-<text x="699" y="1946.9954285714282" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">also supplies the Waterdeep setting.</text>
-<path d="M 71.00 1949.71 L 1135.00 1949.71" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="1964.3571428571424" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TACTICAL CAMPAIGNS</text>
-<rect x="212" y="1953.8571428571424" width="66.46875" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="https://cephalofair.com/blogs/chronicle/value-inspiration"><text x="217" y="1965.6171428571424" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Descent</text></a>
-<rect x="303.46875" y="1953.8571428571424" width="96.79296875" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-gloom"><text x="308.46875" y="1965.6171428571424" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Gloomhaven</text></a>
-<rect x="425.26171875" y="1953.8571428571424" width="87.4619140625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-frost"><text x="430.26171875" y="1965.6171428571424" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Frosthaven</text></a>
+<text x="699" y="1941.0652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Chainmail informed early D&amp;D. Pathfinder revises D&amp;D 3.5’s open rules. D&amp;D also supplies</text>
+<text x="699" y="1950.121" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">the Waterdeep setting.</text>
+<path d="M 71.00 1952.50 L 1135.00 1952.50" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="1965.75" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TACTICAL CAMPAIGNS</text>
+<rect x="212" y="1955.25" width="66.46875" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="https://cephalofair.com/blogs/chronicle/value-inspiration"><text x="217" y="1967.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Descent</text></a>
+<rect x="303.46875" y="1955.25" width="96.79296875" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-gloom"><text x="308.46875" y="1967.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Gloomhaven</text></a>
+<rect x="425.26171875" y="1955.25" width="87.4619140625" height="14" rx="3" fill="#E8EFF0" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-frost"><text x="430.26171875" y="1967.01" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Frosthaven</text></a>
 <g id="panel-edge/p4/descent/gloom">
-<path d="M 279.47 1960.86 L 301.47 1960.86" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M 295.97 1963.50 L 301.47 1960.86 L 295.97 1958.22" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://cephalofair.com/blogs/chronicle/value-inspiration"><rect x="279.46875" y="1957.8571428571424" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 279.47 1962.25 L 301.47 1962.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 295.97 1964.89 L 301.47 1962.25 L 295.97 1959.61" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://cephalofair.com/blogs/chronicle/value-inspiration"><rect x="279.46875" y="1959.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
 <g id="panel-edge/p4/gloom/frost">
-<path d="M 401.26 1960.86 L 423.26 1960.86" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 417.76 1963.50 L 423.26 1960.86 L 417.76 1958.22 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://cephalofair.com/blogs/chronicle/frosthaven-is-now-available"><rect x="401.26171875" y="1957.8571428571424" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 401.26 1962.25 L 423.26 1962.25" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 417.76 1964.89 L 423.26 1962.25 L 417.76 1959.61 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://cephalofair.com/blogs/chronicle/frosthaven-is-now-available"><rect x="401.26171875" y="1959.25" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="1958.931657142857" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">D&amp;D and Mice and Mystics also inspired Gloomhaven. Its dual-use cards</text>
-<text x="699" y="1969.2811428571424" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.034285714285714" font-weight="normal" text-anchor="start">informed Leviathan Wilds.</text>
+<text x="699" y="1960.5652" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">D&amp;D and Mice and Mystics also inspired Gloomhaven. Its dual-use cards informed Leviathan</text>
+<text x="699" y="1969.621" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.530000000000001" font-weight="normal" text-anchor="start">Wilds.</text>
 </g>
 <g id="p5">
 <rect x="1174" y="1772" width="1106" height="204" rx="9" fill="#FFFCF6" stroke="#D5D9CB" stroke-width="1.1"/>
@@ -2289,66 +2312,86 @@
 <text x="1236" y="1804" fill="#192B2B" font-family="Georgia, sans-serif" font-size="24" font-weight="normal" text-anchor="start">Spatial &amp; write-in games</text>
 <text x="2257" y="1802" fill="#4B605D" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end">Place pieces on a shared board or solve your own layout</text>
 <path d="M 1191.00 1816.00 L 2255.00 1816.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1835.1" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TERRAIN MATCHING</text>
-<rect x="1332" y="1824.6" width="99.9306640625" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-carcassonne"><text x="1337" y="1836.36" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Carcassonne</text></a>
-<rect x="1456.9306640625" y="1824.6" width="73.482421875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-cascadia"><text x="1461.9306640625" y="1836.36" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cascadia</text></a>
+<text x="1191" y="1832.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TERRAIN MATCHING</text>
+<rect x="1332" y="1822.0" width="99.9306640625" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-carcassonne"><text x="1337" y="1833.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Carcassonne</text></a>
+<rect x="1456.9306640625" y="1822.0" width="73.482421875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-cascadia"><text x="1461.9306640625" y="1833.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cascadia</text></a>
 <g id="panel-edge/p5/carcassonne/cascadia">
-<path d="M 1432.93 1831.60 L 1454.93 1831.60" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<a xlink:href="https://www.zmangames.com/game/carcassonne/"><rect x="1432.9306640625" y="1828.6" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1432.93 1829.00 L 1454.93 1829.00" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<a xlink:href="https://www.zmangames.com/game/carcassonne/"><rect x="1432.9306640625" y="1826.0" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1829.6159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Carcassonne claims features on a shared map. Cascadia grows personal</text>
-<text x="1819" y="1840.28" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">habitats and adds wildlife patterns.</text>
-<path d="M 1191.00 1847.20 L 2255.00 1847.20" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1866.3" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">DRAFT YOUR HABITAT</text>
-<rect x="1332" y="1855.8" width="73.482421875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-cascadia"><text x="1337" y="1867.56" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cascadia</text></a>
-<rect x="1430.482421875" y="1855.8" width="84.3583984375" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-harmonies"><text x="1435.482421875" y="1867.56" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Harmonies</text></a>
+<text x="1819" y="1827.0159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Carcassonne claims features on a shared map. Cascadia grows personal</text>
+<text x="1819" y="1837.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">habitats and adds wildlife patterns.</text>
+<path d="M 1191.00 1842.00 L 2255.00 1842.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1858.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">WHEN KINGDOMS MEET</text>
+<rect x="1332" y="1848.0" width="136.46875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.spiel-essen.de/de/programm/dsp/deutscher-spielepreis-historie"><text x="1337" y="1859.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Tigris &amp; Euphrates</text></a>
+<rect x="1493.46875" y="1848.0" width="127.91015625" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="https://boardgamegeek.com/boardgame/244114"><text x="1498.46875" y="1859.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Yellow &amp; Yangtze</text></a>
+<rect x="1646.37890625" y="1848.0" width="55.5517578125" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="https://phalanx.co.uk/games/huang-reiner-knizia-board-game/"><text x="1651.37890625" y="1859.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Huang</text></a>
+<g id="panel-edge/p5/tigris/yellowyangtze">
+<path d="M 1469.47 1855.00 L 1491.47 1855.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1485.97 1857.64 L 1491.47 1855.00 L 1485.97 1852.36 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://www.meeplemountain.com/reviews/huang/"><rect x="1469.46875" y="1852.0" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<g id="panel-edge/p5/yellowyangtze/huang">
+<path d="M 1622.38 1855.00 L 1644.38 1855.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1638.88 1857.64 L 1644.38 1855.00 L 1638.88 1852.36 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://phalanx.co.uk/games/huang-reiner-knizia-board-game/"><rect x="1622.37890625" y="1852.0" width="22.0" height="6.0" fill="transparent"/></a>
+</g>
+<text x="1819" y="1853.0159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Joining kingdoms can trigger wars. Yellow &amp; Yangtze moves the contest to</text>
+<text x="1819" y="1863.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">hexes. Huang reissues it.</text>
+<path d="M 1191.00 1868.00 L 2255.00 1868.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1884.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">DRAFT YOUR HABITAT</text>
+<rect x="1332" y="1874.0" width="73.482421875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-cascadia"><text x="1337" y="1885.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cascadia</text></a>
+<rect x="1430.482421875" y="1874.0" width="84.3583984375" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-harmonies"><text x="1435.482421875" y="1885.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Harmonies</text></a>
 <g id="panel-edge/p5/cascadia/harmonies">
-<path d="M 1406.48 1862.80 L 1428.48 1862.80" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<a xlink:href="https://www.alderac.live/cascadia/"><rect x="1406.482421875" y="1859.8" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1406.48 1881.00 L 1428.48 1881.00" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<a xlink:href="https://www.alderac.live/cascadia/"><rect x="1406.482421875" y="1878.0" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1860.8159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Both build private habitats from a shared supply. Harmonies drafts and stacks</text>
-<text x="1819" y="1871.48" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">colored tokens into precise patterns.</text>
-<path d="M 1191.00 1878.40 L 2255.00 1878.40" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1897.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">SHARED CARD FLIP</text>
-<rect x="1332" y="1887.0" width="108.455078125" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="https://bluecocker.com/wp-content/uploads/2023/08/Rulebook-EN.pdf"><text x="1337" y="1898.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Welcome To…</text></a>
-<rect x="1465.455078125" y="1887.0" width="108.46875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-carto"><text x="1470.455078125" y="1898.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cartographers</text></a>
+<text x="1819" y="1879.0159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Both build private habitats from a shared supply. Harmonies drafts and stacks</text>
+<text x="1819" y="1889.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">colored tokens into precise patterns.</text>
+<path d="M 1191.00 1894.00 L 2255.00 1894.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1910.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">SHARED CARD FLIP</text>
+<rect x="1332" y="1900.0" width="108.455078125" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="https://bluecocker.com/wp-content/uploads/2023/08/Rulebook-EN.pdf"><text x="1337" y="1911.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Welcome To…</text></a>
+<rect x="1465.455078125" y="1900.0" width="108.46875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-carto"><text x="1470.455078125" y="1911.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cartographers</text></a>
 <g id="panel-edge/p5/welcome/carto">
-<path d="M 1441.46 1894.00 L 1463.46 1894.00" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<a xlink:href="https://bluecocker.com/wp-content/uploads/2023/08/Rulebook-EN.pdf"><rect x="1441.455078125" y="1891.0" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1441.46 1907.00 L 1463.46 1907.00" fill="none" stroke="#80551F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<a xlink:href="https://bluecocker.com/wp-content/uploads/2023/08/Rulebook-EN.pdf"><rect x="1441.455078125" y="1904.0" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1892.0159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Both use shared flips and private sheets. Welcome To marks house numbers.</text>
-<text x="1819" y="1902.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Cartographers places terrain shapes.</text>
-<path d="M 1191.00 1909.60 L 2255.00 1909.60" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1928.7" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TWO STANDALONE LINES</text>
-<rect x="1332" y="1918.2" width="92.130859375" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-railink"><text x="1337" y="1929.96" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Railroad Ink</text></a>
-<rect x="1449.130859375" y="1918.2" width="103.0205078125" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="https://horribleguild.com/us/game/railroad-ink-challenge/"><text x="1454.130859375" y="1929.96" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ink Challenge</text></a>
+<text x="1819" y="1905.0159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Both use shared flips and private sheets. Welcome To marks house numbers.</text>
+<text x="1819" y="1915.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Cartographers places terrain shapes.</text>
+<path d="M 1191.00 1920.00 L 2255.00 1920.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1936.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TWO STANDALONE LINES</text>
+<rect x="1332" y="1926.0" width="92.130859375" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-railink"><text x="1337" y="1937.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Railroad Ink</text></a>
+<rect x="1449.130859375" y="1926.0" width="103.0205078125" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="https://horribleguild.com/us/game/railroad-ink-challenge/"><text x="1454.130859375" y="1937.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Ink Challenge</text></a>
 <g id="panel-edge/p5/railink/railinkc">
-<path d="M 1425.13 1925.20 L 1447.13 1925.20" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1441.63 1927.84 L 1447.13 1925.20 L 1441.63 1922.56 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://horribleguild.com/us/game/railroad-ink-challenge/"><rect x="1425.130859375" y="1922.2" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1425.13 1933.00 L 1447.13 1933.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1441.63 1935.64 L 1447.13 1933.00 L 1441.63 1930.36 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://horribleguild.com/us/game/railroad-ink-challenge/"><rect x="1425.130859375" y="1930.0" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1928.548" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Draw transport routes from shared dice. Challenge adds competitive goals.</text>
-<path d="M 1191.00 1940.80 L 2255.00 1940.80" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="1959.9" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TERRAIN ON PAPER</text>
-<rect x="1332" y="1949.4" width="108.46875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-carto"><text x="1337" y="1961.16" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cartographers</text></a>
-<rect x="1465.46875" y="1949.4" width="159.8271484375" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
-<a xlink:href="https://thunderworksgames.com/products/cartographers-heroes-board-game"><text x="1470.46875" y="1961.16" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cartographers Heroes</text></a>
+<text x="1819" y="1936.348" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Draw transport routes from shared dice. Challenge adds competitive goals.</text>
+<path d="M 1191.00 1946.00 L 2255.00 1946.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1191" y="1962.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TERRAIN ON PAPER</text>
+<rect x="1332" y="1952.0" width="108.46875" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-carto"><text x="1337" y="1963.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cartographers</text></a>
+<rect x="1465.46875" y="1952.0" width="159.8271484375" height="14" rx="3" fill="#E4EFE8" stroke="none" stroke-width="0"/>
+<a xlink:href="https://thunderworksgames.com/products/cartographers-heroes-board-game"><text x="1470.46875" y="1963.76" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Cartographers Heroes</text></a>
 <g id="panel-edge/p5/carto/cartoheroes">
-<path d="M 1441.47 1956.40 L 1463.47 1956.40" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1457.97 1959.04 L 1463.47 1956.40 L 1457.97 1953.76 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://thunderworksgames.com/products/cartographers-heroes-board-game"><rect x="1441.46875" y="1953.4" width="22.0" height="6.0" fill="transparent"/></a>
+<path d="M 1441.47 1959.00 L 1463.47 1959.00" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1457.97 1961.64 L 1463.47 1959.00 L 1457.97 1956.36 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://thunderworksgames.com/products/cartographers-heroes-board-game"><rect x="1441.46875" y="1956.0" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="1819" y="1954.416" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Draw from shared cards. Heroes keeps the flip-and-write format with new</text>
-<text x="1819" y="1965.0800000000002" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">terrain and monsters.</text>
+<text x="1819" y="1957.0159999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">Draw from shared cards. Heroes keeps the flip-and-write format with new</text>
+<text x="1819" y="1967.68" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.4" font-weight="normal" text-anchor="start">terrain and monsters.</text>
 </g>
 <g id="p6">
 <rect x="2294" y="1772" width="1106" height="204" rx="9" fill="#FFFCF6" stroke="#D5D9CB" stroke-width="1.1"/>
@@ -2675,17 +2718,24 @@
 <text x="699" y="2154.387199999999" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">Arrakis carries over War of the Ring’s action dice. In Rebellion and Arrakis, insurgents fight for</text>
 <text x="699" y="2163.0559999999996" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.08" font-weight="normal" text-anchor="start">different goals.</text>
 <path d="M 71.00 2165.33 L 1135.00 2165.33" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="71" y="2176.666666666666" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">SPACE EMPIRES</text>
-<rect x="212" y="2166.166666666666" width="176.1376953125" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="https://www.fantasyflightgames.com/en/news/2017/11/15/meet-the-creator/"><text x="217" y="2177.9266666666663" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Twilight Imperium (1997)</text></a>
-<rect x="413.1376953125" y="2166.166666666666" width="148.896484375" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
-<a xlink:href="#game-ti4"><text x="418.1376953125" y="2177.9266666666663" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Twilight Imperium IV</text></a>
-<g id="panel-edge/p7/ti1/ti4">
-<path d="M 389.14 2173.17 L 411.14 2173.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 405.64 2175.81 L 411.14 2173.17 L 405.64 2170.53 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-<a xlink:href="https://www.fantasyflightgames.com/en/news/2017/11/15/meet-the-creator/"><rect x="389.1376953125" y="2170.166666666666" width="22.0" height="6.0" fill="transparent"/></a>
+<text x="71" y="2176.666666666666" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">TRADE &amp; ADVANCES</text>
+<rect x="212" y="2166.166666666666" width="118.85840867916757" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="#game-treshamciv"><text x="217" y="2177.510196929" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.775089006864143" font-weight="bold" text-anchor="start">Civilization (1980)</text></a>
+<rect x="355.85840867916755" y="2166.166666666666" width="142.98635998705356" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://astro.ucla.edu/~ianc/files/civ/civ_rules_and_guide_ocr.pdf"><text x="360.85840867916755" y="2177.510196929" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.775089006864143" font-weight="bold" text-anchor="start">Advanced Civilization</text></a>
+<rect x="523.8447686662212" y="2166.166666666666" width="162.1552313337789" height="14" rx="3" fill="#F4E6E6" stroke="none" stroke-width="0"/>
+<a xlink:href="https://www.aresgames.eu/36917"><text x="528.8447686662212" y="2177.510196929" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.775089006864143" font-weight="bold" text-anchor="start">Mega Empires: The West</text></a>
+<g id="panel-edge/p7/treshamciv/advancedciv">
+<path d="M 331.86 2173.17 L 353.86 2173.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 348.36 2175.81 L 353.86 2173.17 L 348.36 2170.53 Z" fill="#245A55" stroke="#245A55" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://astro.ucla.edu/~ianc/files/civ/civ_rules_and_guide_ocr.pdf"><rect x="331.85840867916755" y="2170.166666666666" width="22.0" height="6.0" fill="transparent"/></a>
 </g>
-<text x="699" y="2175.450866666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.46" font-weight="normal" text-anchor="start">The fourth edition revisits fleets, negotiation and politics from the long-running series.</text>
+<g id="panel-edge/p7/advancedciv/megaempireswest">
+<path d="M 499.84 2173.17 L 521.84 2173.17" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M 516.34 2175.81 L 521.84 2173.17 L 516.34 2170.53" fill="none" stroke="#245A55" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://mega-empires.com/faq-mega-empires/"><rect x="499.8447686662211" y="2170.166666666666" width="22.000000000000057" height="6.0" fill="transparent"/></a>
+</g>
+<text x="699" y="2175.450866666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.46" font-weight="normal" text-anchor="start">Trade sets buy advances. The Mega Empires designers credit both Civilization games.</text>
 </g>
 <g id="p8">
 <rect x="1174" y="1981" width="1106" height="204" rx="9" fill="#FFFCF6" stroke="#D5D9CB" stroke-width="1.1"/>
@@ -2855,11 +2905,11 @@
 <a xlink:href="https://bgmanual.com/lists/most-played-boardgames"><text x="1640" y="2250" fill="#245A55" font-family="Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="start">[b] BGG logged plays · 30 days to Nov 27, 2026</text></a>
 <a xlink:href="https://github.com/rgoerwit/boardgames-through-time/blob/main/docs/reconstruction.md"><text x="3399" y="2250" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="end">Source register and poster notes</text></a>
 <g id="version-label">
-<text x="99" y="205" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 855df9e95509 · Based on print-2026-12-16-r4</text>
+<text x="99" y="205" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Print edition print-2026-12-23</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2278" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 855df9e95509 · Based on print-2026-12-16-r4</text>
-<a xlink:href="https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf"><text x="528.6953125" y="2278" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf</text></a>
+<text x="55" y="2278" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Print edition print-2026-12-23</text>
+<a xlink:href="https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-23/board-games-through-time.pdf"><text x="297.4921875" y="2278" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Original PDF · https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-23/board-games-through-time.pdf</text></a>
 </g>
 </g>
 </svg>

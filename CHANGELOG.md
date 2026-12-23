@@ -1,5 +1,11 @@
 # Changelog
 
+## [print-2026-12-23](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-23)
+
+- Added Tresham’s Civilization to the timeline and traced the design forward to Mega Empires.
+- Added close-ups on Dune and Crescent Moon, Arkham Horror, Tigris & Euphrates, and the continuing 18xx series through Shikoku 1889.
+- Rebalanced the close-ups and expanded the research register with sources for co-op, dungeon-crawling, spatial, and rail lineages.
+
 ## [print-2026-12-16-r4](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r4)
 
 - Working proofs from the source ZIP show the proof code and base print tag, with a link to the base edition’s PDF.

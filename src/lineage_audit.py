@@ -23,24 +23,28 @@ LANE_FAMILIES = {
     'Hidden roles': 'Hidden roles & bluffing',
 }
 OTHER_FAMILIES = {
-    'Spatial tactics & pattern puzzles': 'chess othello connect4 entdecker tigris carcassonne welcome',
+    'Spatial tactics & pattern puzzles': 'chess othello connect4 entdecker tigris carcassonne welcome yellowyangtze huang',
     'Trick-taking & short card games': 'hearts holdem familiar hameln sixnimmt sticheln tricktaking returnking tichu',
     'Traditional set collection': 'mahjong',
     'Racing, betting & push-your-luck': ('pachisi snakes checkered stern mensch wiggily chinese sorry chutes candy '
                                       'life magicath magicathorig yahtzee cantstop nightmare atmosapp tokyoduel studvariant camelup'),
     'Trade, routes & shared infrastructure': ('pit landlord folkmonopoly monopoly acquire 1829 1830 catanproto catan '
-                                             'lr aos ttr ttreurope rrt brass rotw masterpiece via steampower powergrid funkenschlag'),
+                                             'lr aos ttr ttreurope rrt brass rotw masterpiece via steampower powergrid '
+                                             'funkenschlag shikoku1889 rail1846 chesapeake'),
     'Deduction & logic': 'ships clue battleship scotland sherlock',
     'Party clues & social play': 'scrabble twister trivial pictionary cranium dixit ungame telestrations weareword timeline apples',
     'Asymmetric conflict & map control': ('tactics conquete stratego risk diplomacy cosmic dune elgrande war1977 '
                                          'people hannibal twilight epicduels labyrinth andean tannhauser ti1 blitz war2004 '
-                                         'chainmail crescentmoon wizwar'),
+                                         'chainmail crescentmoon wizwar treshamciv advancedciv megaciv megaempireswest'),
     'Scenario tactics & sector orders': 'battlecry memoir44',
-    'Tabletop role-playing (adjacent format)': 'dnd daggerheart dnd5e pathfinder',
+    'Tabletop role-playing (adjacent format)': 'dnd daggerheart dnd5e pathfinder callcthulhu',
     'Video game (adjacent format)': 'pcrail dorfpc slaypc colossus',
     'Card duels & drafting': 'magic netrunner nullsignal poketcg opcg lorcana unlimited riftbound fairytale',
-    'Cooperative crisis, puzzles & campaigns': 'descent pandemic mice knizialotr fallrome lotrlcg seventh',
-    'Deckbuilding & bag building': 'dominion spiritwarriors2',
+    'Cooperative crisis, puzzles & campaigns': ('descent pandemic mice knizialotr fallrome lotrlcg seventh '
+                                                 'arkham1987 arkham2005 eldritch drakborgen dungeonquest '
+                                                 'heroquest doom2004 mansions2011 mansions2016'),
+    'Deckbuilding & bag building': ('dominion spiritwarriors2 coreworlds imperiumclassics imperiumlegends '
+                                   'imperiumhorizons captainschair'),
     'Worker placement & hybrid strategy': 'caylus agricola orleans orleansstories',
     'Tableau & economic engines': 'racegalaxy civnewdawn endeavor endeavor_sail puertorico sanjuan antike redcathedral',
     'Hidden roles & bluffing': 'mafia werewolf resistance battlestar unfathomable hoax',
@@ -117,6 +121,7 @@ CO_CREDITS = {
 # Every prose entry is checked against the rendered SVG, since a note may
 # disappear when a card wraps. Panel drawings are read from the real graph.
 CAPTIONS = {
+    ('ti1','ti4'): ('game-ti4','Series began in 1997','Map caption'),
     ('dorfpc','dorftable'): ('game-dorftable','From Dorfromantik (PC)','Map caption + footer'),
     ('slaypc','slay'): ('game-slay','From PC original','Map caption + footer'),
     ('catanproto','catan'): ('Context and later editions','Earlier: Teuber’s prototype','Map caption'),

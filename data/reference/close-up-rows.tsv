@@ -11,7 +11,7 @@ P2	5	STANDALONE SEQUELS	brass:Brass (2007) → brumb → brpitt:Brass: Pittsburg
 P2	6	ROUTES & DELIVERY	1830 → gwt	Pfister names 1830 as broad economic inspiration. Compare moving cattle along a trail with moving freight.
 P2	7	TRADE & POLLUTION	catan:Catan (1995) → catanenergy:Catan: New Energies (2024)	Familiar trading and building meet a shared pollution cost for cheap power.
 P2	8	GATEWAY ROUTES	ttr → ttrlegacy:Ticket to Ride Legacy	Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original Funkenschlag.
-P2	9	BORROWED ROUTES	ttr → ttreurope	Europe adds tunnels with uncertain costs and stations that borrow a rival’s route for a ticket.
+P2	9	18XX CONTINUES	1830 → shikoku1889:Shikoku 1889	The 2023 reissue keeps 1830-style stock trading and company control on a smaller map.
 P3	1	PASS A HAND	magic:Magic → kingdom → duel → middleduel:Middle-earth Duel	Bauza retrospectively credits Magic for drafting and reusable resources. Duel uses a shared card display.
 P3	2	DRAFT FOR SETS	kingdom → sushigo	Walker-Harding credits 7 Wonders as an input. Its pass-the-hand draft becomes a set-collection game.
 P3	3	DECKBUILDING BEGINS	spiritwarriors2:Spirit Warriors II, magic:Magic → dominion	The unpublished prototype gave Vaccarino in-play deckbuilding. Magic suggested interacting rules and personal decks.
@@ -21,17 +21,19 @@ P3	6	FROM CARDS TO BOARD	dominion → arnak:Arnak → duneimp:Dune: Imperium	Dom
 P3	7	BUILD DISCOUNTS	splendor → splduel	Both build permanent gem discounts. Duel uses a shared token grid, card powers and three ways to win.
 P3	8	THEMATIC DECKS	clank → duneimp → uprising:Uprising	Dennen cites Clank! as a thematic deckbuilding precedent. Uprising reworks the board and adds spies.
 P4	1	CRISIS ON A MAP	knizialotr:LOTR (Knizia) → pandemic → fallrome:Fall of Rome → fate:Fate of the Fellowship	Fall of Rome’s marching threats and dice battles helped bring the Pandemic system back to Tolkien.
-P4	2	CARDS AS RESOURCES	arkham:Arkham Horror LCG → marvelchamp → leviathan	Marvel drew on Arkham’s scenario design. Leviathan Wilds took Marvel’s option to spend cards as resources.
-P4	3	PERSISTENT WORLD	pandemic, risklegacy → panlegacy:Pandemic Legacy S1 → panlegacy0:Season 0	Pandemic supplies outbreak play. Risk Legacy adds lasting changes. Season 0 moves to Cold War espionage.
-P4	4	TEAM COMMUNICATION	hanabi → taketime	Hanabi’s player-devised conventions inspired Take Time’s planning phase. Players then place cards in silence.
-P4	5	OPEN EXPLORATION	seventh:The 7th Continent → vantage	Stegmaier credits The 7th Continent. Vantage gives each player a first-person view and a one-session adventure.
-P4	6	WARGAMES TO RPGS	chainmail → dnd:D&D → pathfinder:Pathfinder (2009)	Chainmail informed early D&D. Pathfinder revises D&D 3.5’s open rules. D&D also supplies the Waterdeep setting.
-P4	7	TACTICAL CAMPAIGNS	descent:Descent → gloom → frost	D&D and Mice and Mystics also inspired Gloomhaven. Its dual-use cards informed Leviathan Wilds.
+P4	2	CO-OP HORROR	callcthulhu:Call of Cthulhu RPG → arkham1987:Arkham Horror (1987) → arkham2005:Arkham (2005) → eldritch:Eldritch Horror	Launius brought RPG investigation to co-op play. Eldritch takes the threat worldwide.
+P4	3	CARDS AS RESOURCES	arkham:Arkham Horror LCG → marvelchamp → leviathan	Marvel drew on Arkham’s scenario design. Leviathan Wilds took Marvel’s option to spend cards as resources.
+P4	4	PERSISTENT WORLD	pandemic, risklegacy → panlegacy:Pandemic Legacy S1 → panlegacy0:Season 0	Pandemic supplies outbreak play. Risk Legacy adds lasting changes. Season 0 moves to Cold War espionage.
+P4	5	TEAM COMMUNICATION	hanabi → taketime	Hanabi’s player-devised conventions inspired Take Time’s planning phase. Players then place cards in silence.
+P4	6	OPEN EXPLORATION	seventh:The 7th Continent → vantage	Stegmaier credits The 7th Continent. Vantage gives each player a first-person view and a one-session adventure.
+P4	7	WARGAMES TO RPGS	chainmail → dnd:D&D → pathfinder:Pathfinder (2009)	Chainmail informed early D&D. Pathfinder revises D&D 3.5’s open rules. D&D also supplies the Waterdeep setting.
+P4	8	TACTICAL CAMPAIGNS	descent:Descent → gloom → frost	D&D and Mice and Mystics also inspired Gloomhaven. Its dual-use cards informed Leviathan Wilds.
 P5	1	TERRAIN MATCHING	carcassonne → cascadia	Carcassonne claims features on a shared map. Cascadia grows personal habitats and adds wildlife patterns.
-P5	2	DRAFT YOUR HABITAT	cascadia → harmonies	Both build private habitats from a shared supply. Harmonies drafts and stacks colored tokens into precise patterns.
-P5	3	SHARED CARD FLIP	welcome → carto	Both use shared flips and private sheets. Welcome To marks house numbers. Cartographers places terrain shapes.
-P5	4	TWO STANDALONE LINES	railink → railinkc:Ink Challenge	Draw transport routes from shared dice. Challenge adds competitive goals.
-P5	5	TERRAIN ON PAPER	carto → cartoheroes:Cartographers Heroes	Draw from shared cards. Heroes keeps the flip-and-write format with new terrain and monsters.
+P5	2	WHEN KINGDOMS MEET	tigris → yellowyangtze → huang	Joining kingdoms can trigger wars. Yellow & Yangtze moves the contest to hexes. Huang reissues it.
+P5	3	DRAFT YOUR HABITAT	cascadia → harmonies	Both build private habitats from a shared supply. Harmonies drafts and stacks colored tokens into precise patterns.
+P5	4	SHARED CARD FLIP	welcome → carto	Both use shared flips and private sheets. Welcome To marks house numbers. Cartographers places terrain shapes.
+P5	5	TWO STANDALONE LINES	railink → railinkc:Ink Challenge	Draw transport routes from shared dice. Challenge adds competitive goals.
+P5	6	TERRAIN ON PAPER	carto → cartoheroes:Cartographers Heroes	Draw from shared cards. Heroes keeps the flip-and-write format with new terrain and monsters.
 P6	1	ROLES TO TABLEAUX	puertorico → racegalaxy:Race for the Galaxy → rollgalaxy:Roll for the Galaxy	Puerto Rico led to San Juan and a prototype that shaped Race. Roll reworks role selection using dice.
 P6	2	IMPROVE ACTIONS	racegalaxy:Race for the Galaxy, terraform → wingspan	Hargrave credits Race for persistent bonuses to actions. Stegmaier credits Terraforming Mars for the habitat-mat progression.
 P6	3	SCARCE ACTIONS	caylus → agricola → caverna	Rosenberg modified Caylus before sketching Agricola. Caverna revisits the worker-placement system.
@@ -49,7 +51,7 @@ P7	5	ASYMMETRY TO TRICKS	root, sticheln → arcs	Root and Sticheln supplied the 
 P7	6	CHARACTER DUELS	epicduels, tannhauser → unmatched	Epic Duels supplies the skirmish design. Tannhäuser’s Pathfinding System inspired the colored zones.
 P7	7	ORDERS & ALLIANCES	chess, hearts → diplomacy	Calhamer cites economical moves and checking the leader. Risk began as La Conquête du Monde.
 P7	8	ASYMMETRIC DUELS	war2004:War of the Ring, rebellion:Star Wars: Rebellion → arrakis	Arrakis carries over War of the Ring’s action dice. In Rebellion and Arrakis, insurgents fight for different goals.
-P7	9	SPACE EMPIRES	ti1:Twilight Imperium (1997) → ti4:Twilight Imperium IV	The fourth edition revisits fleets, negotiation and politics from the long-running series.
+P7	9	TRADE & ADVANCES	treshamciv:Civilization (1980) → advancedciv:Advanced Civilization → megaempireswest:Mega Empires: The West	Trade sets buy advances. The Mega Empires designers credit both Civilization games.
 P8	1	MULTI-ACTIVITY	scrabble, pictionary → cranium	Two distinct party experiences prompted a game that alternates word play, drawing, trivia and performance.
 P8	2	WORD ASSOCIATION	codenames → cn_duet	Spymasters guide rival teams in Codenames. In Duet both players give clues toward a shared goal.
 P8	3	READ THE IMAGE	dixit → mysterium	The designers cite Dixit. Mysterium reverses the cue: a picture points to a suspect, place or object.

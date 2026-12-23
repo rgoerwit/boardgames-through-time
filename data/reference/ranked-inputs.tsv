@@ -23,6 +23,7 @@ aos	Age of Steam	1	lr	Lancashire Railways / Volldampf	Influence	Refined the earl
 aos	Age of Steam	2	1829	1829	Influence	18xx family track placement	Register only	https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas
 rrt	Railroad Tycoon: The Boardgame	1	aos	Age of Steam	Adaptation	Reworked Age of Steam for Eagle	Map arrow	https://jugamostodos.org/index.php/noticias-festival/14363-martin-wallace-entrevistas
 rrt	Railroad Tycoon: The Boardgame	2	pcrail	Sid Meier’s Railroad Tycoon	Title or license	Railroad Tycoon series license	P2 drawing	https://www.wargamer.pl/downloads/boa_RRT_Manual_r.pdf#page=2
+descent	Descent: Journeys in the Dark	1	doom2004	Doom: The Boardgame	Adaptation	Tactical dungeon combat reworked from the Doom board game	Register only	https://christian-gamers-guild.groups.io/g/main/topic/interviews_by_an_optimist/50414303
 pandemic	Pandemic	1	knizialotr	The Lord of the Rings	Influence	Cooperative scenario design	Map arrow	https://www.leacock.com/blog/2025/2/28/the-lord-of-the-rings-fate-of-the-fellowship-design-journal
 dominion	Dominion	1	spiritwarriors2	Spirit Warriors II	Influence	Concept of adding cards to a deck during play	Map arrow	https://dominionstrategy.com/2013/06/24/the-secret-history-of-dominion/
 dominion	Dominion	2	magic	Magic: The Gathering	Influence	Interacting card text and personal decks	P3 drawing	https://dominionstrategy.com/2012/12/20/interview-with-donald-x-vaccarino-part-i-boardgame-design/
@@ -131,7 +132,7 @@ marvelchamp	Marvel Champions: The Card Game	2	arkham	Arkham Horror: The Card Gam
 whitecastle	The White Castle	1	redcathedral	The Red Cathedral	Influence	Compact dice-driven design as a development precedent	P6 drawing	https://devirgames.com/designer-diary-the-white-castle
 waterdeep	Lords of Waterdeep	1	dnd	Dungeons & Dragons	Title or license	Forgotten Realms setting	Map letter Y	https://media.wizards.com/downloads/dnd/DnD_LOW_Rulebook_EN.pdf
 coup	Coup	1	resistance	The Resistance	Title or license	Shared fictional setting in the Indie Boards & Cards edition	Register only	https://www.buffalolib.org/sites/default/files/gaming-unplugged/inst/Coup%20Instructions.pdf#page=8
-ti4	Twilight Imperium: Fourth Edition	1	ti1	Twilight Imperium	Adaptation	Original space empire game and fourth edition	P7 drawing	https://www.fantasyflightgames.com/en/news/2017/11/15/meet-the-creator/
+ti4	Twilight Imperium: Fourth Edition	1	ti1	Twilight Imperium	Adaptation	Original space empire game and fourth edition	Map caption	https://www.fantasyflightgames.com/en/news/2017/11/15/meet-the-creator/
 labyrinth	Labyrinth: The War on Terror	1	twilight	Twilight Struggle	Influence	Model for strategic-scale card-driven conflict	P7 drawing	https://www.gmtgames.com/living_rules/Labyrinth-PLAYBOOK-2010.pdf#page=15
 andean	Andean Abyss	1	labyrinth	Labyrinth: The War on Terror	Influence	Two-sided asymmetry extended to four competing factions	P7 drawing	https://www.gmtgames.com/andeanabyss/AAPLAYBOOK-3.pdf#page=27
 tokyoduel	King of Tokyo Duel	1	kingtokyo	King of Tokyo	Adaptation	Selective rerolls rebuilt for a two-player contest	P9 drawing	https://iellogames.com/richard-garfields-designer-diary-for-king-of-tokyo-duel-%E2%AD%90/
@@ -145,6 +146,20 @@ panlegacy0	Pandemic Legacy: Season 0	1	panlegacy	Pandemic Legacy: Season 1	Adapt
 mooncolony	Moon Colony Bloodbath	1	panlegacy0	Pandemic Legacy: Season 0	Influence	A shared threat deck sparks collective deckbuilding	P3 drawing	https://boardgamegeek.com/thread/3452081/the-secret-history-of-moon-colony-bloodbath
 memoir44	Memoir ’44	1	battlecry	Battle Cry	Adaptation	Sector orders reworked for World War II scenarios	P7 drawing	https://tesera.ru/article/interview_borg_01/
 orleansstories	Orléans Stories	1	orleans	Orléans	Adaptation	Bag-building reworked for story eras	P6 drawing	https://cdn02.plentyone.com/9gjbo7zbn9p8/frontend/Spiele/Spielregeln/Orleans_Stories_EN_2019.pdf#page=6
-ttreurope	Ticket to Ride: Europe	1	ttr	Ticket to Ride	Adaptation	Route claiming with tunnels, ferries and stations	P2 drawing	https://www.daysofwonder.com/game/ticket-to-ride-europe/
+ttreurope	Ticket to Ride: Europe	1	ttr	Ticket to Ride	Adaptation	Route claiming with tunnels, ferries and stations	Register only	https://www.daysofwonder.com/game/ticket-to-ride-europe/
 unfathomable	Unfathomable	1	battlestar	Battlestar Galactica: The Board Game	Adaptation	Hidden loyalties and shared crises aboard a steamship	P1 drawing	https://images-cdn.fantasyflightgames.com/filer_public/d6/e4/d6e4a0e1-afa9-4920-9ce2-5f7b49e1e7ab/unf01_learn_to_play_eng_v5-compressed.pdf
 crescentmoon	Crescent Moon	1	dune	Dune	Influence	Faction actions that can benefit rivals	P7 drawing	https://www.ospreypublishing.com/ca/osprey-blog/2022/crescent-moon-design-diary-1-the-idea/
+advancedciv	Advanced Civilization	1	treshamciv	Civilization	Adaptation	Revised advances and trade	P7 drawing	https://astro.ucla.edu/~ianc/files/civ/civ_rules_and_guide_ocr.pdf
+megaciv	Mega Civilization	1	advancedciv	Advanced Civilization	Influence	Large-group civilization building and trade	Register only	https://mega-empires.com/faq-mega-empires/
+arkham1987	Arkham Horror	1	callcthulhu	Call of Cthulhu	Influence	RPG investigation reworked as a solo or co-op board game	P4 drawing	https://www.fantasyflightgames.com/en/news/2010/9/29/the-keeper-speaks/
+arkham2005	Arkham Horror	1	arkham1987	Arkham Horror	Adaptation	Cooperative investigator adventure revised	P4 drawing	https://www.fantasyflightgames.com/en/news/2010/9/29/the-keeper-speaks/
+eldritch	Eldritch Horror	1	arkham2005	Arkham Horror	Influence	Cooperative occult investigation moved to a world map	P4 drawing	https://www.fantasyflightgames.com/en/news/2023/11/27/eldritch-horror-10-year-retrospective/
+yellowyangtze	Yellow & Yangtze	1	tigris	Tigris & Euphrates	Adaptation	Kingdom formation and conflict reworked on hexes	P5 drawing	https://www.meeplemountain.com/reviews/huang/
+huang	Huang	1	yellowyangtze	Yellow & Yangtze	Adaptation	New edition of the same core design	P5 drawing	https://phalanx.co.uk/games/huang-reiner-knizia-board-game/
+imperiumclassics	Imperium: Classics	1	coreworlds	Core Worlds	Influence	Deckbuilding combined with a persistent tableau	Register only	https://www.ospreypublishing.com/uk/osprey-blog/2024/imperium-horizons-design-diary/
+imperiumhorizons	Imperium: Horizons	1	imperiumclassics	Imperium: Classics	Adaptation	Compatible civilization system extended with trade	Register only	https://www.ospreypublishing.com/uk/osprey-blog/2024/imperium-horizons-design-diary/
+captainschair	Star Trek: Captain’s Chair	1	imperiumclassics	Imperium: Classics	Adaptation	Asymmetric deck and private reserve system reworked for solo or head-to-head	Register only	https://www.whoseturn.co.uk/1930456/episodes/15374756-expansion-pack-david-turczi-s-turn-star-trek-captain-s-chair
+megaempireswest	Mega Empires: The West	1	advancedciv	Advanced Civilization	Influence	Trade and advances in a large-group civilization design	P7 drawing	https://mega-empires.com/faq-mega-empires/
+rail1846	1846: The Race for the Midwest	1	1829	1829	Influence	Stock and operating rounds with an opening draft	Register only	https://www.gmtgames.com/p-847-1846-the-race-to-the-midwest-1846-1935-2nd-printing.aspx
+dungeonquest	DungeonQuest	1	drakborgen	Drakborgen	Adaptation	Swedish tile-based treasure hunt republished in English	Register only	https://drakborgen.se/om-drakborgen/
+mansions2016	Mansions of Madness: Second Edition	1	mansions2011	Mansions of Madness	Adaptation	Companion app replaces the human Keeper	Register only	https://drafts.fantasyflightgames.com/en/news/2016/7/25/mansions-of-madness-second-edition/
