@@ -268,13 +268,14 @@ STORY = {
     **dict.fromkeys('pandemic knizialotr panlegacy hanabi taketime fate gloom frost spirit colossus leviathan marvelchamp'.split(),4),
     **dict.fromkeys('carcassonne azul cascadia qwixx carto railink'.split(),5),
     **dict.fromkeys('puertorico racegalaxy rollgalaxy caylus agricola caverna terramystica scythe ark sanctuary terraform wingspan everdell emerland gaia innovationage whitecastle orleans'.split(),6),
-    **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched ti4 memoir44'.split(),7),
+    **dict.fromkeys('risk diplomacy twilight people hannibal coin root oath sticheln arcs epicduels vast unmatched treshamciv memoir44'.split(),7),
     **dict.fromkeys('clue scrabble pictionary cranium codenames cn_duet mysterium turing'.split(),8),
     **dict.fromkeys('yahtzee kingtokyo life cantstop quacks flamme heat hotstreak'.split(),9),
 }
 NOTE = {
     'dorftable': 'From Dorfromantik (PC)', 'slay': 'From PC original',
-    'battleship':'From paper grids', 'ti4':'From 1997 edition',
+    'battleship':'From paper grids', 'ti4':'Series began in 1997',
+    'treshamciv':'Trade sets fund advances',
     'rebirth': '2026 Kennerspiel winner',
     'mahjong': 'Draw, discard, make sets', 'telestrations': 'Draw, pass, guess',
     'memoir44': 'Orders by sector', 'orleans': 'Draw your workers',
@@ -289,7 +290,6 @@ NOTE = {
     'middleduel':'Drafting + map control', 'gwt':'Deckbuilding + route timing',
     'duneimp':'Deckbuilding + worker placement', 'arnak':'Deckbuilding + worker placement',
     'leviathan':'From Shadow of the Colossus', 'unmatched':'Epic Duels · zones in P7',
-    'brpitt':'Expected 2027 fulfillment',
     'colossus':'Video game · giant climbing',
     'knizialotr':'Shared goals, scarce resources',
     'lr':'Also published as Volldampf',
@@ -310,7 +310,7 @@ def year(id):
         return {'mafia':1988,'werewolf':1997}[id]
     return int(re.search(r'\b(?:18|19|20)\d{2}\b', GAMES[id][2]).group())
 STORY.update(vantage=4, endeavor_deep=6, arkham=4, chainmail=4, dnd=4,
-             waterdeep=6, arrakis=7, brlanc=2, brpitt=2, war2004=7, rebellion=7,
+             waterdeep=6, arrakis=7, brlanc=2, war2004=7, rebellion=7,
              splendor=3, splduel=3)
 
 
@@ -325,7 +325,6 @@ def stamp(id):
     if id in MEDIA_SOURCES: return f'{year(id)} · VIDEO GAME'
     if id == 'war2004': return '2004 · rev. 2011'
     if id == 'dnd': return '1974 · Gygax & Arneson'
-    if id == 'brpitt': return '2026 campaign'
     if id in ('mafia','werewolf'): return {'mafia':'Late 1980s','werewolf':'Late 1990s'}[id]
     if id == 'leviathan': return '2024 release'
     if id == 'resistance': return '2009/10 editions'
@@ -345,8 +344,8 @@ ROW_PLANS = {
     ('Trade & networks',2): [['lr'], ['catan']],
     ('Trade & networks',3): [['aos','rrt'], ['brass'], ['powergrid','ttr']],
     ('Trade & networks',5): [['brlanc'], ['brumb']],
-    ('Trade & networks',8): [['brpitt']],
     ('Hidden roles', 4): [['avalon']],
+    ('Conflict',1): [['treshamciv'], ['cosmic']],
     ('Conflict',2): [['people'], ['elgrande'], ['hannibal']],
     ('Conflict',3): [['epicduels'], ['twilight'], ['memoir44', 'war2004']],
     ('Conflict',4): [['coin'], ['risklegacy']],
@@ -378,12 +377,12 @@ ROW_SLOTS = {
     ('Cards & combinations', 7): [0, 1],
     ('Cards & combinations', 8): [0, 1],
     ('Co-op & campaign', 8): [0, 2],
-    ('Trade & networks',5):[0,1], ('Trade & networks',8):[2],
+    ('Trade & networks',5):[0,1],
     ('Race & family',0):[0], ('Race & family',1):[1,2], ('Race & family',4):[0],
 
     ('Cards & combinations',5): [0,1], ('Engine & actions',6):[0], ('Engine & actions',8):[0,1], ('Trade & networks',7):[2],
     ('Race & family',5):[1,0], ('Race & family',6):[1],
-    ('Conflict',1):[1], ('Conflict',3):[0,1,2], ('Conflict',4):[1,2], ('Conflict',2):[0,1,2], ('Conflict',7):[1,2],
+    ('Conflict',1):[0,1], ('Conflict',3):[0,1,2], ('Conflict',4):[1,2], ('Conflict',2):[0,1,2], ('Conflict',7):[1,2],
     ('Co-op & campaign',3):[0,1,2], ('Co-op & campaign',6):[1], ('Co-op & campaign',4):[2],
     ('Hidden roles',1):[1], ('Hidden roles',2):[1], ('Hidden roles',3):[2],
     ('Hidden roles',4):[2], ('Hidden roles',5):[0], ('Hidden roles',6):[1],

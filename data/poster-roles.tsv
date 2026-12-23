@@ -1,10 +1,10 @@
 role	game_ids
 Archive	chutes,candy,connect4,chinese,wiggily,sorry,checkered,snakes,stern,ships,twister,magicath,magicathorig,mensch
-Inset	1829,pcrail,stratego,dune
-Reserve	tokyo,blitz
+Inset	1829,pcrail,stratego,dune,brpitt,tigris,advancedciv,callcthulhu,arkham1987,arkham2005,eldritch,yellowyangtze,huang
+Reserve	tokyo,blitz,ttreurope,ti1
 Map	duneimp,cascadia,wyrmspan,bomb,finspan,frost,mafia,werewolf,resistance,avalon,sanctuary,rebirth,ttrlegacy,castlecombo,dixit,coin
 Map	terramystica,scythe
 Map	cantstop,yahtzee
 Map	colossus,vast
-Map	folkmonopoly,1829,lr,knizialotr,spiritwarriors2,people,hannibal
+Map	folkmonopoly,1829,lr,knizialotr,spiritwarriors2,people,hannibal,treshamciv
 Archive	android,apples,cah,challengers,coup,crew,crewdeep,dartmoor,exit,fairytale,familiar,faraway,fellowtrick,flip,forest,gang,hameln,hitster,holdem,jinxo,justone,kittens,lorcana,lotrlcg,loveletter,netrunner,nullsignal,onenight,onenightjp,opcg,pit,poketcg,returnking,riftbound,scout,seasalt,sixnimmt,smoky,starrealms,studvariant,themind,therapist,tichu,timeline,tricktaking,trio,twotowers,unlimited,unlock,weareword

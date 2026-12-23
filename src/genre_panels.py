@@ -28,8 +28,8 @@ GENRE_PANELS = [
          'Familiar trading and building meet a shared pollution cost for cheap power.'),
         ('GATEWAY ROUTES', ['ttr', 'ttrlegacy:Ticket to Ride Legacy'],
          'Ticket to Ride Legacy grows a railway across sessions. Power Grid reworks the original Funkenschlag.'),
-        ('BORROWED ROUTES', ['ttr', 'ttreurope'],
-         'Europe adds tunnels with uncertain costs and stations that borrow a rival’s route for a ticket.'),
+        ('18XX CONTINUES', ['1830', 'shikoku1889:Shikoku 1889'],
+         'The 2023 reissue keeps 1830-style stock trading and company control on a smaller map.'),
     ]),
     ('Cards & combinations', 'Choose cards, upgrade the deck, or use cards to claim actions', [
         ('PASS A HAND', ['magic:Magic', 'kingdom', 'duel', 'middleduel:Middle-earth Duel'],
@@ -52,6 +52,8 @@ GENRE_PANELS = [
     ('Co-op & campaigns', 'Fight a shared crisis, solve a mission or carry changes forward', [
         ('CRISIS ON A MAP', ['knizialotr:LOTR (Knizia)', 'pandemic', 'fallrome:Fall of Rome', 'fate:Fate of the Fellowship'],
          'Fall of Rome’s marching threats and dice battles helped bring the Pandemic system back to Tolkien.'),
+        ('CO-OP HORROR', ['callcthulhu:Call of Cthulhu RPG', 'arkham1987:Arkham Horror (1987)', 'arkham2005:Arkham (2005)', 'eldritch:Eldritch Horror'],
+         'Launius brought RPG investigation to co-op play. Eldritch takes the threat worldwide.'),
         ('CARDS AS RESOURCES', ['arkham:Arkham Horror LCG', 'marvelchamp', 'leviathan'],
          'Marvel drew on Arkham’s scenario design. Leviathan Wilds took Marvel’s option to spend cards as resources.'),
         ('PERSISTENT WORLD', [['pandemic', 'risklegacy'], 'panlegacy:Pandemic Legacy S1', 'panlegacy0:Season 0'],
@@ -68,6 +70,8 @@ GENRE_PANELS = [
     ('Spatial & write-in games', 'Place pieces on a shared board or solve your own layout', [
         ('TERRAIN MATCHING', ['carcassonne', 'cascadia'],
          'Carcassonne claims features on a shared map. Cascadia grows personal habitats and adds wildlife patterns.'),
+        ('WHEN KINGDOMS MEET', ['tigris', 'yellowyangtze', 'huang'],
+         'Joining kingdoms can trigger wars. Yellow & Yangtze moves the contest to hexes. Huang reissues it.'),
         ('DRAFT YOUR HABITAT', ['cascadia', 'harmonies'],
          'Both build private habitats from a shared supply. Harmonies drafts and stacks colored tokens into precise patterns.'),
         ('SHARED CARD FLIP', ['welcome', 'carto'],
@@ -114,8 +118,8 @@ GENRE_PANELS = [
          'Calhamer cites economical moves and checking the leader. Risk began as La Conquête du Monde.'),
         ('ASYMMETRIC DUELS', [['war2004:War of the Ring', 'rebellion:Star Wars: Rebellion'], 'arrakis'],
          'Arrakis carries over War of the Ring’s action dice. In Rebellion and Arrakis, insurgents fight for different goals.'),
-        ('SPACE EMPIRES', ['ti1:Twilight Imperium (1997)', 'ti4:Twilight Imperium IV'],
-         'The fourth edition revisits fleets, negotiation and politics from the long-running series.'),
+        ('TRADE & ADVANCES', ['treshamciv:Civilization (1980)', 'advancedciv:Advanced Civilization', 'megaempireswest:Mega Empires: The West'],
+         'Trade sets buy advances. The Mega Empires designers credit both Civilization games.'),
     ]),
     ('Clues, words & cards', 'Deduce facts, interpret associations or predict what others think', [
         ('MULTI-ACTIVITY', [['scrabble', 'pictionary'], 'cranium'],
