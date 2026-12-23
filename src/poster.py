@@ -24,8 +24,8 @@ OUTPUT.mkdir(parents=True, exist_ok=True)
 STEM = 'board-games-through-time'
 REPOSITORY_URL = 'https://github.com/rgoerwit/boardgames-through-time'
 # The release tag belongs to this exact rendering of the chart.
-PRINT_RELEASE_TAG = 'print-2026-12-16-r4'
-PRINT_RELEASE_ARTWORK_SHA256 = '1c0351ade004784867d052107e5e92e72bd57e76d89127011ad8a3d4502e36e7'
+PRINT_RELEASE_TAG = 'print-2026-12-23'
+PRINT_RELEASE_ARTWORK_SHA256 = 'fa4f16c1b2b17eb5de52a499286b87fc5ee5e0ceb9ec1bdb45e41fd82b5a82f7'
 W, H = 3456, 2304
 PAPER, WHITE = '#FAF6ED', '#FFFCF6'
 INK, MUTED, LINE = '#192B2B', '#4B605D', '#D5D9CB'

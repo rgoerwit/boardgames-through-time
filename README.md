@@ -10,7 +10,7 @@ ChatGPT-6.2 Sol Medium effort was used for most of the work. The project include
 
 ## Print an existing edition
 
-Download the print PDF and choose **Actual Size** or **100%** when ordering or printing at 48 × 32 inches. Look under the title for the edition tag and at the bottom for the link to its original PDF. Print revision 9 has the tag `print-2026-12-16-r4` on the poster and the source ZIP. Its build shows both the working-proof code and the base print tag after a chart edit. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-16-r4/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
+Download the print PDF and choose **Actual Size** or **100%** when ordering or printing at 48 × 32 inches. Look under the title for the edition tag and at the bottom for the link to its original PDF. The current print edition uses the tag `print-2026-12-23` on the poster and the source ZIP. After a chart edit, the build shows the working-proof code and the base print tag. [Download the print PDF](https://github.com/rgoerwit/boardgames-through-time/releases/download/print-2026-12-23/board-games-through-time.pdf) · [All print releases](https://github.com/rgoerwit/boardgames-through-time/releases)
 
 ## Mac quick start
 
@@ -24,7 +24,7 @@ xcode-select --install
 
 ### Build from the source ZIP
 
-1. Open the print release page. Under **Assets**, choose **Source code (zip)**. This downloads a compressed copy of the files used for that edition. Find it in **Downloads** in Finder and double-click it if your Mac hasn’t already opened it. The resulting folder contains this README and a file named `Makefile`. [Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-16-r4)
+1. Open the print release page. Under **Assets**, choose **Source code (zip)**. This downloads a compressed copy of the files used for that edition. Find it in **Downloads** in Finder and double-click it if your Mac hasn’t already opened it. The resulting folder contains this README and a file named `Makefile`. [Latest print release](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-23)
 2. In Terminal, type `cd` and a space, then drag the folder from Finder into the Terminal window. Press **Return**. This tells Terminal which folder to work in.
 3. Enter the commands below one at a time. The first makes the poster. The second opens it in your PDF viewer. On the first run, `make` downloads the Python tools this project needs and can take a few minutes.
 
@@ -139,7 +139,7 @@ PIP_NO_INDEX=1 PIP_FIND_LINKS=/path/to/wheelhouse make
 Use a separate clone at the release tag, run the source build, and compare with the PDF committed at the tag. `cmp` exits successfully and prints nothing when the files match.
 
 ```sh
-git clone --branch print-2026-12-16-r4 --single-branch \
+git clone --branch print-2026-12-23 --single-branch \
   https://github.com/rgoerwit/boardgames-through-time.git boardgames-through-time-print
 cd boardgames-through-time-print
 make
