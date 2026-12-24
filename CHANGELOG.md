@@ -1,5 +1,9 @@
 # Changelog
 
+## [print-2026-12-23-r2](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-23-r2)
+
+- Packaged the current poster and updated Mac, Codex, and contributor guides from `main`.
+
 ## [print-2026-12-23](https://github.com/rgoerwit/boardgames-through-time/releases/tag/print-2026-12-23)
 
 - Added Tresham’s Civilization to the timeline and traced the design forward to Mega Empires.
