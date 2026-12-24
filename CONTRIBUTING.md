@@ -70,10 +70,14 @@ Read the project instructions before editing the source files. [AI and project i
 
 ## Print releases
 
+Start a release branch from the latest GitHub `main`. Use a pull request to prepare the release so it includes the latest merged poster, source files, README, and contributor guide. A release request authorizes an administrator to use the GitHub override for that PR if required review is blocking it and all required checks have passed.
+
 In the release PR, add one section to [CHANGELOG.md](CHANGELOG.md) with the exact tag and a link to its GitHub release. Use one to three short bullets for changes readers can see or act on. Combine small related changes and use Git history for routine cleanup, checks and dependency maintenance.
 
 In the same PR, run `make` and copy the full hash from the `Artwork SHA-256` line into `PRINT_RELEASE_ARTWORK_SHA256` in [src/poster.py](src/poster.py). Set `PRINT_RELEASE_TAG` to the exact new tag and run `make release`. Check that the tag appears under the title and in the footer. In both print files, check that the footer shows the full, clickable GitHub PDF download URL for that edition. A build with different artwork automatically shows a working-proof code. It also names and links to the configured print release if there is one.
 
-After merging, tag the reviewed commit on `main` as `print-YYYY-MM-DD`. For another edition on the same date, use the next revision suffix, such as `-r2`. Build from that commit with the specified fonts and verify the one-page 48 × 32 inch PDF. Publish the GitHub release under the same tag with the exact verified print files. After publishing, check that the URL printed on the poster downloads the released PDF and that its bytes match the verified build. Reuse the changelog bullets in the release notes and include [reuse credit](LICENSES/README.md) there.
+After the PR merges, fetch GitHub's `main` again and confirm that its latest commit contains all the intended changes. Tag that exact commit as `print-YYYY-MM-DD`. For another edition on the same date, use the next suffix, such as `-r2`. Use a branch other than `main` only when explicitly requested.
+
+Download and extract the new tag’s source ZIP. Check that it contains the latest README and contributor guide, then run `make` with the specified fonts. Confirm that the one-page 48 × 32 inch PDF matches the PDF stored at the tag byte for byte. Publish the verified PDF and SVG under the new tag and keep previous releases available. After publishing, check that the URL printed on the poster downloads the same PDF. Reuse the changelog bullets in the release notes and include the reuse credit. [Reuse credit](LICENSES/README.md)
 
 Contribute material you have the right to share under the license for the files you change. Keep publisher artwork and other externally licensed material out of the submission unless its terms permit inclusion.
